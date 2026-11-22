@@ -1,0 +1,82 @@
+{
+  "status": "EXPLORATORY_SIMULATION_NOT_DEVICE_VALIDATION",
+  "seed": 20261122,
+  "codebook_seeds": [
+    20264122,
+    20264123,
+    20264124
+  ],
+  "n_words": 256,
+  "n_bits": 64,
+  "queries_per_source_class": 2048,
+  "visible_bits": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "radii": [
+    0,
+    1,
+    2
+  ],
+  "families": [
+    "random",
+    "near_pairs"
+  ],
+  "profiles": [
+    {
+      "name": "nominal",
+      "source_noise_std": 0.1,
+      "gain_std": 0.0
+    },
+    {
+      "name": "gain_0.5pct",
+      "source_noise_std": 0.1,
+      "gain_std": 0.005
+    },
+    {
+      "name": "source_50pct",
+      "source_noise_std": 0.5,
+      "gain_std": 0.0
+    }
+  ],
+  "energy_over_N0_full_query": 100000000.0,
+  "reference_tap": 0.01,
+  "reference_adc_bits": 8,
+  "accumulator_retentions": [
+    0.0,
+    0.9,
+    0.99,
+    0.999
+  ],
+  "accumulator_rounds": [
+    1,
+    10,
+    100,
+    1000
+  ],
+  "accumulator_losses": [
+    0.0,
+    0.001,
+    0.01
+  ],
+  "decision_phases_rad": [
+    0.0,
+    0.01,
+    0.1
+  ],
+  "decision_trials": 20000,
+  "assumptions": [
+    "The task is full wildcard/Hamming-radius candidate retrieval, not unique-parent recovery.",
+    "Hidden source slots are zero before excitation; visibility mask is available to both paths.",
+    "Fixed symbol amplitude: partial queries cost proportionately less launch energy, no hidden renormalization.",
+    "Analog readout returns every candidate flag; no free winner-take-all or compressed address selector is assumed.",
+    "The bit-sliced digital index is a functional baseline with word-operation counts, not a measured circuit.",
+    "Soft digital distances use independently noisy observed inputs; source variance is assumed known in both distance thresholds.",
+    "Scalar accumulator has a unitary coupler, explicit internal loss and minimum amplifier energy; no saturation or amplifier noise.",
+    "Accumulator discrimination is an optimistic pairwise-score bound, not a physical bank with synchronized accumulators.",
+    "No material-specific programming, retention, radiation qualification, magnetic switching or heat engine is simulated."
+  ]
+}

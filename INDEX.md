@@ -2,6 +2,11 @@
 
 # CWM Repository Index
 
+**Simulation-only follow-up, 22 November 2026:** see the
+[review and direction](docs/WAVE_LOOKUP_DECISION_20261122.md) for the new numerical
+studies, unresolved gates and next decision. This does not reinstate the archived
+hardware claims. The earlier index text below is retained as historical context.
+
 This repository is the public research apparatus for Coherent Wave Memory (CWM): papers, lab records, bench tools, simulations, data products, hardware notes, and replication material.
 
 The shortest honest summary is this: the current bench proves a strong acoustic spectral-fingerprinting primitive in fused silica. The full processor architecture is a staged research program whose next gates are perturbation writing, cross-session stability, higher-rank readout, and MEMS-scale timing.

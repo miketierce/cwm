@@ -1,0 +1,127 @@
+{
+  "status": "EXPLORATORY_SIMULATION_NOT_DEVICE_VALIDATION",
+  "seed": 20261122,
+  "validation_seeds": [
+    20261122,
+    20261123,
+    20261124
+  ],
+  "test_seeds": [
+    20262122,
+    20262123,
+    20262124
+  ],
+  "validation_queries_per_class": 1024,
+  "test_queries_per_class": 8192,
+  "n_words": 256,
+  "n_bits": 64,
+  "families": [
+    "random",
+    "near_pairs"
+  ],
+  "energy_ratios": [
+    100000.0,
+    1000000.0,
+    10000000.0,
+    100000000.0,
+    1000000000.0
+  ],
+  "tap_fractions": [
+    0.001,
+    0.01,
+    0.05,
+    0.2
+  ],
+  "adc_bits": [
+    6,
+    8,
+    10,
+    12
+  ],
+  "source_noise_std": 0.1,
+  "reference_noise_ratio": 1.0,
+  "digital_receiver_noise_ratio": 1.0,
+  "error_target": 0.01,
+  "selection_rule": "All validation seeds pass Wilson gates; minimize mean conditional energy, then E/N0, tap, bits.",
+  "selection_budget": {
+    "row_noise_j": 1e-18,
+    "launch_efficiency": 0.1,
+    "reference_fom_j_per_conversion_step": 2e-14,
+    "reference_frontend_j": 1e-11,
+    "row_readout_j": 1e-12,
+    "reference_distribution_j_per_row": 5e-14,
+    "selector_j_per_node": 2e-13,
+    "encoder_j_per_bit": 2e-13,
+    "control_j": 1e-11,
+    "idle_power_w": 0.0,
+    "query_rate_hz": 500000.0,
+    "program_energy_j": 0.0,
+    "searches_per_program": 1000000.0,
+    "calibration_energy_j": 0.0,
+    "searches_per_calibration": 1000000.0
+  },
+  "stress_conditions": [
+    {
+      "name": "nominal",
+      "gain_std": 0.0,
+      "source_std": 0.1,
+      "reference_ratio": 1.0,
+      "transmission": 1.0
+    },
+    {
+      "name": "gain_0.1pct",
+      "gain_std": 0.001,
+      "source_std": 0.1,
+      "reference_ratio": 1.0,
+      "transmission": 1.0
+    },
+    {
+      "name": "gain_0.5pct",
+      "gain_std": 0.005,
+      "source_std": 0.1,
+      "reference_ratio": 1.0,
+      "transmission": 1.0
+    },
+    {
+      "name": "gain_1pct",
+      "gain_std": 0.01,
+      "source_std": 0.1,
+      "reference_ratio": 1.0,
+      "transmission": 1.0
+    },
+    {
+      "name": "reference_noise_x10",
+      "gain_std": 0.0,
+      "source_std": 0.1,
+      "reference_ratio": 10.0,
+      "transmission": 1.0
+    },
+    {
+      "name": "loss_10dB",
+      "gain_std": 0.0,
+      "source_std": 0.1,
+      "reference_ratio": 1.0,
+      "transmission": 0.1
+    },
+    {
+      "name": "source_50pct",
+      "gain_std": 0.0,
+      "source_std": 0.5,
+      "reference_ratio": 1.0,
+      "transmission": 1.0
+    }
+  ],
+  "unmeasured": [
+    "physical nonvolatile key writing and retention",
+    "passive shared-network realization and insertion loss",
+    "row noise versus sensing energy",
+    "actual launch efficiency",
+    "actual reference integrator and ADC efficiency",
+    "calibration bias and drift",
+    "clock and phase-reference cost",
+    "physical-input conversion cost",
+    "programming, idle and calibration amortization",
+    "digital hardware operation and memory-read energy",
+    "radiation qualification, shielding, thermal control and packaging"
+  ]
+}
