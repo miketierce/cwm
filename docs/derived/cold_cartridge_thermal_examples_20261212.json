@@ -1,0 +1,74 @@
+{
+  "status": "DERIVED_ILLUSTRATION_NOT_CWM_MEASUREMENTS",
+  "date": "2026-12-12",
+  "constants_SI": {
+    "h_J_s": 6.62607015e-34,
+    "k_B_J_K": 1.380649e-23
+  },
+  "model": "Independent harmonic mode in thermal equilibrium; actual mode temperature, frequency and Q are unmeasured for the proposed cartridge.",
+  "occupation_formula": "n_th = 1/expm1(h*f/(k_B*T))",
+  "thermal_occupation": [
+    {
+      "100000": 62509856.86998273,
+      "10000000": 625098.0736999605,
+      "1000000000": 6250.485750329502,
+      "temperature_K": 300,
+      "6000000000": 1041.3310361537622
+    },
+    {
+      "100000": 16044196.224962238,
+      "10000000": 160441.46725014172,
+      "1000000000": 1603.9197244360828,
+      "temperature_K": 77,
+      "6000000000": 266.9035903884585
+    },
+    {
+      "100000": 833464.2649332031,
+      "10000000": 8334.147659329452,
+      "1000000000": 82.8474763332184,
+      "temperature_K": 4,
+      "6000000000": 13.397077951302558
+    },
+    {
+      "100000": 2083.16195232645,
+      "10000000": 20.340618339036453,
+      "1000000000": 0.008304373364239451,
+      "temperature_K": 0.01,
+      "6000000000": 3.120982227319298e-13
+    }
+  ],
+  "settling_model": "Single underdamped mode; illustrative fixed f=100kHz and assumed Q; tau_amp=Q/(pi*f), linewidth=f/Q, 1% amplitude settling=ln(100)*tau_amp; Q=3000 is not a prediction.",
+  "settling": [
+    {
+      "f_hz": 100000,
+      "Q": 300,
+      "tau_amp_ms": 0.9549296585513721,
+      "bandwidth_hz": 333.3333333333333,
+      "t_1pct_ms": 4.397613593276567
+    },
+    {
+      "f_hz": 100000,
+      "Q": 3000,
+      "tau_amp_ms": 9.549296585513721,
+      "bandwidth_hz": 33.333333333333336,
+      "t_1pct_ms": 43.97613593276567
+    }
+  ],
+  "gas_loss_examples": [
+    {
+      "gas_fraction_of_initial_inverse_Q": 0.1,
+      "max_Q_ratio_if_only_gas_loss_removed": 1.1111111111111112
+    },
+    {
+      "gas_fraction_of_initial_inverse_Q": 0.5,
+      "max_Q_ratio_if_only_gas_loss_removed": 2
+    },
+    {
+      "gas_fraction_of_initial_inverse_Q": 0.9,
+      "max_Q_ratio_if_only_gas_loss_removed": 10.000000000000002
+    }
+  ],
+  "repository_baseline": "44dd5d474b0729c932103ff0f06a0fd5bba5ae38",
+  "frequency_keys_unit": "Hz"
+}
+
