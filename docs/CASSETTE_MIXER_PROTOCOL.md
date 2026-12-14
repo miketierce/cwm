@@ -1,0 +1,17 @@
+# Internal wave computation | 2026-12-14
+
+Offline follow-up to the [four-port review](lab_diary_20261213_cassette.md#L64). No acquisition, hardware or purchasing. The input is a pair of computational operands, not a physical disturbance. No event detection or change classification. The wire supplies a clock and a fixed phase convention. The question is which operation the passive structure performs before readout.
+
+## Common target
+
+For independent complex operands require both outputs of the normalized sum/difference matrix $W=[[1,1],[1,-1]]/\sqrt{2}$. Two equal-power probes (the columns of $W$) must route to their designated ports at >=4:1 power, separately, not after swapping labels. Require the smaller mechanical singular value >= $\sqrt{10}\times0.01$ relative to the isolated unit-drive resonant peak. Require <=10% relative RMS output error on unseen complex pairs. Fit at most **one** common complex scalar on the nominal transfer, then freeze it. No fitted electronic matrix, per-input correction, peak search on test trials or normalization of each output separately. A success on parity alone is not a matrix success.
+
+## R26. Use the failed symmetry
+
+1. Reuse the 124 mirror-symmetric connected AD-to-BC cases in the [old diagnostic](../analysis/cassette_port_roles.py). Compare the two powers with the sign of the real cross product for equal and opposite inputs. Count separately those clearing the old visibility floor. Include an identity path. If identity passes, attribute that operation to the combiner, not the plate.
+2. Stop assuming the useful point is steady state. Keep the same four-site nearest-neighbor model and fixed carrier, one port map per run. Compare all three disjoint port partitions. Compare plain and fixed quadrature (second input and second output each multiplied by i) with no other differential port correction. Use the existing narrowband convention: one amplitude lifetime is one time unit, normalized isolated sustained response is one. Compare steady drive, step response and a rectangular complex-envelope drive followed by free evolution. Constrain the drive duration to 0.05, 0.1, 0.2, 0.4, 0.8 or 1.6 lifetimes and the coast to 0 through 2 lifetimes in 0.01 steps. Retain the steady-state single-frequency grouped-port rank limit as a control; it is not a transient bound.
+3. Use the preflight spring coupling and loss grid and matched sites. Evaluate all three partitions on the same grid. Select a schedule per geometry from its nominal response only: among visible 4:1 cases minimize relative matrix error, breaking ties by shorter elapsed time. Report failures as well as nominal successes. Nominal fits are optimistic and cannot pass the held-out gate on their own. Compare to the exact second-order chain where a reduction is used.
+
+## Interpretation and follow-up
+
+Keep the [December 13 handoff](lab_diary_20261213_cassette.md#L84) thresholds. Freeze any geometry alternatives, physical time, stress families and next-stage test in this record before scoring them. Treat an ideal coupler or electronic sum/difference circuit as a positive control and include uncoupled, pickup-only and absent-history controls where applicable. Separate the matrix, threshold and downstream work. A stage must change a subsequent **physical** output, not just label a trial. No advantage claim without matched inputs, noise, timing, conversion and energy accounting. Counts are grid coverage; no bonded assembly was measured.

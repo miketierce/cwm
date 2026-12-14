@@ -1,0 +1,31 @@
+{
+  "hashes": {
+    "analysis/cassette_tail_balance.py": "e91bf5893e2e22dca8b53677d20d2baf6707825275204180c8351ac5ca370b0b",
+    "analysis/cassette_tail_archive.py": "ec5350daf958f9ec219a3858f5277ef619f36a93289df58000ce991ddc9a4245",
+    "analysis/cassette_history_tail.py": "330e3008bcc76828573add2f59d3e4291febd3df019264f6a5e4185122a07476",
+    "analysis/cassette_release_study.py": "3f8f58f39aa6ee7ce6790556745a03610d43a26cc58499e27e48776af8b2e157",
+    "analysis/cassette_word_carriers.py": "93f341cb0f367319cdf96dd7a0b4f1088d953547e9b712363ef40a383ddce95c",
+    "analysis/cassette_tail_study.py": "c959aedf7e2645b56a5c315e34c7d88c8459f02a0e48999fa039756c653a33f5",
+    "simulations/cassette_gate.py": "1b907696e677e3c96b5e06c4ea7b1d6e3077ae4cfbf05388fc565a369c9e3fea"
+  },
+  "files": {
+    "cases.csv": 3564,
+    "settings.csv": 8,
+    "electronic.csv": 48,
+    "summary.csv": 24
+  },
+  "numpy": "2.0.2",
+  "captures": {
+    "data/raw/k_eff/termination_20261029/F2_20261029_215522.npz": "6f5bdba0b9e32d2ba17902eda2a4c4c3ddb146c50038a15b62d66df36032bafe",
+    "data/results/k_eff/termination_20261029/F2_20261029_215522.npz": "fa46f1f57a3c9daeac894f8473f70b3960fe5853c4c0e0e7464444d4cf6d2dc1",
+    "data/raw/k_eff/termination_20261029/F2_20261029_221306.npz": "b339728e93a9a5e103811c4116a5dd0668ee2ea9a64447bdcd54cc9569552bd9",
+    "data/results/k_eff/termination_20261029/F2_20261029_221306.npz": "95df6b95e4e1e5e988bd062d6ab03d29176921778960baee911b983e754241c5"
+  },
+  "protocol": "R33. Post-hoc attribution test after the R32 miss at 116.45 kHz.\n\nUse the original pulse lengths. Change only the earlier calibration: original,\nprojected midpoint, phase match, amplitude match, or both (attenuation only).\nFreeze both corrections for the other carriers and adverse controls. Use new\noperand seeds, both nonzero decay cases, both clock laws and the R32 gates.\nFor the failing band also test the rotating, long-tail combined recipe with\ngain/phase corners, wrong older phasors and a doubled old field. No test fit.\n",
+  "seeds": [
+    20264514,
+    20264515,
+    20264516
+  ],
+  "timing_sha256": "f648125a034b2b165fa5f058af16aa03be24bbca7a837c2654d57ae54a081ef8"
+}

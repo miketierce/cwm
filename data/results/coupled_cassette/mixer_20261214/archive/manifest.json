@@ -1,0 +1,32 @@
+{
+  "hashes": {
+    "analysis/cassette_tail_archive.py": "ec5350daf958f9ec219a3858f5277ef619f36a93289df58000ce991ddc9a4245",
+    "analysis/cassette_history_tail.py": "330e3008bcc76828573add2f59d3e4291febd3df019264f6a5e4185122a07476",
+    "analysis/cassette_word_carriers.py": "93f341cb0f367319cdf96dd7a0b4f1088d953547e9b712363ef40a383ddce95c",
+    "analysis/cassette_release_study.py": "3f8f58f39aa6ee7ce6790556745a03610d43a26cc58499e27e48776af8b2e157",
+    "analysis/cassette_tail_study.py": "c959aedf7e2645b56a5c315e34c7d88c8459f02a0e48999fa039756c653a33f5",
+    "simulations/cassette_gate.py": "1b907696e677e3c96b5e06c4ea7b1d6e3077ae4cfbf05388fc565a369c9e3fea",
+    "simulations/coupled_cassette.py": "4a6e38b7cfd705544654220c0854e9d85bc2fd1349b7e70d5f83aa42001449a2",
+    "data/results/k_eff/termination_20261029/log.jsonl": "a7ae5d4ea073239ede2ae2f9d7af1121c3a32102602a349253857949cb2ff240"
+  },
+  "files": {
+    "calibration.csv": 4,
+    "taps.csv": 117,
+    "cases.csv": 2106,
+    "summary.csv": 48
+  },
+  "numpy": "2.0.2",
+  "seeds": [
+    20264414,
+    20264415,
+    20264416
+  ],
+  "protocol": "R32. Post-hoc single-path reuse: freeze the R30 pole cycle counts on Plate D's actual drives.\n\nNo observed triple bursts. Infer current phasors from an earlier mean release,\nthen each later grounded release and each separate turn-on. One clock-referenced\nquadrature, fixed and quarter-turn schedules, one bit between frames. Calibrate\nthe bright axis and the midpoint of bright and dark amplitudes on earlier stops\nonly. Keep a 4:1 nominal power screen. Use the last four cycles, fresh 4096\ntriple streams (20264414-16), R28 drive scatter and later four-cycle quiet RMS.\nCompare absent old frames, 1x and 1.5x old decay. Keep the 99% balanced, 95%\nper triple, 5 points from chance for erased and independent-bit controls.\n",
+  "captures": {
+    "data/raw/k_eff/termination_20261029/F2_20261029_215522.npz": "6f5bdba0b9e32d2ba17902eda2a4c4c3ddb146c50038a15b62d66df36032bafe",
+    "data/results/k_eff/termination_20261029/F2_20261029_215522.npz": "fa46f1f57a3c9daeac894f8473f70b3960fe5853c4c0e0e7464444d4cf6d2dc1",
+    "data/raw/k_eff/termination_20261029/F2_20261029_221306.npz": "b339728e93a9a5e103811c4116a5dd0668ee2ea9a64447bdcd54cc9569552bd9",
+    "data/results/k_eff/termination_20261029/F2_20261029_221306.npz": "95df6b95e4e1e5e988bd062d6ab03d29176921778960baee911b983e754241c5"
+  },
+  "timing_sha256": "f648125a034b2b165fa5f058af16aa03be24bbca7a837c2654d57ae54a081ef8"
+}

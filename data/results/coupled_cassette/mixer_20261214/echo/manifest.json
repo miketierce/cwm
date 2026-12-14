@@ -1,0 +1,30 @@
+{
+  "hashes": {
+    "analysis/cassette_adder_echo.py": "a47443176ad78f5dcb816f864e4d54a9a82e40a1607997bcf4d23264c5b10929",
+    "docs/CASSETTE_ADDER_PROTOCOL.md": "3a5d4e52dccb1a24fb2f5be0a44003001914d7114e8c6791b2c53a804f3ad109",
+    "analysis/cassette_adder_study.py": "ed0265c54cf55e6fb71f68af2c560f6593e1721d44a17a5bafdbc2f52fb80d3f",
+    "simulations/cassette_adder.py": "5f3f7212f1288b39fd38aa95135b7a0e9d4c766764679d802749ddd2d9008270",
+    "analysis/cassette_tail_archive.py": "ec5350daf958f9ec219a3858f5277ef619f36a93289df58000ce991ddc9a4245",
+    "analysis/cassette_tail_balance.py": "e91bf5893e2e22dca8b53677d20d2baf6707825275204180c8351ac5ca370b0b"
+  },
+  "files": {
+    "cases.csv": 1920,
+    "taps.csv": 200,
+    "margins.csv": 640,
+    "summary.csv": 16
+  },
+  "numpy": "2.0.2",
+  "seeds": [
+    20264714,
+    20264715,
+    20264716
+  ],
+  "protocol": "R35 post-hoc echo falsifier. Preserve R34 calibration and clock on new word streams.\n\nUse every eligible later rise. Replace the first old tap independently per\noperand only if BOTH step endpoints are supported. Continue the same fitted\npole from that tap. Keep the old prediction as a paired control. No zero fill,\nretiming or calibration on the later edges. This is still not a burst test.\n",
+  "captures": {
+    "data/raw/k_eff/termination_20261029/F2_20261029_215522.npz": "6f5bdba0b9e32d2ba17902eda2a4c4c3ddb146c50038a15b62d66df36032bafe",
+    "data/results/k_eff/termination_20261029/F2_20261029_215522.npz": "fa46f1f57a3c9daeac894f8473f70b3960fe5853c4c0e0e7464444d4cf6d2dc1",
+    "data/raw/k_eff/termination_20261029/F2_20261029_221306.npz": "b339728e93a9a5e103811c4116a5dd0668ee2ea9a64447bdcd54cc9569552bd9",
+    "data/results/k_eff/termination_20261029/F2_20261029_221306.npz": "95df6b95e4e1e5e988bd062d6ab03d29176921778960baee911b983e754241c5"
+  },
+  "timing_sha256": "f648125a034b2b165fa5f058af16aa03be24bbca7a837c2654d57ae54a081ef8"
+}

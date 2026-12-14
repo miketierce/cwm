@@ -1,0 +1,39 @@
+{
+  "hashes": {
+    "analysis/cassette_mixer_study.py": "92f2cad82f7a6808588487ca9406cc73a7f5a46fdf9f90464dc902a8bd3e86a0",
+    "docs/CASSETTE_MIXER_PROTOCOL.md": "74d6b5e5930551a4beb6b6e262396aca769b7ce0265437566d3863ff373b4739",
+    "analysis/cassette_port_roles.py": "5cd6a1cba950ba44f99e72f88743263c73e1d2501ea8491b283cb64e4daf59eb",
+    "simulations/cassette_mixer.py": "1f8b4a6fa0adf38d6d58050bc717e3cbc9811d5d41741f8f7f0019614f9b81e1",
+    "simulations/cassette_preflight.py": "d91bc1dc594f88192eabdbcb25554439aff43a041dc6f289152437e1630bc090",
+    "simulations/coupled_cassette.py": "4a6e38b7cfd705544654220c0854e9d85bc2fd1349b7e70d5f83aa42001449a2",
+    "data/results/k_eff/termination_20261029/confirm_result.json": "33e4e6526e9c5db2a4f5c38877c58ba59f6e761051d70649ff6c1133f6b66d0b",
+    "analysis/cassette_mixer_challenge.py": "84733b58a2f2d63442b35e89af1d4bd56dba7b11d27a954284f14e60685bbce7",
+    "docs/CASSETTE_MIXER_CHALLENGE.md": "d6f6c423307373bdf094ae74a2dea686d455305dd8554233e0833dfb342bdc9e",
+    "simulations/cassette_operands.py": "5dde2474b09b9db219e82df4a676b8318df944327ef5da2050ff6923528302f3",
+    "simulations/cassette_relational.py": "8a71819158048c6ea0780cafbf28253035612e772ca9a28959398c5f1dae2ff4",
+    "data/results/k_eff/termination_20261029/term_result.json": "305fb2cf3631f3718dc6b0e3e97f7b8b0471e3d7681d67e6d9c3283456cf12d7",
+    "analysis/cassette_gate_study.py": "0f12d8b878d9192486e58435d892f6727beca1a8cc4c63340cacb639a99a90a9",
+    "docs/CASSETTE_GATE_PROTOCOL.md": "751b6c862b485bda67f383a2a7473d78d3e73aaf8748fc474306c9facce95348",
+    "docs/CASSETTE_GEOMETRY_PROTOCOL.md": "ea4f10429752a96497fd6609201059dadf794500b6e788718415e82601423f64",
+    "analysis/cassette_mixer_geometry.py": "24caab01e7d95895f3146204fa7303ff65f7cd75aefe085357d1e55b582161e2",
+    "simulations/cassette_gate.py": "1b907696e677e3c96b5e06c4ea7b1d6e3077ae4cfbf05388fc565a369c9e3fea",
+    "docs/CASSETTE_TAIL_PROTOCOL.md": "da862866273324416e75c491f114c32f31ba65066ac2591dde7f47081b6a1b13",
+    "analysis/cassette_tail_study.py": "c959aedf7e2645b56a5c315e34c7d88c8459f02a0e48999fa039756c653a33f5",
+    "analysis/cassette_release_study.py": "3f8f58f39aa6ee7ce6790556745a03610d43a26cc58499e27e48776af8b2e157",
+    "simulations/cassette_release.py": "27b8ae1020d8ff69dfb4540592b783a560d4f2c9f44fd0aa7d71e24b78cbfd15",
+    "simulations/cassette_tail.py": "a2f833b979ec863a7695cbf320f022104f93f35ff1ea41a7bb78efa017e94479"
+  },
+  "files": {
+    "timing.csv": 12,
+    "cases.csv": 7992,
+    "summary.csv": 48,
+    "electronic.csv": 24
+  },
+  "numpy": "2.0.2",
+  "seeds": [
+    20264214,
+    20264215,
+    20264216
+  ],
+  "designs_sha256": "37afdcb69d41c81c8080c63f24f4a936f75817fe69649bb828928b0ec5ea7dc9"
+}
