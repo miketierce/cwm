@@ -1,6 +1,7 @@
 import numpy as np
 import pytest
 
+from analysis.cassette_port_roles import ROLES, TARGET, compare
 from simulations.cassette_challenge import pickup
 from simulations.cassette_preflight import (
     BAND, SIZES, chain_for, decode, drive, impulse_samples, joint_sweep,
@@ -10,6 +11,35 @@ from simulations.cassette_shunts import network, probe_network, shunts
 
 
 ANCHOR = {'frequency_hz': 90000., 'quality': 400.}
+
+
+def test_port_comparison_requires_mixing_and_both_outputs():
+    assert compare((2 - 3j) * TARGET) == pytest.approx((1., 0.))
+    assert compare(np.eye(2)) == pytest.approx((0., 1.))
+    assert compare(np.zeros((2, 2))) == pytest.approx((0., 1.))
+    assert compare(TARGET[::-1])[0] == pytest.approx(-1.)
+    dark = TARGET.copy()
+    dark[1] = 0.
+    margin, error = compare(dark)
+    assert margin <= 0 and error == pytest.approx(1 / np.sqrt(2))
+
+
+def test_quarter_turn_has_a_fixed_phase_convention():
+    hybrid = np.array([[1., -1j], [-1j, 1.]]) / np.sqrt(2)
+    assert compare(hybrid)[0] == pytest.approx(0.)
+    assert compare(hybrid, quarter_turn=True) == pytest.approx((1., 0.))
+
+
+def test_only_one_mechanical_channel_crosses_the_middle_bond():
+    chain = chain_for(ANCHOR, 4, 3., .3, 1.)
+    response = chain.response(ANCHOR['frequency_hz'] * (1 + BAND / ANCHOR['quality']))
+    for name, (drive, listen) in ROLES.items():
+        singular = np.linalg.svd(response[:, listen][:, :, drive], compute_uv=False)
+        ratio = singular[:, 1] / singular[:, 0]
+        if name == 'AB->CD':
+            assert np.all(ratio < 1e-12)
+        else:
+            assert np.all(ratio > 1e-10)
 
 
 def test_board_limits_and_electrical_only_false_positive():
