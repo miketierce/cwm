@@ -17,3 +17,7 @@ pypdf>=3.0
 
 # Relay multiplexer (relay_mux.py)
 pyserial>=3.5
+
+# Workload-first vector lookup benchmarks
+hnswlib==0.8.0
+threadpoolctl>=3.1

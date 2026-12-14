@@ -1,0 +1,127 @@
+{
+  "inputs": {
+    "simulations/coupled_cassette.py": {
+      "sha256": "4a6e38b7cfd705544654220c0854e9d85bc2fd1349b7e70d5f83aa42001449a2",
+      "bytes": 37979
+    },
+    "data/raw/k_eff/nullring_20261029/null_20261029_141642.npz": {
+      "sha256": "422263646883fcc7691c3f19b37a2b4565c82c419b6333be2ddd3373d88074eb",
+      "bytes": 390626
+    },
+    "data/raw/k_eff/ringdown_20261029/F1_20261029_133846.npz": {
+      "sha256": "df1b5c5da5ac4c3ef904c107a5190b929ddc9e443f4cef1c26a51dea4f0f3fd6",
+      "bytes": 1092496
+    },
+    "data/raw/k_eff/ringdown_20261029/F2_20261029_134135.npz": {
+      "sha256": "2869ec6deecee0e223907048b99b1f7c9451f4043ec184da6ff19c3b35504f6c",
+      "bytes": 833365
+    },
+    "data/raw/k_eff/termination_20261029/F2_20261029_215522.npz": {
+      "sha256": "6f5bdba0b9e32d2ba17902eda2a4c4c3ddb146c50038a15b62d66df36032bafe",
+      "bytes": 1213798
+    },
+    "data/raw/k_eff/termination_20261029/F2_20261029_221306.npz": {
+      "sha256": "b339728e93a9a5e103811c4116a5dd0668ee2ea9a64447bdcd54cc9569552bd9",
+      "bytes": 1213341
+    },
+    "data/results/k_eff/nullring_20261029/log.jsonl": {
+      "sha256": "91aa2f98fff2b66eb39544aca32ab66af07e15f67d00214424524ea333ad1dff",
+      "bytes": 3376
+    },
+    "data/results/k_eff/nullring_20261029/null_20261029_141642.npz": {
+      "sha256": "d528604178d917ec74a49fb42c070a4daa1316d8e783960935c01a7b10e32faa",
+      "bytes": 3685
+    },
+    "data/results/k_eff/overnight_20261026/fit_zoom.py": {
+      "sha256": "003f95ccb4ea23d6854bed49304500cd49d160a34324737e26256a2b99f3c52e",
+      "bytes": 11858
+    },
+    "data/results/k_eff/ringdown_20261029/F1_20261029_133846.npz": {
+      "sha256": "e62ba245040b83cafc345b2dc732065d2129bd63ed3434e278ba8230a00b94f3",
+      "bytes": 17175
+    },
+    "data/results/k_eff/ringdown_20261029/F2_20261029_134135.npz": {
+      "sha256": "da421abd7c90440986650a613dd25fd81f493e1d751612453cdeb3567a3270fe",
+      "bytes": 12719
+    },
+    "data/results/k_eff/ringdown_20261029/log.jsonl": {
+      "sha256": "e10e74bf8ebd6b0143b54f68c94a7f6eef399f9ddcb770f886d67b792c443aad",
+      "bytes": 12040
+    },
+    "data/results/k_eff/ringdown_20261029/ring_capture.py": {
+      "sha256": "386ee6bf78088cd2590b011c8e987706a9ec8b05d1123debe0e6b382d014fde9",
+      "bytes": 20071
+    },
+    "data/results/k_eff/ringdown_20261029/ring_result.json": {
+      "sha256": "4ad83c0c9ab8f13ce0436bf2d045b677eaef6109be3d4d6ce18617ca63ae18fe",
+      "bytes": 18001
+    },
+    "data/results/k_eff/ringdown_20261029/score_ring.py": {
+      "sha256": "65e260cd6c671f9e76672928380b8c8a0b548c304e7c12a6757bfb068123fac3",
+      "bytes": 16754
+    },
+    "data/results/k_eff/termination_20261029/F2_20261029_215522.npz": {
+      "sha256": "fa46f1f57a3c9daeac894f8473f70b3960fe5853c4c0e0e7464444d4cf6d2dc1",
+      "bytes": 14197
+    },
+    "data/results/k_eff/termination_20261029/F2_20261029_221306.npz": {
+      "sha256": "95df6b95e4e1e5e988bd062d6ab03d29176921778960baee911b983e754241c5",
+      "bytes": 14129
+    },
+    "data/results/k_eff/termination_20261029/confirm_result.json": {
+      "sha256": "33e4e6526e9c5db2a4f5c38877c58ba59f6e761051d70649ff6c1133f6b66d0b",
+      "bytes": 11016
+    },
+    "data/results/k_eff/termination_20261029/log.jsonl": {
+      "sha256": "a7ae5d4ea073239ede2ae2f9d7af1121c3a32102602a349253857949cb2ff240",
+      "bytes": 13442
+    },
+    "data/results/k_eff/termination_20261029/score_confirm.py": {
+      "sha256": "c1821efea9663b8a5c4e56852e355ffb1cd65c5a6730812f82967cfa95b60759",
+      "bytes": 5475
+    },
+    "data/results/k_eff/termination_20261029/score_term.py": {
+      "sha256": "639a355982b1ede7e779744053e311ebe534009b6ad476fbc3f06331748e1c11",
+      "bytes": 14193
+    },
+    "data/results/k_eff/termination_20261029/term_capture.py": {
+      "sha256": "0b39c364540641b0fb161139a2e121ed9c6f0f9b07f9fe87f73c4c2330948505",
+      "bytes": 12993
+    },
+    "data/results/k_eff/termination_20261029/term_result.json": {
+      "sha256": "305fb2cf3631f3718dc6b0e3e97f7b8b0471e3d7681d67e6d9c3283456cf12d7",
+      "bytes": 9997
+    },
+    "data/results/lab/100mm_plates/q_factor_plate_H_20260605_120816.json": {
+      "sha256": "ec08c62c6cf6bc163309062504a9c57ddd69bc39ef29cfb3d1df5a2bffa2c41d",
+      "bytes": 4697
+    },
+    "data/results/lab/100mm_plates/q_factor_plate_I_20260605_114525.json": {
+      "sha256": "8cc2b16ff982f6a5e39b9c34ca89d9bcc768c161cf0188f10923674946264907",
+      "bytes": 1634
+    },
+    "data/results/lab/25mm_plate/e3/e3_comparison_analysis.json": {
+      "sha256": "d78a55d14d5ce4adb5f389caedbf82be2b5ca6eca4496e9b512e6d7256bf17f5",
+      "bytes": 4522
+    },
+    "data/results/lab/25mm_plate/q_factor_20260605_121617.json": {
+      "sha256": "0144728cf3db934c98a824dce014abf6c5e84fd41d39547c0927900caa5e1514",
+      "bytes": 2039
+    },
+    "tools/k_eff_ft1_capture.py": {
+      "sha256": "05f3c36cf0c09b9294bd8463a14fb66b550958d3216e41eeb701ca6c9557862e",
+      "bytes": 25804
+    },
+    "simulations/cassette_preflight.py": {
+      "sha256": "d91bc1dc594f88192eabdbcb25554439aff43a041dc6f289152437e1630bc090"
+    },
+    "docs/CASSETTE_PREFLIGHT_PROTOCOL.md": {
+      "sha256": "78f984e6b9af6fb4e4725e6c2825ce1de7f88e217339266399545d4b9ee53d98"
+    }
+  },
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "seed": 20261212,
+  "protocol": "# Cassette and motherboard preflight | 2026-12-12\n\nOffline exploratory stress test before fabrication. Freeze these screens before running the new grid. Not a prospective hardware trial. Basis: [PR 18 build gates](COUPLED_CASSETTE_ACOUSTIC_GATEWAY_BUILD.md), [October corrections](lab_diary_20261029.md), [PR 19](https://github.com/miketierce/cwm/pull/19) and the [workload decision](WAVE_LOOKUP_DECISION_20261122.md). No hardware access, ordering or design release.\n\n## Decision rules\n\n- **G0, board screen.** Reject a trial drive configuration above 1 dB fundamental voltage loss or 10 mA peak sinusoidal current per port at 1.65 V peak. These are chosen design budgets, not device ratings. Report square-edge initial current separately. Flag receive loading above 1 dB. Reject timing skew above 5 degrees for coherent readout. Do not infer switch safety, noise, isolation or thermal compliance from ideal circuits.\n- **G2, detectability.** Require at least 10 dB cross-response above the matched electrical-only null including a noise floor in at least two of the four fixed October windows. Both gate states must be observable. Score the carrier and a fixed +/-0.5 linewidth RMS band; no peak search. Repeat after drift. Treat unknown normalized floors of 0.001, 0.01, 0.1 as stress levels, not measurements. A disconnected chain must fail.\n- **G3, geometry.** Require at least 20% paired improvement in cross-response at fixed nuisance parameters for a candidate placement advantage. Test sign reversal alone and bracket changed coupling separately. Do not assign any coupling multiplier to a real disc arrangement, rail or adhesive. No physical winner without replicates and held-out sessions.\n- **G4, gateway.** Require G2 and at least one observable window with >=6 dB absolute band contrast or >=30 degrees absolute wrapped carrier phase shift, same metric and sign after drift. Also require the complex carrier change to exceed 3 times the larger of drift, electrical-only change and assumed noise. Check an electrical-only broken-path control. Report stronger hypothetical gates separately, never as evidence for the measured termination. A visible carrier alone does not qualify.\n- **G5, history.** Predict the previous random binary input at intervals 0.2, 1 and 5 amplitude lifetimes with frozen readout on a second simulated session. Require >=10 percentage points over the better of a single oscillator and the matched electronic state-space comparator. A tie kills an advantage claim. Report free retention separately; it is not decode accuracy.\n- **G6, redundancy.** Screen loss of one or two outputs with a frozen decoder against matched digital masking. No physical redundancy claim from software removal. G1 reseating, G7 compiled weights and G8 energy/latency superiority stay open without independent physical evidence. No simulated pass alone authorizes fabrication.\n\nUse only historically accepted windows for calibration, preserve rejected windows in the provenance, and distinguish same-mount shifts from cross-hardware handling stress. Report denominators, negative controls, assumptions and per-case data. Finite-grid fractions are not probabilities. A failed screen kills only the specified claim in this model and envelope. Changing thresholds or fitting new mechanisms after seeing results requires a separate run."
+}

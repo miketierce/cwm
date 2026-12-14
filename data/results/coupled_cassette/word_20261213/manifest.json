@@ -1,0 +1,88 @@
+{
+  "audit": {
+    "58510": {
+      "frequency_hz": 58522.99117510451,
+      "kept": [
+        {
+          "S2": 2,
+          "N": 3
+        },
+        {
+          "S2": 5,
+          "N": 5
+        }
+      ],
+      "excluded": 5,
+      "quiet_rms_mv": 0.7103558563869538,
+      "quiet_captures": 10,
+      "drive_ratio": 0.0065712021368154105,
+      "free_ratio": 0.4729797419701483,
+      "history_begin_us": 300,
+      "history_end_us": 2500,
+      "tx2_free_rms_mv": 652.2101012575955,
+      "eligible": false
+    },
+    "90615": {
+      "frequency_hz": 90647.48201438849,
+      "kept": [
+        {
+          "S2": 4,
+          "N": 4
+        },
+        {
+          "S2": 5,
+          "N": 5
+        }
+      ],
+      "excluded": 2,
+      "quiet_rms_mv": 0.8068603878389492,
+      "quiet_captures": 10,
+      "drive_ratio": 0.00048666500710378165,
+      "free_ratio": 0.24910108799174385,
+      "history_begin_us": 300,
+      "history_end_us": 2500,
+      "tx2_free_rms_mv": 648.3376377046092,
+      "eligible": true
+    }
+  },
+  "fit": {
+    "tau_ms": [
+      1.2292171929514615,
+      1.8190927499608813
+    ],
+    "offset_hz": [
+      15.562516974565163,
+      -38.81458850296793
+    ],
+    "held_relative_complex_error": [
+      0.3048576834056512,
+      0.10711509607832388
+    ]
+  },
+  "protocol": "# Post-hoc branch: a clocked phase-word detector | 2026-12-13\n\nThis follow-up is motivated by the [April matched-filter idea](lab_diary_20260408.md#L166), [chronological comparator](CASSETTE_HISTORY_PROTOCOL.md) and the observation that ignoring six middle launches can solve an endpoint question. Freeze this contract before scoring words. Do not promote a post-hoc synthetic result to a measurement.\n\n**Workload.** An analog source of unknown binary phases relative to the wire presents eight symbols in a known frame at 250 us spacing. Detect `++-+---+` or its global inversion, at one scheduled intensity reading after the frame. This is a polarity-invariant synchronization flag, not arbitrary word recovery, sliding acquisition or a nonvolatile key. Every symbol matters. Target membership is 2/256 for uniformly distributed signs. A detector seeing only the first and last cannot solve the task. A digital system already holding the bits should use direct equality.\n\n**Radar / communications arm:** precompute a fixed sign pattern times the phase conjugate of each trained burst response, equalizing each symbol's contribution to the weakest one. Compare both drives, each single drive, sign coding without compensating decay, no code, and a two-path receiver null at the trained target. For the null use uniformly spaced roots of unity as the desired contributions. Include a matched electronic dot product, an isolated coherent sign-estimation baseline and scalar incoherent/absent-path controls. Never normalize by the test word. Cap each launch norm at one in normalized archived channel units, log total squared command.\n\n**Scores:** isolate-frame truth table for all 256 words and a balanced mixture of targets, single flips, other equal-count permutations and other words under three new random seeds. Include both polarities in every group. Count errors by class, plus balanced accuracy, worst single-flip position and the false-alarm consequence under uniform all-word traffic. For selection require >=95% target sensitivity, <=1% false accepts in **every** negative group, >=95% specificity for each one-symbol change, chance signal-free controls, every repeat. Report precision at a 1/128 target prior, not just balanced accuracy. The threshold is fixed from training-only noiseless closest non-target vs weakest target. Cost advantage requires beating the matched electronic comparisons, not merely demonstrating a clean projection.\n\nKeep the separate early/late templates, 200 us bursts, 350 us post-stop tick, inferred quiet RMS, 0.5 us differential phase-offset RMS, +/-10% launch amplitude spread, and the +3%/+5 degree TX1 stress. Compare ideal, variable, differential error and +/-8% whole-frame receiver gain drift. No receiver gain correction unless separately marked. Include the observed-window-only diagnostic, then both extrapolated tail stresses at 0, 1, 2.5 and 5 ms extra idle time. Test simple fixed sign comparisons and preserve failed arms. All designs and thresholds are trained without knowledge of the unknown input. Calibration costs, continuous phase availability and later electronic recovery are open.",
+  "code": [
+    1.0,
+    1.0,
+    -1.0,
+    1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    1.0
+  ],
+  "hashes": {
+    "analysis/cassette_word_study.py": "2dc1be7ea25a9fa6fee1912948a4d10adb71bc7adfe4c9f4f1d8a30d7ff6ccbb",
+    "docs/CASSETTE_WORD_PROTOCOL.md": "39c58990c7f77a830eb5f03383015e14076a6dab6631268cfc906ad1f25b5492",
+    "data/raw/k_eff/nullring_20261029/null_20261029_141642.npz": "422263646883fcc7691c3f19b37a2b4565c82c419b6333be2ddd3373d88074eb",
+    "data/results/k_eff/nullring_20261029/null_20261029_141642.npz": "d528604178d917ec74a49fb42c070a4daa1316d8e783960935c01a7b10e32faa",
+    "simulations/cassette_word.py": "1d4caf11b3739790c25f073219e53a384312e00f35d7024d76900443cb4f73d4",
+    "simulations/cassette_history.py": "9094269a7ed67ddc3c5349f66f7cddc1a5fa567898b926acf8328d94d98af7c0",
+    "analysis/cassette_history_archive.py": "df7b4a3307be89b667911d820e2a392d42f8990fee618f7940d6be788f4f4a6c",
+    "analysis/cassette_history_tail.py": "330e3008bcc76828573add2f59d3e4291febd3df019264f6a5e4185122a07476"
+  },
+  "counts": {
+    "truth": 1536,
+    "scores": 810,
+    "weights": 48
+  }
+}

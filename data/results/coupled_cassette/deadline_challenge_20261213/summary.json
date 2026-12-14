@@ -1,0 +1,84 @@
+{
+  "hashes": {
+    "cassette_deadline_challenge.py": "475e93e48dd43b7abec6dac1550ecbdfb32173b8cbc0def4d6bee8c2e8bdde4e",
+    "manifest.json": "a0cfee2ecfa33edb806c443dedeaae8b00f0bc8aa9fb1ee6ef7c8aea384c8f5d",
+    "packets.csv.gz": "d296cac852c7781cd56ba9c2910b5321ec2dfd55a8e4d6088104a400abeadf7c",
+    "timing.csv.gz": "1ee8213b3dd387d1bb27c2ac6def8c05e0fecbd0e64e470a4c6ed03f1535c38a"
+  },
+  "guards": {
+    "simultaneous": {
+      "designs": 576,
+      "nominal_margin": 47,
+      "held_no_jitter": 10,
+      "held_worst": 0
+    },
+    "staged": {
+      "designs": 576,
+      "nominal_margin": 2,
+      "held_no_jitter": 0,
+      "held_worst": 0
+    }
+  },
+  "passive": {
+    "open/fresh": {
+      "designs": 192,
+      "passes": 7,
+      "joint": 3
+    },
+    "open/amplitude": {
+      "designs": 192,
+      "passes": 5,
+      "joint": 1
+    },
+    "open/stronger": {
+      "designs": 192,
+      "passes": 8,
+      "joint": 3
+    },
+    "open/weaker": {
+      "designs": 192,
+      "passes": 9,
+      "joint": 3
+    },
+    "open/detuned": {
+      "designs": 192,
+      "passes": 6,
+      "joint": 2
+    },
+    "open/combined": {
+      "designs": 192,
+      "passes": 6,
+      "joint": 2
+    },
+    "retained/fresh": {
+      "designs": 192,
+      "passes": 6,
+      "joint": 6
+    },
+    "retained/amplitude": {
+      "designs": 192,
+      "passes": 0,
+      "joint": 0
+    },
+    "retained/stronger": {
+      "designs": 192,
+      "passes": 13,
+      "joint": 13
+    },
+    "retained/weaker": {
+      "designs": 192,
+      "passes": 0,
+      "joint": 0
+    },
+    "retained/detuned": {
+      "designs": 192,
+      "passes": 2,
+      "joint": 2
+    },
+    "retained/combined": {
+      "designs": 192,
+      "passes": 0,
+      "joint": 0
+    }
+  }
+}

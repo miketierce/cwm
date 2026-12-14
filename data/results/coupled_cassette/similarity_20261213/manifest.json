@@ -1,0 +1,92 @@
+{
+  "protocol": "# R19-R21: a clocked similarity front end | 2026-12-13\n\nOffline follow-up to the [word experiment](CASSETTE_HISTORY_RESULTS_20261213.md). Freeze these comparisons before evaluating new cases. Same eight analog phase signs after the wire tap, same template `++-+---+` or its global inverse, 200 us carrier bursts, 250 us slot spacing, first observation 350 us after the last burst. If the controller already has the signs, compare them directly. This is a proposed pre-conversion sensor operation, not a new memory claim or a reversal of the [November decision](WAVE_LOOKUP_DECISION_20261122.md). No device operation, build or order.\n\n## Shared contract\n\n- Use the previously selected 73.73 kHz single-TX profile. Freeze launch weights from the earlier grounded run. Use **all eight** later response estimates separately. Preserve the 16-frame modeled history, both tail lifetimes, original and combined drift stresses, 0.5 us RMS differential phase timing and +/-10% amplitude variation. Draw fresh signs, not prior trial scores. Pilot once per 68 unknown frames, through the same channel, including its own wake. Hold the pilot value causally. No per-unknown gain oracle or test-set threshold search.\n- Exhaustively balance all 256 sign words by random permutations; use three fresh seeds. Report matched conditions and raw counts, not independent hardware trials. Use an additional independent uniform-traffic stream to challenge any lead. Separate clipping, mismatch and other sensitivity checks from measurements. Require target and inverse to agree in the noiseless model. Receiver noise is an estimate from the old quiet records, not a calibrated short-burst noise model.\n- Fold Hamming distance under polarity: $d=(8-|w^Tx|)/2$, giving distances 0 to 4. **Keep the original exact-match problem.** Also test a distinct near-match workload ($d\\le1$), a three-way indicator (0, 1, 2+), and five levels. Use a matched electronic signed accumulator with the same input uncertainty, nominal target amplitude, detector noise and pilot treatment. Compare against count-only, newest-symbol, absent-field and incoherent controls. The extra physical work has no demonstrated advantage unless it beats the simpler reference on a specified resource at matched quality.\n\n## R19. Can complementary codes remove the idle gap?\n\nTest no extra idle, 1 ms and 2.5 ms idle between frames. Compare the original single projection, a plain two-lane split, a length-eight Golay complementary pair across successive frames, and two lanes with one alternating its sign each frame. Assume simultaneous phase-coherent paths, equal total squared drive, independent receiver noise, coherent combination **before** intensity detection. Charge both paths. Include the negative control of summing powers without cross-lane phase. Test equal paths and a gain/phase/tail mismatch; these are virtual copies, not two measured devices. Distinguish zero summed autocorrelation over a code period from cancellation on every frame. Do not assume the streams can be replayed or duplicated for free.\n\nScreen for >=6 dB reduction in old-frame RMS relative to the plain split at the same timing and <=1 dB current-frame penalty. Also require the shorter-gap arm to meet the same decision screens as the 2.5 ms reference. Count failed cases and worst-case stability under mismatch. A quieter but less discriminating output is not a win.\n\n## R20. How much similarity does one tick contain?\n\nUse squared correlation midpoints between adjacent ideal levels with pilot scaling, and the observed linear detector as the electronic control. Compare one intensity with multiple time projections of the **same field**. Keep tap ages inside the archived primary support for the current frame, charge the extra read time and correlated noise, and compare one sample at the same slower cadence. Fit any extra readout on the earlier run only. Require at least +5 percentage points median paired macro-recall over the one-reading comparator to credit multiple projections. Exact-match and near-match errors remain separate.\n\n## R21. What must cross the digital boundary?\n\nReport the full distance confusion matrix and thresholds. For exact detection require >=95% sensitivity and <=1% false accepts in each non-target distance class. For the near flag require >=95% recall **separately** on distances 0 and 1, <=1% false accepts **separately** on 2, 3 and 4, and >=95% precision under uniform traffic. For three and five classes require >=95% recall in every class. Require absent-field, incoherent and sign-count-independent controls within five percentage points of balanced chance on the binary tasks. Report any class-count correlation as a confound, not as evidence for interference. Report passes across all seeds, captures and tail stresses, not just pooled results.\n\nStress the analog comparator with fixed relative threshold offsets of +/-2% of full intensity and finite readout resolution. Distinguish required projections, coherent receivers, comparators, calibration words, emitted bits per decision, nominal unknown frames/s, and duty/effort. Do not translate bit counts to power savings or pretend an intensity estimate costs zero. Require identical electronic controls and physical electrical-only negatives before recommending a build. Archive follow-ups separately and keep earlier scores intact.",
+  "hashes": {
+    "data/raw/k_eff/termination_20261029/F2_20261029_215522.npz": "6f5bdba0b9e32d2ba17902eda2a4c4c3ddb146c50038a15b62d66df36032bafe",
+    "data/results/k_eff/termination_20261029/F2_20261029_215522.npz": "fa46f1f57a3c9daeac894f8473f70b3960fe5853c4c0e0e7464444d4cf6d2dc1",
+    "data/raw/k_eff/termination_20261029/F2_20261029_221306.npz": "b339728e93a9a5e103811c4116a5dd0668ee2ea9a64447bdcd54cc9569552bd9",
+    "data/results/k_eff/termination_20261029/F2_20261029_221306.npz": "95df6b95e4e1e5e988bd062d6ab03d29176921778960baee911b983e754241c5",
+    "docs/CASSETTE_SIMILARITY_PROTOCOL.md": "3cc4b01d3b492f9adde5b38bd54c0861effb7039beb73764a003382cf629ecbb",
+    "analysis/cassette_similarity_study.py": "3c6e46e86ea6579f5667b44489a829dc1d6278891b3f67be148d4654984dc678",
+    "analysis/cassette_history_archive.py": "df7b4a3307be89b667911d820e2a392d42f8990fee618f7940d6be788f4f4a6c",
+    "analysis/cassette_history_tail.py": "330e3008bcc76828573add2f59d3e4291febd3df019264f6a5e4185122a07476",
+    "analysis/cassette_word_carriers.py": "93f341cb0f367319cdf96dd7a0b4f1088d953547e9b712363ef40a383ddce95c",
+    "analysis/cassette_word_challenge.py": "067ecfe1e5b205330bccd8886aa25a98968843b9e32dbebe6f984c4f0803ed69",
+    "analysis/cassette_word_replay.py": "b02b18583aac61749a25be0baec832ee0bd1f1cc4e7ac47418902c8feed7b51b",
+    "simulations/cassette_similarity.py": "1c8b9b0c5558b425a7f4149f1bb5a312040ae6d83c22122cf06d7140befb187d",
+    "simulations/cassette_history.py": "1c820f9a23e2336e655d0bd7cfdc79b8c524cd3c34991fdbf5ab271016235514",
+    "simulations/cassette_relational.py": "8a71819158048c6ea0780cafbf28253035612e772ca9a28959398c5f1dae2ff4",
+    "simulations/cassette_word.py": "1d4caf11b3739790c25f073219e53a384312e00f35d7024d76900443cb4f73d4",
+    "simulations/coupled_cassette.py": "4a6e38b7cfd705544654220c0854e9d85bc2fd1349b7e70d5f83aa42001449a2"
+  },
+  "seed": 21461213,
+  "blocks": 256,
+  "block_size": 68,
+  "repeats": 3,
+  "python": "3.9.6",
+  "scipy": "1.13.1",
+  "numpy": "2.0.2",
+  "window": "F2:73500",
+  "frequency_hz": 73727.32592159158,
+  "noise_mv": 1.9615079524101984,
+  "test_captures": 8,
+  "tail_fit": {
+    "tau_ms": [
+      1.2789003579216143
+    ],
+    "offset_hz": [
+      25.697844044585807
+    ],
+    "held_relative_complex_error": [
+      0.1770547698536147
+    ]
+  },
+  "projection_weights": [
+    0.9960987951528124,
+    0.0023967789729703692,
+    0.001174743844602241
+  ],
+  "offsets_us": [
+    0,
+    90,
+    180
+  ],
+  "noise_correlation": [
+    [
+      1.0,
+      0.7142743851618433,
+      0.24148788751669684
+    ],
+    [
+      0.7142743851618433,
+      1.0,
+      0.7142743851618433
+    ],
+    [
+      0.24148788751669684,
+      0.7142743851618433,
+      1.0
+    ]
+  ],
+  "thresholds": [
+    0.78125,
+    0.40625,
+    0.15625,
+    0.03125
+  ],
+  "count_control": {
+    "exact": {
+      "ba": 0.8661417322834646,
+      "accepted_counts": [
+        4
+      ]
+    },
+    "near": {
+      "ba": 0.7427637721755369,
+      "accepted_counts": [
+        3,
+        5
+      ]
+    }
+  },
+  "squared_command": 3.3533296671568364
+}

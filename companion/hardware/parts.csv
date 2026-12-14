@@ -1,0 +1,22 @@
+Assembly,Part,Three-port pilot,Four-port expansion,Specification,Status,Source
+Motherboard,Carrier PCB,1,1,Shared carrier with separate mechanical supports and short analog routes. Populate A-C first; reserve D.,Layout open,#18
+Motherboard,Timing controller,1,1,Raspberry Pi Pico (RP2040) for shared timing and sequencing. ADC is multiplexed.,Reuse,#18
+Motherboard,Keyed receptacle,1,1,Matched to cassette interposer; independent port pairs. Connector does not carry the glass.,Pinout open,#18
+Motherboard,Drive paths,3,4,Current-limited excitation per port. Size for measured PZT capacitance and peak swing.,Functional channels,#18
+Motherboard,Switch networks,3,4,Break-before-make drive / listen / isolate / known shunt. High impedance at reset. ADG1419 family is a candidate only.,Functional channels,#18
+Motherboard,Protected RX paths,3,4,Input protection and local high-impedance buffer per port. OPA1654 candidate only. Keep outputs independent.,Functional channels,#18
+Motherboard,Known loads,3 sets,4 sets,Calibrated resistive or reactive shunt options. Never short an active drive.,Values open,#18
+Motherboard,Electrical reference,1,1,Independent raw excitation tap for phase and feedthrough controls.,Functional channel,#18
+Motherboard,Diagnostic outputs,4,5,One per buffered receiver plus reference. Panel BNC shown as a packaging option.,Proposed count,#18
+Motherboard,Power and passives,1 set,1 set,Current-limited supply with compatible rails and local bypass / bias networks. Verify ratings and offsets.,Design open,#18
+Per cartridge,Glass microscope slides,3,4,Measure composition and actual length / width / thickness. A drive; B boundary; C sense; D expansion.,Measure,#18
+Per cartridge,Brass-backed PZT discs,3,4,One bidirectional disc per slide. Measure diameter mass capacitance and polarity. Alternate ends or align all.,Measure,#18
+Per cartridge,Gap spacers,2 sets,3 sets,One inert spacer set per interface; clear ceramic solder and leads. Record actual gap.,Fit to stack,#18
+Per cartridge,Bond material,1 set,1 set,Controlled thin PZT bonds and measured edge-adjacent pads for bonded trial. Compare dry retention.,Process open,#18
+Per cartridge,Fixture,1 set,1 set,Two rails for flat stack OR one rail for upright variant; compliant external support and retention independent of pins.,Choose one,#18
+Per cartridge,Insulated lead pairs,3,4,One short strain-relieved pair per port along inactive edge. Keep moving faces clear.,Fit to stack,#18
+Per cartridge,Keyed interposer,1,1,Soldered PCB with mating plug. Record cassette ID port map and calibration; 2.54 mm headers for trial fit only.,Pinout open,#18
+Bench,PicoScope,1,1,Independent waveform checks; simultaneous capture of all outputs requires sufficient synchronized channels.,Reuse,#18
+Bench,Null controls,1 set,1 set,Dummy capacitor matched to measured PZT and lifted or unplugged transducer; check current limits and receiver health first.,Verify now,#18 / #19
+Bench,Diagnostic cables,4,5,Short shielded leads for independent outputs plus electrical reference if all connected.,Proposed count,#18
+Optional,Feature electronics,0,0,AD9833 source / AD7380 acquisition / TLV3501 comparator are candidates only. Defer mixer and I/Q until characterized.,Not included,#18

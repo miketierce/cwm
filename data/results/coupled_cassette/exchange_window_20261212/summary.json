@@ -1,0 +1,158 @@
+{
+  "anchors": [
+    {
+      "window": "F2:73500",
+      "frequency_hz": 73737.0683675743,
+      "tau_s": 0.0012668845347427206,
+      "quality": 293.4761237613851,
+      "paired_tau_ratio": 1.0618079136784457,
+      "frequency_shift_hz": 20.894739834868233,
+      "shift_linewidths": 0.0831617989363449,
+      "between_run_shift_difference_hz": -0.0829060379328439,
+      "between_run_tau_ratio_difference": -0.001372501172138385,
+      "between_run_frequency_displacement_hz": 0.33541964687174186
+    },
+    {
+      "window": "F2:90500",
+      "frequency_hz": 90594.31912474976,
+      "tau_s": 0.0014091797543252498,
+      "quality": 401.0672803727049,
+      "paired_tau_ratio": 1.0689254095629879,
+      "frequency_shift_hz": 39.735334884840995,
+      "shift_linewidths": 0.17591105988684544,
+      "between_run_shift_difference_hz": -0.954228782444261,
+      "between_run_tau_ratio_difference": 0.0037318828059638154,
+      "between_run_frequency_displacement_hz": 0.5941552097501699
+    },
+    {
+      "window": "F2:105000",
+      "frequency_hz": 105091.00769191585,
+      "tau_s": 0.0010618017017159998,
+      "quality": 350.5571634614463,
+      "paired_tau_ratio": 1.1506160563820425,
+      "frequency_shift_hz": 22.94651001979946,
+      "shift_linewidths": 0.07654378467339928,
+      "between_run_shift_difference_hz": -0.34671341293142177,
+      "between_run_tau_ratio_difference": -3.4220559870457024e-05,
+      "between_run_frequency_displacement_hz": 0.6759650821913965
+    },
+    {
+      "window": "F2:116500",
+      "frequency_hz": 116404.52128767227,
+      "tau_s": 0.0014053605976446905,
+      "quality": 513.934171403432,
+      "paired_tau_ratio": 0.99028737135999,
+      "frequency_shift_hz": 28.962793680242612,
+      "shift_linewidths": 0.12787277682108747,
+      "between_run_shift_difference_hz": 0.9203745061822701,
+      "between_run_tau_ratio_difference": -0.009924219779534171,
+      "between_run_frequency_displacement_hz": 1.1882736558181932
+    }
+  ],
+  "lag_us": 200,
+  "cases": 1296,
+  "hashes": {
+    "analysis/cassette_exchange_window.py": "7c4326c635011f88d5574ecfa5012b3d0ed06ac32e560ad8e5e371d4d09fc292",
+    "simulations/cassette_exchange.py": "6203ca12252e629d9a255e02d44b6ff7b6640689af758074ebec3b6f47b9a591"
+  },
+  "coupling": {
+    "3.0": {
+      "clean": 180,
+      "delivered": 0,
+      "closure": 0,
+      "isolated_joint": 0,
+      "calibrated_joint": 0,
+      "calibrated_closure": 0
+    },
+    "4.0": {
+      "clean": 180,
+      "delivered": 21,
+      "closure": 0,
+      "isolated_joint": 13,
+      "calibrated_joint": 13,
+      "calibrated_closure": 0
+    },
+    "5.0": {
+      "clean": 156,
+      "delivered": 88,
+      "closure": 0,
+      "isolated_joint": 56,
+      "calibrated_joint": 60,
+      "calibrated_closure": 0
+    },
+    "6.0": {
+      "clean": 144,
+      "delivered": 96,
+      "closure": 21,
+      "isolated_joint": 60,
+      "calibrated_joint": 64,
+      "calibrated_closure": 11
+    },
+    "8.0": {
+      "clean": 144,
+      "delivered": 122,
+      "closure": 37,
+      "isolated_joint": 84,
+      "calibrated_joint": 86,
+      "calibrated_closure": 34
+    },
+    "10.0": {
+      "clean": 144,
+      "delivered": 135,
+      "closure": 27,
+      "isolated_joint": 70,
+      "calibrated_joint": 75,
+      "calibrated_closure": 25
+    }
+  },
+  "floor": {
+    "0.0": {
+      "clean": 216,
+      "delivered": 115,
+      "closure": 25,
+      "isolated_joint": 115,
+      "calibrated_joint": 115,
+      "calibrated_closure": 25
+    },
+    "0.005": {
+      "clean": 216,
+      "delivered": 114,
+      "closure": 25,
+      "isolated_joint": 105,
+      "calibrated_joint": 110,
+      "calibrated_closure": 25
+    },
+    "0.01": {
+      "clean": 216,
+      "delivered": 111,
+      "closure": 25,
+      "isolated_joint": 59,
+      "calibrated_joint": 67,
+      "calibrated_closure": 18
+    },
+    "0.02": {
+      "clean": 216,
+      "delivered": 106,
+      "closure": 10,
+      "isolated_joint": 4,
+      "calibrated_joint": 6,
+      "calibrated_closure": 2
+    },
+    "0.05": {
+      "clean": 84,
+      "delivered": 16,
+      "closure": 0,
+      "isolated_joint": 0,
+      "calibrated_joint": 0,
+      "calibrated_closure": 0
+    },
+    "0.1": {
+      "clean": 0,
+      "delivered": 0,
+      "closure": 0,
+      "isolated_joint": 0,
+      "calibrated_joint": 0,
+      "calibrated_closure": 0
+    }
+  }
+}

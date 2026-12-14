@@ -158,3 +158,11 @@ Carlo errors, and binary partial-query helpers discarded imaginary components.
 Both now raise ValueError, with regression coverage. Zero signal energy remains
 a valid chance-level control. Stored studies used real inputs and finite positive
 energy; their frozen source and result files are preserved as run records.
+
+## Workload follow-up, 2026-11-23
+
+The [provisional vector workload and first results](VECTOR_LOOKUP_WORKLOAD_20261123.md)
+establish a measured digital baseline on public SIFT-small data. Indexed search
+meets that small proxy's preliminary recall and latency screen. This is progress
+on baseline definition, not validation of orbital demand, nonvolatile physical
+programming or an energy advantage. Mechanism expansion remains paused.

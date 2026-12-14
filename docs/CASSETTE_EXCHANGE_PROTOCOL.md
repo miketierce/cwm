@@ -1,0 +1,23 @@
+# Two maintained chambers and a revolving boundary | 2026-12-12
+
+Offline continuation of [R8](CASSETTE_RELATIONAL_RESULTS_20261212.md). The electrical path is a common clock and a readout of what was driven. The question is whether opening a boundary moves an already excited field, and whether that helps change two independently sustained levels. Freeze these comparisons before the new runs. This is exploratory simulation, not a registered physical trial.
+
+Keep the three complex narrowband modes: left chamber L, boundary B and right chamber R. Give L and R separate coherent drives. One effective mode represents each region, not a full spatial cavity. Keep the four accepted [October anchors](lab_diary_20261029.md#L430), existing coupling, mismatch and loss scales. A change to the electrical termination of B is the old control. Independently shutting either mechanical link is a **new, unmeasured actuator**. Both conservative coupling and dissipative link loss scale with the link opening. Include an imperfect closure. 100% means a calibrated squared envelope, not a nonlinear ceiling. Report B separately. Use continuous state and check the field balance against forcing, decay and link loss. No drive work or internal field ground truth may be fed to a controller.
+
+## R9. Exchange with both sources off
+
+Prepare unit activity at one end, zero elsewhere. Mute both drives. Compare closed, permanently open, historical termination, open both links then close, and admit to B then release to the receiving side without overlapping openings. Reverse the experiment. Select a duration on the nominal model for each design and freeze it on shifted trials. Include a nonzero closure floor, uncertain links and timing penalties. Score the receiver **relative to the initial total**, not only to what little remains. Record activity left in B and the donor, dissipated fraction and integrated flow. A disconnected ideal control must transmit zero; a passive coast must not gain total activity.
+
+Require at least 10% of initial activity at the receiving end 0.2 amplitude lifetimes after the scheduled transfer, in both directions. Require a gain of at least 5 percentage points over leaving both links open at that same observation time for credit to closure. Compare also with the best calibrated always-open observation time. A useful staged shuttle must beat simultaneous opening by 5 points under matched conditions. A transient difference on schedule reversal is not passive nonreciprocity.
+
+## R10. Fill, maintain and reverse a differential
+
+Fill both ends to calibrated full, then back off independently to 75% and 25%. Request the reverse while retaining the same phase relationship. Compare holding the old source commands and moving only the boundary against swapping the drive levels with a closed boundary, and against the same drive swap assisted by a temporary opening. Use the same time and command limits. Keep a zero-change control. Test four relative phases including both signs of quadrature. Score both end levels, not a single change at a quiet pickup. Keep source command effort and actual modeled forcing contributions separate.
+
+Report preparation before the request. Require both ends within five percentage points of target on at least 90% of the final five lifetimes of a ten-lifetime hold. Also score the mean absolute error across both ends in the first two lifetimes. Require a median paired error reduction of at least 20% over independent drive alone, no increase in median command effort and no reduction in successful holds before crediting the boundary. Report unsuccessful preparations and no-op behavior; do not select cases by their test outcomes.
+
+## R11. Does seeing the state help?
+
+Give an observer a noisy, electrically referenced sample of the existing fields, not the unknown disturbance. Compare using this sample to decide whether to open with a command-only decision, the same choices replayed on different trials, and never opening. Freeze the model used for decisions before evaluation. Apply the same perturbations and delays to matched comparisons. Require at least 10% median paired reduction of two-lifetime error over the strongest of those controls without extra drive or worse hold performance. Test whether an observation shared by all trials (no disturbance) leaves any benefit. A numerical model of a valve is not proof of a realizable switch or a cheaper controller.
+
+These are engineering screens on scenario grids, not probabilities of hardware success. Preserve negative results. Record any result-driven follow-up separately. No new bench operation, purchasing or fabrication.

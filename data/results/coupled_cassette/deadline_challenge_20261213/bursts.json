@@ -1,0 +1,155 @@
+{
+  "candidates": [
+    [
+      "F2:73500",
+      "3.0",
+      "0.0",
+      "1500"
+    ],
+    [
+      "F2:90500",
+      "3.0",
+      "0.0",
+      "1500"
+    ],
+    [
+      "F2:105000",
+      "3.0",
+      "0.0",
+      "1000"
+    ],
+    [
+      "F2:116500",
+      "3.0",
+      "0.0",
+      "1500"
+    ]
+  ],
+  "trials": 1728,
+  "screens": [
+    {
+      "mode": "area",
+      "width_us": 50,
+      "robust": 3,
+      "passes": 214,
+      "medians": {
+        "intensity": 0.990870442867629,
+        "stored": 1.0,
+        "two": 0.9961315280464217
+      }
+    },
+    {
+      "mode": "bounded",
+      "width_us": 50,
+      "robust": 0,
+      "passes": 0,
+      "medians": {
+        "intensity": 0.5603012248208151,
+        "stored": 0.7131134299883126,
+        "two": 0.5601461683256486
+      }
+    },
+    {
+      "mode": "area",
+      "width_us": 100,
+      "robust": 3,
+      "passes": 213,
+      "medians": {
+        "intensity": 0.9909149403246555,
+        "stored": 1.0,
+        "two": 0.9961219903936762
+      }
+    },
+    {
+      "mode": "bounded",
+      "width_us": 100,
+      "robust": 0,
+      "passes": 0,
+      "medians": {
+        "intensity": 0.6654780543583014,
+        "stored": 0.9214739104056537,
+        "two": 0.6677800038521031
+      }
+    },
+    {
+      "mode": "area",
+      "width_us": 200,
+      "robust": 3,
+      "passes": 211,
+      "medians": {
+        "intensity": 0.9912260624093996,
+        "stored": 1.0,
+        "two": 0.9961107010786365
+      }
+    },
+    {
+      "mode": "bounded",
+      "width_us": 200,
+      "robust": 0,
+      "passes": 0,
+      "medians": {
+        "intensity": 0.8142950187847487,
+        "stored": 0.9971311160611414,
+        "two": 0.8196959102016022
+      }
+    },
+    {
+      "mode": "area",
+      "width_us": 400,
+      "robust": 3,
+      "passes": 198,
+      "medians": {
+        "intensity": 0.9902685587853819,
+        "stored": 1.0,
+        "two": 0.9961475350759598
+      }
+    },
+    {
+      "mode": "bounded",
+      "width_us": 400,
+      "robust": 0,
+      "passes": 59,
+      "medians": {
+        "intensity": 0.9366094551316788,
+        "stored": 1.0,
+        "two": 0.9529978558448956
+      }
+    }
+  ],
+  "noise_challenge": [
+    {
+      "noise_rms": 0.01,
+      "cases": 216,
+      "median": 0.9366094551316788,
+      "passes": 59,
+      "robust": 0
+    },
+    {
+      "noise_rms": 0.005,
+      "cases": 216,
+      "median": 0.9776983927147593,
+      "passes": 189,
+      "robust": 1
+    },
+    {
+      "noise_rms": 0.0025,
+      "cases": 216,
+      "median": 0.9892709433665459,
+      "passes": 197,
+      "robust": 2
+    },
+    {
+      "noise_rms": 0.0,
+      "cases": 216,
+      "median": 0.9918495089799169,
+      "passes": 198,
+      "robust": 3
+    }
+  ],
+  "hashes": {
+    "cassette_deadline_bursts.py": "92efd10287ff3d288e70c4d2382cb2ab99ebf5c73c926ac1387d9a8d2687b678",
+    "robustness.csv.gz": "2c281c71eb71fd346b0ac6a0fc464abd5a78a8c4467e2b6920dddf89ca7ac402",
+    "manifest.json": "a0cfee2ecfa33edb806c443dedeaae8b00f0bc8aa9fb1ee6ef7c8aea384c8f5d",
+    "cassette_deadline_challenge.py": "475e93e48dd43b7abec6dac1550ecbdfb32173b8cbc0def4d6bee8c2e8bdde4e"
+  }
+}

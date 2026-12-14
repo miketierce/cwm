@@ -1,0 +1,162 @@
+{
+  "duty": {
+    "historical/0.0": {
+      "local_ok": 0,
+      "field_ok": 0,
+      "both": 0
+    },
+    "historical/1.0": {
+      "local_ok": 0,
+      "field_ok": 0,
+      "both": 0
+    },
+    "historical/4.0": {
+      "local_ok": 0,
+      "field_ok": 0,
+      "both": 0
+    },
+    "one_linewidth/0.0": {
+      "local_ok": 65,
+      "field_ok": 8,
+      "both": 4
+    },
+    "one_linewidth/1.0": {
+      "local_ok": 22,
+      "field_ok": 8,
+      "both": 0
+    },
+    "one_linewidth/4.0": {
+      "local_ok": 5,
+      "field_ok": 4,
+      "both": 0
+    }
+  },
+  "source": {
+    "10/True/fixed": {
+      "cases": 432,
+      "both": 60,
+      "local_mae": 0.05094384103786546,
+      "effort": 12.999999999999986
+    },
+    "10/True/amplitude": {
+      "cases": 432,
+      "both": 180,
+      "local_mae": 0.012807599770714155,
+      "effort": 13.202801613027438
+    },
+    "10/True/complex": {
+      "cases": 432,
+      "both": 200,
+      "local_mae": 0.017980805889699872,
+      "effort": 13.2030543996666
+    },
+    "10/False/fixed": {
+      "cases": 432,
+      "both": 60,
+      "local_mae": 0.05100663967307263,
+      "effort": 4.999999999999999
+    },
+    "10/False/amplitude": {
+      "cases": 432,
+      "both": 188,
+      "local_mae": 0.013164718403175325,
+      "effort": 5.203014545396862
+    },
+    "10/False/complex": {
+      "cases": 432,
+      "both": 204,
+      "local_mae": 0.01807890799148889,
+      "effort": 5.203267347347431
+    },
+    "1/True/fixed": {
+      "cases": 432,
+      "both": 180,
+      "local_mae": 0.01849785277211402,
+      "effort": 12.999999999999986
+    },
+    "1/True/amplitude": {
+      "cases": 432,
+      "both": 156,
+      "local_mae": 0.018923771420589312,
+      "effort": 13.204641592934733
+    },
+    "1/True/complex": {
+      "cases": 432,
+      "both": 96,
+      "local_mae": 0.03153962691901996,
+      "effort": 13.204282255398006
+    },
+    "1/False/fixed": {
+      "cases": 432,
+      "both": 180,
+      "local_mae": 0.02022307992791772,
+      "effort": 4.999999999999999
+    },
+    "1/False/amplitude": {
+      "cases": 432,
+      "both": 156,
+      "local_mae": 0.018855221866942898,
+      "effort": 5.204839854817082
+    },
+    "1/False/complex": {
+      "cases": 432,
+      "both": 96,
+      "local_mae": 0.0315936967517725,
+      "effort": 5.204495202835779
+    }
+  },
+  "anchors": [
+    {
+      "window": "F2:73500",
+      "frequency_hz": 73737.0683675743,
+      "tau_s": 0.0012668845347427206,
+      "quality": 293.4761237613851,
+      "paired_tau_ratio": 1.0618079136784457,
+      "frequency_shift_hz": 20.894739834868233,
+      "shift_linewidths": 0.0831617989363449,
+      "between_run_shift_difference_hz": -0.0829060379328439,
+      "between_run_tau_ratio_difference": -0.001372501172138385,
+      "between_run_frequency_displacement_hz": 0.33541964687174186
+    },
+    {
+      "window": "F2:90500",
+      "frequency_hz": 90594.31912474976,
+      "tau_s": 0.0014091797543252498,
+      "quality": 401.0672803727049,
+      "paired_tau_ratio": 1.0689254095629879,
+      "frequency_shift_hz": 39.735334884840995,
+      "shift_linewidths": 0.17591105988684544,
+      "between_run_shift_difference_hz": -0.954228782444261,
+      "between_run_tau_ratio_difference": 0.0037318828059638154,
+      "between_run_frequency_displacement_hz": 0.5941552097501699
+    },
+    {
+      "window": "F2:105000",
+      "frequency_hz": 105091.00769191585,
+      "tau_s": 0.0010618017017159998,
+      "quality": 350.5571634614463,
+      "paired_tau_ratio": 1.1506160563820425,
+      "frequency_shift_hz": 22.94651001979946,
+      "shift_linewidths": 0.07654378467339928,
+      "between_run_shift_difference_hz": -0.34671341293142177,
+      "between_run_tau_ratio_difference": -3.4220559870457024e-05,
+      "between_run_frequency_displacement_hz": 0.6759650821913965
+    },
+    {
+      "window": "F2:116500",
+      "frequency_hz": 116404.52128767227,
+      "tau_s": 0.0014053605976446905,
+      "quality": 513.934171403432,
+      "paired_tau_ratio": 0.99028737135999,
+      "frequency_shift_hz": 28.962793680242612,
+      "shift_linewidths": 0.12787277682108747,
+      "between_run_shift_difference_hz": 0.9203745061822701,
+      "between_run_tau_ratio_difference": -0.009924219779534171,
+      "between_run_frequency_displacement_hz": 1.1882736558181932
+    }
+  ],
+  "hashes": {
+    "analysis/cassette_door.py": "454a2ab547f2eae69256b7486dde87b852fb7cee17c4a16b999f43978e463b8a",
+    "simulations/cassette_relational.py": "8a71819158048c6ea0780cafbf28253035612e772ca9a28959398c5f1dae2ff4"
+  }
+}

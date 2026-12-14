@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CWM | Hardware atlas</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <div class="brand"><i data-lucide="audio-lines"></i>CWM <span>Hardware atlas</span></div>
+    <nav aria-label="Assembly">
+      <button data-view="board">Motherboard</button>
+      <button data-view="cartridge">Cartridge</button>
+      <button data-view="mems">MEMS stack</button>
+    </nav>
+    <button id="parts" class="primary"><i data-lucide="list-tree"></i>Parts list</button>
+  </header>
+  <main>
+    <section id="stage" aria-label="Interactive 3D assembly">
+      <div class="heading"><small id="scale"></small><h1></h1></div>
+      <div id="viewport"></div>
+      <div class="tools">
+        <button id="reset" title="Reset camera" aria-label="Reset camera"><i data-lucide="scan"></i></button>
+        <button id="spin" title="Auto-rotate" aria-label="Auto-rotate" aria-pressed="false"><i data-lucide="rotate-3d"></i></button>
+        <button id="minus" title="Zoom out" aria-label="Zoom out"><i data-lucide="minus"></i></button>
+        <button id="plus" title="Zoom in" aria-label="Zoom in"><i data-lucide="plus"></i></button>
+        <button id="explode" title="Assemble or explode" aria-label="Assemble or explode"><i data-lucide="layers-3"></i></button>
+        <label for="spread">Explode</label><input type="range" id="spread" min="0" max="100" value="0"><output for="spread"></output>
+      </div>
+      <small class="notice">Concept model &nbsp; / &nbsp; Not to scale</small>
+    </section>
+    <aside>
+      <section id="settings">
+        <h2>Configuration</h2>
+        <div class="switch"><button data-count="3">3-port pilot</button><button data-count="4">4-port board</button></div>
+        <div class="switch"><button data-pattern="alternating">Alternating</button><button data-pattern="aligned">Aligned</button></div>
+      </section>
+      <section>
+        <h2>Assembly <span id="count"></span></h2>
+        <div id="layers"></div>
+        <div id="details" aria-live="polite"><strong></strong><p></p></div>
+      </section>
+      <footer>
+        <button id="export"><i data-lucide="box"></i>Export model <small>GLB</small><i data-lucide="download"></i></button>
+        <div class="sources">Design proposals <a href="https://github.com/miketierce/cwm/pull/18" target="_blank" rel="noopener">#18</a> <a href="https://github.com/miketierce/cwm/pull/19" target="_blank" rel="noopener">#19</a></div>
+      </footer>
+    </aside>
+  </main>
+  <dialog aria-labelledby="bom-title">
+    <div class="dialog-top"><h2 id="bom-title">Macro parts list</h2><button id="csv"><i data-lucide="download"></i>CSV</button><button id="close" title="Close" aria-label="Close"><i data-lucide="x"></i></button></div>
+    <div class="scroll">
+      <p>One shared motherboard and one removable cartridge. Columns are alternatives, not additions. For a matched pair of aligned and alternating cartridges, double only the per-cartridge rows.</p>
+      <p>Quantities describe functions, not IC package counts. Measure glass, PZT capacitance and voltage swing before component selection. Verify receiver health under current limiting. No purchase approval or fabrication drawing.</p>
+      <table><thead></thead><tbody></tbody></table>
+    </div>
+  </dialog>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

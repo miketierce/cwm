@@ -1,0 +1,139 @@
+{
+  "inputs": {
+    "simulations/coupled_cassette.py": {
+      "sha256": "4a6e38b7cfd705544654220c0854e9d85bc2fd1349b7e70d5f83aa42001449a2",
+      "bytes": 37979
+    },
+    "data/raw/k_eff/nullring_20261029/null_20261029_141642.npz": {
+      "sha256": "422263646883fcc7691c3f19b37a2b4565c82c419b6333be2ddd3373d88074eb",
+      "bytes": 390626
+    },
+    "data/raw/k_eff/ringdown_20261029/F1_20261029_133846.npz": {
+      "sha256": "df1b5c5da5ac4c3ef904c107a5190b929ddc9e443f4cef1c26a51dea4f0f3fd6",
+      "bytes": 1092496
+    },
+    "data/raw/k_eff/ringdown_20261029/F2_20261029_134135.npz": {
+      "sha256": "2869ec6deecee0e223907048b99b1f7c9451f4043ec184da6ff19c3b35504f6c",
+      "bytes": 833365
+    },
+    "data/raw/k_eff/termination_20261029/F2_20261029_215522.npz": {
+      "sha256": "6f5bdba0b9e32d2ba17902eda2a4c4c3ddb146c50038a15b62d66df36032bafe",
+      "bytes": 1213798
+    },
+    "data/raw/k_eff/termination_20261029/F2_20261029_221306.npz": {
+      "sha256": "b339728e93a9a5e103811c4116a5dd0668ee2ea9a64447bdcd54cc9569552bd9",
+      "bytes": 1213341
+    },
+    "data/results/k_eff/nullring_20261029/log.jsonl": {
+      "sha256": "91aa2f98fff2b66eb39544aca32ab66af07e15f67d00214424524ea333ad1dff",
+      "bytes": 3376
+    },
+    "data/results/k_eff/nullring_20261029/null_20261029_141642.npz": {
+      "sha256": "d528604178d917ec74a49fb42c070a4daa1316d8e783960935c01a7b10e32faa",
+      "bytes": 3685
+    },
+    "data/results/k_eff/overnight_20261026/fit_zoom.py": {
+      "sha256": "003f95ccb4ea23d6854bed49304500cd49d160a34324737e26256a2b99f3c52e",
+      "bytes": 11858
+    },
+    "data/results/k_eff/ringdown_20261029/F1_20261029_133846.npz": {
+      "sha256": "e62ba245040b83cafc345b2dc732065d2129bd63ed3434e278ba8230a00b94f3",
+      "bytes": 17175
+    },
+    "data/results/k_eff/ringdown_20261029/F2_20261029_134135.npz": {
+      "sha256": "da421abd7c90440986650a613dd25fd81f493e1d751612453cdeb3567a3270fe",
+      "bytes": 12719
+    },
+    "data/results/k_eff/ringdown_20261029/log.jsonl": {
+      "sha256": "e10e74bf8ebd6b0143b54f68c94a7f6eef399f9ddcb770f886d67b792c443aad",
+      "bytes": 12040
+    },
+    "data/results/k_eff/ringdown_20261029/ring_capture.py": {
+      "sha256": "386ee6bf78088cd2590b011c8e987706a9ec8b05d1123debe0e6b382d014fde9",
+      "bytes": 20071
+    },
+    "data/results/k_eff/ringdown_20261029/ring_result.json": {
+      "sha256": "4ad83c0c9ab8f13ce0436bf2d045b677eaef6109be3d4d6ce18617ca63ae18fe",
+      "bytes": 18001
+    },
+    "data/results/k_eff/ringdown_20261029/score_ring.py": {
+      "sha256": "65e260cd6c671f9e76672928380b8c8a0b548c304e7c12a6757bfb068123fac3",
+      "bytes": 16754
+    },
+    "data/results/k_eff/termination_20261029/F2_20261029_215522.npz": {
+      "sha256": "fa46f1f57a3c9daeac894f8473f70b3960fe5853c4c0e0e7464444d4cf6d2dc1",
+      "bytes": 14197
+    },
+    "data/results/k_eff/termination_20261029/F2_20261029_221306.npz": {
+      "sha256": "95df6b95e4e1e5e988bd062d6ab03d29176921778960baee911b983e754241c5",
+      "bytes": 14129
+    },
+    "data/results/k_eff/termination_20261029/confirm_result.json": {
+      "sha256": "33e4e6526e9c5db2a4f5c38877c58ba59f6e761051d70649ff6c1133f6b66d0b",
+      "bytes": 11016
+    },
+    "data/results/k_eff/termination_20261029/log.jsonl": {
+      "sha256": "a7ae5d4ea073239ede2ae2f9d7af1121c3a32102602a349253857949cb2ff240",
+      "bytes": 13442
+    },
+    "data/results/k_eff/termination_20261029/score_confirm.py": {
+      "sha256": "c1821efea9663b8a5c4e56852e355ffb1cd65c5a6730812f82967cfa95b60759",
+      "bytes": 5475
+    },
+    "data/results/k_eff/termination_20261029/score_term.py": {
+      "sha256": "639a355982b1ede7e779744053e311ebe534009b6ad476fbc3f06331748e1c11",
+      "bytes": 14193
+    },
+    "data/results/k_eff/termination_20261029/term_capture.py": {
+      "sha256": "0b39c364540641b0fb161139a2e121ed9c6f0f9b07f9fe87f73c4c2330948505",
+      "bytes": 12993
+    },
+    "data/results/k_eff/termination_20261029/term_result.json": {
+      "sha256": "305fb2cf3631f3718dc6b0e3e97f7b8b0471e3d7681d67e6d9c3283456cf12d7",
+      "bytes": 9997
+    },
+    "data/results/lab/100mm_plates/q_factor_plate_H_20260605_120816.json": {
+      "sha256": "ec08c62c6cf6bc163309062504a9c57ddd69bc39ef29cfb3d1df5a2bffa2c41d",
+      "bytes": 4697
+    },
+    "data/results/lab/100mm_plates/q_factor_plate_I_20260605_114525.json": {
+      "sha256": "8cc2b16ff982f6a5e39b9c34ca89d9bcc768c161cf0188f10923674946264907",
+      "bytes": 1634
+    },
+    "data/results/lab/25mm_plate/e3/e3_comparison_analysis.json": {
+      "sha256": "d78a55d14d5ce4adb5f389caedbf82be2b5ca6eca4496e9b512e6d7256bf17f5",
+      "bytes": 4522
+    },
+    "data/results/lab/25mm_plate/q_factor_20260605_121617.json": {
+      "sha256": "0144728cf3db934c98a824dce014abf6c5e84fd41d39547c0927900caa5e1514",
+      "bytes": 2039
+    },
+    "tools/k_eff_ft1_capture.py": {
+      "sha256": "05f3c36cf0c09b9294bd8463a14fb66b550958d3216e41eeb701ca6c9557862e",
+      "bytes": 25804
+    },
+    "analysis/cassette_relational_study.py": {
+      "sha256": "9483fabf04b77a5700e5c5cc3a5edf32341b75733c829facb40ccd00b6dcd347"
+    },
+    "analysis/cassette_reference.py": {
+      "sha256": "13214fa1b87618cde63954a6d8bb0ba5fc191a887ee576defc61c5f3344a2605"
+    },
+    "docs/CASSETTE_RELATIONAL_PROTOCOL.md": {
+      "sha256": "96b7aa1797a2e834eceb281f25de6985f1cd6aa3b4e2c3f1baef296d1c7fdd66"
+    },
+    "simulations/cassette_relational.py": {
+      "sha256": "8a71819158048c6ea0780cafbf28253035612e772ca9a28959398c5f1dae2ff4"
+    },
+    "simulations/cassette_preflight.py": {
+      "sha256": "d91bc1dc594f88192eabdbcb25554439aff43a041dc6f289152437e1630bc090"
+    }
+  },
+  "protocol": "# Wire plus glass: relational observation protocol | 2026-12-12\n\nOffline, exploratory design frozen before running this study. Start from the [two paths](lab_diary_20261211_coupled_cassette.md#L9), not a race between implementations. The [prior preflight](CASSETTE_PREFLIGHT_RESULTS_20261212.md) tested a different claim: a digital realization of the same linear equations and known inputs reproduced the simulated history. Here the question is what the joint measurement tells an observer about a physical variable absent from the commands. Do not change the earlier G0-G8 decisions.\n\n## R0. Historical reality check\n\nUse both October 29 termination runs in time order. Fit two class centroids per frequency on the first run only; test the second without refitting. Score all six windows; report the previously accepted four separately. Label: actual open vs grounded command, not an unobserved mechanical state. This is retrospective, not a new blind trial. Use matched valid down captures of both conditions within a cycle, the historical trigger classifier and overflow/clip exclusions. No run, cycle, condition, trigger time or post-stop wire value may be a predictor in the paired method. Both channels share the stop marker and carrier.\n\nCompare pre-stop wire, receiver alone, receiver relative to pre-stop wire, a receiver-only change between two samples, and a deliberately leaky post-stop terminal readout. Use a 0.4 ms Hann envelope at the logged carrier; center averages at -0.45 to -0.25 ms, +0.55 to +0.80 ms and +1.15 to +1.40 ms relative to stop. Record class counts and balanced accuracy (BA). Less than five pairs per run per window: flag insufficient, do not generalize. Only the simulation below supplies a hidden physical state and a true disconnected control.\n\n## R1-R4. Incremental state information\n\nUse a three-site passive narrowband model with a physical detuning on B held fixed through a probe train. The hidden bit is absent vs present, never sent to the controller. Transfer the four accepted Plate D frequency, decay and termination scales as **hypotheses**, not identified slide properties. Include zero perturbation, half and full historical frequency shift, and one full linewidth as a positive control. Compare coherent nominal drive to a common unknown complex source variation seen by both tracks. Pair identical drives and schedules across the bit; independent noise. Use separate seeds and a common observed-scale frequency displacement in the test session. Calibration and thresholds are frozen before the test session. No test labels for feature selection, gain fitting or deciding when to probe.\n\n- R1 reference assistance: compare command/source-only, receiver-only, measured wire + receiver, shuffled reference, and broken mechanical path retaining electrical pickup. Use the same linear readout class and held-out trials. Compare a matched model given commands only with the model given the true state as a numerical check. Model equivalence is not a failure of sensing.\n- R2 differential evolution: compare the first observation with the full ordered sequence at matched settings; retain trajectory traces. Count gains separately from R1.\n- R3 replenishment: excite once vs repeatedly at 0.2, 1 and 5 amplitude lifetimes, equal total commanded impulse energy proxy (sum of squared amplitudes). Include a no-refresh tail. Do not infer sustained memory from driven response.\n- R4 perturbation: vary source disturbance, coupling, mismatch, additive noise and hidden shift; separate a reproducible change from an apparently large signal. A shifted resonance need not meet the earlier gateway contrast threshold to be observable.\n\nPrimary slice: one historical shift, repeated fixed roles, with source variation. Decision per setting: useful physical information requires BA >= 75%, at least +10 percentage points (pp) over wire alone, and wire-only and disconnected BA within 5 pp of 50%. A reference-specific improvement additionally needs +5 pp over both receiver alone and shuffled pairing. Report zero-shift controls, denominators, median paired differences and per-window results. A screen is not a significance test. No tuning on test data.\n\n## R5-R7. Actions and observability\n\n- R5 rotate TX, load and RX among the physical sites, one role per site per step. Compare with the fixed schedule on the same hidden state and noise. Keep the mechanical state between steps. A schedule advantage requires >=5 pp median paired BA improvement at equal drive budget.\n- R6 test causal feedback based only on past receiver and reference samples. Compare against fixed and rotating schedules, plus an open-loop replay of decisions from other trials. Keep probe count and command budget equal. Require >=5 pp median paired BA over the best nonadaptive control. Check whether decisions alone leak the label. Never give the controller the true hidden state.\n- R7 construct pairs of initial states with exactly the same instantaneous receiver output and common input. Test whether later observations separate them above three times assumed noise. Compare rank and conditioning of the finite observation map for fixed and rotating roles. A numerical rank alone does not establish usable dimensions.\n\nThese are engineering screens, not measurements of a cassette, security, randomness, nonlinearity or lower cost. No hardware, firmware, fabrication or purchase actions. Retain source hashes, trial counts, limitations and reproducible tables. Any follow-up motivated by observed outcomes must be labeled separately.\n\n## R8. Revolving door: fill, back off, regulate\n\nAdded at the owner's request before running the study. Treat the [intermediate region](lab_diary_20261211_coupled_cassette.md#L15) as an actuator, not just another observation. A drives, B alternates two calibrated passive loads, C senses. In a linear model there is no physical saturation. Define **100%** as the larger steady C intensity (squared complex envelope) of the two loads at unit resonant drive in nominal calibration. Use the corresponding sum of all site intensities as a separate whole-field reference. Never clip either reading at 100%. Neither is a measurement of thermodynamic humidity, stored joules or a nonlinear ceiling.\n\nFill for eight lifetimes, then request 75%, 50% or 25% for ten lifetimes. Compare full drive with boundary-only hysteresis, drive control alone with fixed B, both actuators, open-loop drive backoff, and starting from empty at the lower level. Include drive-off decay. No controller sees internal state, hidden disturbance or future samples. Record switching, drive effort, overshoot, settling, and tracking of both local and distributed activity. Use the October-sized load changes and a separate hypothetical one-linewidth actuator, with and without source disturbance. No idealized gain increase counts as a measured capability.\n\nScreen filling separately: end of fill within 5 percentage points of nominal 100%. Require the final five lifetimes within +/-5 points of the local target on at least 90% of samples, and test the same criterion independently on the distributed proxy. Require >=20% median reduction in paired local hold error vs drive alone at no greater median command effort before crediting the door. Compare filling first vs direct start on time to settle from the requested transition and charge the fill time separately. No automatic presumption that crossing a target during free decay, changing the receive node alone, or moving more power through the controller is regulation.",
+  "seed": 20261212,
+  "train_pairs": 256,
+  "test_pairs": 256,
+  "probes": 9,
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1"
+}

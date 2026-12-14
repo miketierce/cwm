@@ -1,0 +1,136 @@
+{
+  "protocol": "# Scheduled delivery and interference | 2026-12-13\n\nOffline continuation of [R9-R11](CASSETTE_EXCHANGE_RESULTS_20261212.md). Freeze this exploratory contract before evaluating the new grid. One shared wire clock; the source phase sign under test is an unknown perturbation **after** the reference tap. If the controller already knows both signs, compare them directly and there is no sensing task. Keep the mechanical link switch explicitly hypothetical. No bench, procurement or fabrication steps.\n\n## R12. Fixed tick, not the best time after the fact\n\nAt time zero prepare unit normalized activity at the donor end, mute both sources. Use the four accepted October anchors, coupling/linewidth ratios 1, 3, 6, 10; mismatch 0, 1, 3 linewidths; residual link fractions 0, 0.01, 0.05. Deadlines are **500, 750, 1000 and 1500 microseconds** from launch for every design. Compare both directions. Score squared receiver envelope relative to the initial total. Guard samples are 150 us before and after the tick, not additional opportunities to score.\n\nUse the unshifted, symmetric model at each specified residual fraction for calibration only. Search 50 us increments for opening both links together or opening in sequence with equal exposures and a 200 us closed handoff. Earliest opening 200 us, last planned closure no later than the tick. Select once for the weaker direction at the tick. Separately select for the largest worst margin to the timed criteria below on the nominal model. No test-time search. Controls: always shut, always open, fixed historical B termination and an always-open receiver sampled at its nominal best time no later than the deadline and electronically retained. The last control retains a reading, not physical energy.\n\nFreeze these policies. Test the measured between-run drift and paired gains (1,1), (0.8,1.2), (1.2,0.8). Perturb *switch edges*, not the clock: nominal, both edges 50 us early or late, each exposure widened or narrowed by 50 us per side (no negative durations). Treat these as stress corners, not measured jitter statistics. A trial passes only in **both directions** and at **every** corner. Report nominal separately.\n\n- Delivery: >=10% of initial activity at the tick. Closure credit: additionally >=5 percentage points over always open at that tick. Report the same margin against early sample-and-hold separately.\n- Selective delivery: require delivery and at least twice the larger neighboring guard intensity. A larger reading on a late tail is not a timed pulse. Report robustness to all three gain pairs; do not count repeated arms or directions as independent builds.\n\n## R13. Back-to-back packets, no resets\n\nAlternate L-to-R and R-to-L launches, one signed unit envelope kick per slot, period = deadline + 200 us. Do not clear any chamber or read a new drive before the deadline. The old field can return through subsequent openings. This is reciprocal recirculation on a chain, not a one-way ring. Include the matched single-packet case and quantify prior contributions separately. Use the frozen delivery schedules, always open, closed, historical load and early retention. Compare steady timing with independently drawn edge corners per slot. Include differential carrier/clock uncertainty separately from gate timing: locked vs 0.5 us RMS launch offset converted to carrier phase. Receiver noise 0.01 complex RMS, normalized to a unit kick. No shifting the sampled carrier by the full mechanical delay.\n\nRecover the current sign with a single coherent sample phased on the nominal transfer. Hold calibration fixed. Use independent balanced symbol sequences, exclude warmup, include both directions and report class counts. Require >=95% held-sequence balanced accuracy and <=5 pp loss vs isolated delivery. Report the fraction of settings also meeting R12. Strong residuals may encode history, not just noise.\n\n## R14. A decision at the destination\n\nCan **one local intensity** at that same tick distinguish same vs opposite signs of the latest two packets? Calibrate an intensity threshold and polarity per direction on a separate nominal training train. Test unchanged on the continuous held-out stream, including all older packets. Include the first two contributions alone (diagnostic), an incoherent sum without phase cross terms, source clock alone, and electronic comparison of two successive stored sign estimates. Compare with the always-open earlier sample stored electronically. Use identical signs, noise budgets and train/test splits across arms. Keep all scoring causal; hidden labels are not controller inputs.\n\nRequire >=95% balanced accuracy in each direction, incoherent and clock controls within five points of chance, no test refit. Count separately any advantage of >=5 pp over the matched stored comparison. A relational pass is evidence within the model, not proof of a new logic primitive, a wire replacement, persistent storage or a cost advantage. Report negatives and any follow-up separately.",
+  "anchors": [
+    {
+      "window": "F2:73500",
+      "frequency_hz": 73737.0683675743,
+      "tau_s": 0.0012668845347427206,
+      "quality": 293.4761237613851,
+      "paired_tau_ratio": 1.0618079136784457,
+      "frequency_shift_hz": 20.894739834868233,
+      "shift_linewidths": 0.0831617989363449,
+      "between_run_shift_difference_hz": -0.0829060379328439,
+      "between_run_tau_ratio_difference": -0.001372501172138385,
+      "between_run_frequency_displacement_hz": 0.33541964687174186
+    },
+    {
+      "window": "F2:90500",
+      "frequency_hz": 90594.31912474976,
+      "tau_s": 0.0014091797543252498,
+      "quality": 401.0672803727049,
+      "paired_tau_ratio": 1.0689254095629879,
+      "frequency_shift_hz": 39.735334884840995,
+      "shift_linewidths": 0.17591105988684544,
+      "between_run_shift_difference_hz": -0.954228782444261,
+      "between_run_tau_ratio_difference": 0.0037318828059638154,
+      "between_run_frequency_displacement_hz": 0.5941552097501699
+    },
+    {
+      "window": "F2:105000",
+      "frequency_hz": 105091.00769191585,
+      "tau_s": 0.0010618017017159998,
+      "quality": 350.5571634614463,
+      "paired_tau_ratio": 1.1506160563820425,
+      "frequency_shift_hz": 22.94651001979946,
+      "shift_linewidths": 0.07654378467339928,
+      "between_run_shift_difference_hz": -0.34671341293142177,
+      "between_run_tau_ratio_difference": -3.4220559870457024e-05,
+      "between_run_frequency_displacement_hz": 0.6759650821913965
+    },
+    {
+      "window": "F2:116500",
+      "frequency_hz": 116404.52128767227,
+      "tau_s": 0.0014053605976446905,
+      "quality": 513.934171403432,
+      "paired_tau_ratio": 0.99028737135999,
+      "frequency_shift_hz": 28.962793680242612,
+      "shift_linewidths": 0.12787277682108747,
+      "between_run_shift_difference_hz": 0.9203745061822701,
+      "between_run_tau_ratio_difference": -0.009924219779534171,
+      "between_run_frequency_displacement_hz": 1.1882736558181932
+    }
+  ],
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "seed": 20261213,
+  "warmup": 64,
+  "symbols": 2048,
+  "receiver_noise_rms": 0.01,
+  "offset_rms_us": 0.5,
+  "deadlines_us": [
+    500,
+    750,
+    1000,
+    1500
+  ],
+  "grid_us": 50,
+  "guard_us": 150,
+  "wait_us": 200,
+  "gap_us": 200,
+  "edges_us": [
+    [
+      0,
+      0
+    ],
+    [
+      -50,
+      -50
+    ],
+    [
+      50,
+      50
+    ],
+    [
+      -50,
+      50
+    ],
+    [
+      50,
+      -50
+    ]
+  ],
+  "gains": [
+    [
+      1.0,
+      1.0
+    ],
+    [
+      0.8,
+      1.2
+    ],
+    [
+      1.2,
+      0.8
+    ]
+  ],
+  "min_level": 0.1,
+  "min_gain": 0.05,
+  "couplings": [
+    1.0,
+    3.0,
+    6.0,
+    10.0
+  ],
+  "floors": [
+    0.0,
+    0.01,
+    0.05
+  ],
+  "mismatch": [
+    0.0,
+    1.0,
+    3.0
+  ],
+  "hashes": {
+    "docs/CASSETTE_DEADLINE_PROTOCOL.md": "c2b6b82f70b5a8734535c512bfd9ef11a6cfd977c7815313c90c2205bb7ca9d7",
+    "analysis/cassette_deadline_study.py": "afd74be3eca0a3888ffea7fd42e789c431c29f2080ccf4b81222aada43b8ebb5",
+    "data/results/k_eff/termination_20261029/term_result.json": "305fb2cf3631f3718dc6b0e3e97f7b8b0471e3d7681d67e6d9c3283456cf12d7",
+    "data/results/k_eff/termination_20261029/confirm_result.json": "33e4e6526e9c5db2a4f5c38877c58ba59f6e761051d70649ff6c1133f6b66d0b",
+    "simulations/cassette_deadline.py": "0a7baa956f1f1991bc4063976b1a8aa8a850347756c4de2c31cbde1465af4b50",
+    "simulations/cassette_exchange.py": "6203ca12252e629d9a255e02d44b6ff7b6640689af758074ebec3b6f47b9a591",
+    "simulations/cassette_relational.py": "8a71819158048c6ea0780cafbf28253035612e772ca9a28959398c5f1dae2ff4",
+    "simulations/cassette_preflight.py": "d91bc1dc594f88192eabdbcb25554439aff43a041dc6f289152437e1630bc090",
+    "simulations/coupled_cassette.py": "4a6e38b7cfd705544654220c0854e9d85bc2fd1349b7e70d5f83aa42001449a2"
+  }
+}

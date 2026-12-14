@@ -1,0 +1,721 @@
+{
+  "evidence": {
+    "historical_q": {
+      "plate_I": {
+        "source": "data/results/lab/100mm_plates/q_factor_plate_I_20260605_114525.json",
+        "modes": [
+          {
+            "frequency_hz": 41200.0,
+            "quality": 296,
+            "peak_mV": 42.387,
+            "tau_ms": 2.2868865609320883,
+            "bandwidth_over_sweep_step": 2.7880000000000003
+          },
+          {
+            "frequency_hz": 47850.0,
+            "quality": 54,
+            "peak_mV": 18.868,
+            "tau_ms": 0.3592211881697951,
+            "bandwidth_over_sweep_step": 17.7
+          },
+          {
+            "frequency_hz": 57050.0,
+            "quality": 304,
+            "peak_mV": 8.44,
+            "tau_ms": 1.6961648623991652,
+            "bandwidth_over_sweep_step": 3.75
+          },
+          {
+            "frequency_hz": 62350.0,
+            "quality": 203,
+            "peak_mV": 3.073,
+            "tau_ms": 1.0363577689704813,
+            "bandwidth_over_sweep_step": 6.136
+          },
+          {
+            "frequency_hz": 72150.0,
+            "quality": 270,
+            "peak_mV": 2.665,
+            "tau_ms": 1.1911804472574288,
+            "bandwidth_over_sweep_step": 5.343999999999999
+          },
+          {
+            "frequency_hz": 80300.0,
+            "quality": 420,
+            "peak_mV": 3.064,
+            "tau_ms": 1.664883589006128,
+            "bandwidth_over_sweep_step": 3.82
+          },
+          {
+            "frequency_hz": 83450.0,
+            "quality": 242,
+            "peak_mV": 0.727,
+            "tau_ms": 0.9230795980404715,
+            "bandwidth_over_sweep_step": 6.892
+          },
+          {
+            "frequency_hz": 99200.0,
+            "quality": 51,
+            "peak_mV": 0.197,
+            "tau_ms": 0.16364721971142465,
+            "bandwidth_over_sweep_step": 38.864000000000004
+          }
+        ],
+        "input_records": 9,
+        "retained_records": 8,
+        "tau_ms_median": 1.1137691081139551
+      },
+      "plate_H_short_wire": {
+        "source": "data/results/lab/100mm_plates/q_factor_plate_H_20260605_120816.json",
+        "modes": [
+          {
+            "frequency_hz": 41950.0,
+            "quality": 410,
+            "peak_mV": 36.994,
+            "tau_ms": 3.111014382249206,
+            "bandwidth_over_sweep_step": 2.048
+          },
+          {
+            "frequency_hz": 47700.0,
+            "quality": 743,
+            "peak_mV": 92.387,
+            "tau_ms": 4.958160281646887,
+            "bandwidth_over_sweep_step": 1.284
+          },
+          {
+            "frequency_hz": 66150.0,
+            "quality": 552,
+            "peak_mV": 64.195,
+            "tau_ms": 2.656191340490589,
+            "bandwidth_over_sweep_step": 2.396
+          },
+          {
+            "frequency_hz": 72300.0,
+            "quality": 332,
+            "peak_mV": 53.858,
+            "tau_ms": 1.461671953153783,
+            "bandwidth_over_sweep_step": 4.352
+          },
+          {
+            "frequency_hz": 79350.0,
+            "quality": 260,
+            "peak_mV": 59.666,
+            "tau_ms": 1.0429813535952814,
+            "bandwidth_over_sweep_step": 6.096
+          },
+          {
+            "frequency_hz": 87700.0,
+            "quality": 289,
+            "peak_mV": 93.84,
+            "tau_ms": 1.048934516614772,
+            "bandwidth_over_sweep_step": 6.062
+          },
+          {
+            "frequency_hz": 96100.0,
+            "quality": 608,
+            "peak_mV": 56.907,
+            "tau_ms": 2.0138648366258556,
+            "bandwidth_over_sweep_step": 3.158
+          }
+        ],
+        "input_records": 8,
+        "retained_records": 7,
+        "tau_ms_median": 2.0138648366258556
+      },
+      "25mm_short_wire": {
+        "source": "data/results/lab/25mm_plate/q_factor_20260605_121617.json",
+        "modes": [
+          {
+            "frequency_hz": 56400.0,
+            "quality": 94,
+            "peak_mV": 68.382,
+            "tau_ms": 0.5305164769729844,
+            "bandwidth_over_sweep_step": 6.018
+          },
+          {
+            "frequency_hz": 56500.0,
+            "quality": 93,
+            "peak_mV": 57.459,
+            "tau_ms": 0.5239437064618148,
+            "bandwidth_over_sweep_step": 6.071000000000001
+          },
+          {
+            "frequency_hz": 85100.0,
+            "quality": 74,
+            "peak_mV": 49.303,
+            "tau_ms": 0.2767912053772093,
+            "bandwidth_over_sweep_step": 11.468
+          },
+          {
+            "frequency_hz": 91000.0,
+            "quality": 79,
+            "peak_mV": 41.876,
+            "tau_ms": 0.2763349561375765,
+            "bandwidth_over_sweep_step": 11.479000000000001
+          },
+          {
+            "frequency_hz": 92700.0,
+            "quality": 151,
+            "peak_mV": 33.644,
+            "tau_ms": 0.5184983043554735,
+            "bandwidth_over_sweep_step": 6.119
+          },
+          {
+            "frequency_hz": 232700.0,
+            "quality": 44,
+            "peak_mV": 9.247,
+            "tau_ms": 0.06018751608116369,
+            "bandwidth_over_sweep_step": 52.558
+          },
+          {
+            "frequency_hz": 232900.0,
+            "quality": 102,
+            "peak_mV": 2.418,
+            "tau_ms": 0.13940578956954336,
+            "bandwidth_over_sweep_step": 22.735
+          },
+          {
+            "frequency_hz": 321200.0,
+            "quality": 512,
+            "peak_mV": 8.921,
+            "tau_ms": 0.5073930937923438,
+            "bandwidth_over_sweep_step": 6.271
+          },
+          {
+            "frequency_hz": 325000.0,
+            "quality": 535,
+            "peak_mV": 8.838,
+            "tau_ms": 0.52398704341024,
+            "bandwidth_over_sweep_step": 6.069
+          }
+        ],
+        "input_records": 10,
+        "retained_records": 9,
+        "tau_ms_median": 0.5073930937923438
+      }
+    },
+    "ringdown_modes": [
+      {
+        "window": "F1:45000",
+        "passed_historical_cut": true,
+        "frequency_hz": 44944.28680562311,
+        "tau_ms": 1.1239084492779206,
+        "quality_from_decay": 158.69209810983958,
+        "r2": 0.9616753747670939,
+        "n_captures": 10,
+        "tau_q_ms": 0.9666672410784448
+      },
+      {
+        "window": "F1:58500",
+        "passed_historical_cut": true,
+        "frequency_hz": 58530.954229408606,
+        "tau_ms": 0.9368471637369075,
+        "quality_from_decay": 172.26784602277473,
+        "r2": 0.9960605149454818,
+        "n_captures": 10,
+        "tau_q_ms": 1.0150218405210376
+      },
+      {
+        "window": "F1:90500",
+        "passed_historical_cut": false,
+        "frequency_hz": 90647.48201438849,
+        "tau_ms": 1.7171415817562732,
+        "quality_from_decay": 489.0032242307929,
+        "r2": 0.961583859313083,
+        "n_captures": 10,
+        "tau_q_ms": null
+      },
+      {
+        "window": "F1:97000",
+        "passed_historical_cut": true,
+        "frequency_hz": 97024.97158369036,
+        "tau_ms": 1.7208324276733622,
+        "quality_from_decay": 524.5319879851196,
+        "r2": 0.9891499423213621,
+        "n_captures": 10,
+        "tau_q_ms": 2.0730456154931898
+      },
+      {
+        "window": "F1:99500",
+        "passed_historical_cut": true,
+        "frequency_hz": 99455.1803289054,
+        "tau_ms": 1.5047915858275775,
+        "quality_from_decay": 470.1686156222261,
+        "r2": 0.9692183367976617,
+        "n_captures": 10,
+        "tau_q_ms": 1.7680950674501228
+      },
+      {
+        "window": "F1:103000",
+        "passed_historical_cut": false,
+        "frequency_hz": 102705.98511362795,
+        "tau_ms": 1.5699249551853915,
+        "quality_from_decay": 506.55256426338013,
+        "r2": 0.9771096693816206,
+        "n_captures": 10,
+        "tau_q_ms": 1.0232399918415809
+      },
+      {
+        "window": "F2:73500",
+        "passed_historical_cut": true,
+        "frequency_hz": 73734.0130729564,
+        "tau_ms": 1.3565073424980154,
+        "quality_from_decay": 314.2243909683612,
+        "r2": 0.9949969297898864,
+        "n_captures": 10,
+        "tau_q_ms": 1.5221608264213227
+      },
+      {
+        "window": "F2:90500",
+        "passed_historical_cut": true,
+        "frequency_hz": 90600.57422067352,
+        "tau_ms": 1.4241744134031236,
+        "quality_from_decay": 405.3629034010333,
+        "r2": 0.990199390079197,
+        "n_captures": 10,
+        "tau_q_ms": 1.6263638139243919
+      },
+      {
+        "window": "F2:97000",
+        "passed_historical_cut": false,
+        "frequency_hz": 96774.19354838709,
+        "tau_ms": 2.6202143567818017,
+        "quality_from_decay": 796.6109200738271,
+        "r2": 0.701354429942342,
+        "n_captures": 10,
+        "tau_q_ms": null
+      },
+      {
+        "window": "F2:105000",
+        "passed_historical_cut": true,
+        "frequency_hz": 105100.95156193925,
+        "tau_ms": 1.1017225443373075,
+        "quality_from_decay": 363.77157227292025,
+        "r2": 0.9860147349901894,
+        "n_captures": 10,
+        "tau_q_ms": 1.1565049503933615
+      },
+      {
+        "window": "F2:106000",
+        "passed_historical_cut": true,
+        "frequency_hz": 106117.49749887842,
+        "tau_ms": 0.9787683371803488,
+        "quality_from_decay": 326.29978232201745,
+        "r2": 0.9274418598594099,
+        "n_captures": 10,
+        "tau_q_ms": 1.1443806219238075
+      },
+      {
+        "window": "F2:116500",
+        "passed_historical_cut": true,
+        "frequency_hz": 116415.06794448842,
+        "tau_ms": 1.3699433197820818,
+        "quality_from_decay": 501.0276198598647,
+        "r2": 0.956168295604677,
+        "n_captures": 10,
+        "tau_q_ms": 1.3477892139512277
+      }
+    ],
+    "termination": {
+      "verdict": "small",
+      "median_paired_ratio": 1.065366661620717,
+      "terminal_capacitance_nF": 4.1213898959686155,
+      "gates": [
+        {
+          "window": "F2:73500",
+          "frequency_hz": 73737.0683675743,
+          "tau_s": 0.0012668845347427206,
+          "quality": 293.4761237613851,
+          "paired_tau_ratio": 1.0618079136784457,
+          "frequency_shift_hz": 20.894739834868233,
+          "shift_linewidths": 0.0831617989363449,
+          "between_run_shift_difference_hz": -0.0829060379328439,
+          "between_run_tau_ratio_difference": -0.001372501172138385,
+          "between_run_frequency_displacement_hz": 0.33541964687174186
+        },
+        {
+          "window": "F2:90500",
+          "frequency_hz": 90594.31912474976,
+          "tau_s": 0.0014091797543252498,
+          "quality": 401.0672803727049,
+          "paired_tau_ratio": 1.0689254095629879,
+          "frequency_shift_hz": 39.735334884840995,
+          "shift_linewidths": 0.17591105988684544,
+          "between_run_shift_difference_hz": -0.954228782444261,
+          "between_run_tau_ratio_difference": 0.0037318828059638154,
+          "between_run_frequency_displacement_hz": 0.5941552097501699
+        },
+        {
+          "window": "F2:105000",
+          "frequency_hz": 105091.00769191585,
+          "tau_s": 0.0010618017017159998,
+          "quality": 350.5571634614463,
+          "paired_tau_ratio": 1.1506160563820425,
+          "frequency_shift_hz": 22.94651001979946,
+          "shift_linewidths": 0.07654378467339928,
+          "between_run_shift_difference_hz": -0.34671341293142177,
+          "between_run_tau_ratio_difference": -3.4220559870457024e-05,
+          "between_run_frequency_displacement_hz": 0.6759650821913965
+        },
+        {
+          "window": "F2:116500",
+          "frequency_hz": 116404.52128767227,
+          "tau_s": 0.0014053605976446905,
+          "quality": 513.934171403432,
+          "paired_tau_ratio": 0.99028737135999,
+          "frequency_shift_hz": 28.962793680242612,
+          "shift_linewidths": 0.12787277682108747,
+          "between_run_shift_difference_hz": 0.9203745061822701,
+          "between_run_tau_ratio_difference": -0.009924219779534171,
+          "between_run_frequency_displacement_hz": 1.1882736558181932
+        }
+      ]
+    },
+    "e3": {
+      "all": {
+        "mode_channel_count": 10,
+        "pair_distances_hz": [
+          5371.219600798314,
+          1983.053201505194,
+          5943.694137487224
+        ],
+        "drift_vector_norm_hz": 5498.18151755651,
+        "mean_separation_over_drift": 0.8062039480586051,
+        "minimum_separation_over_drift": 0.3606743784600437,
+        "minimum_separation_over_two_drift_radii": 0.18033718923002184,
+        "absolute_drift_in_linewidths": [
+          0.9999870158489712,
+          3.1562176010356,
+          5.654984071742701,
+          1.2467180572586178,
+          0.0,
+          86.33074668150027,
+          56.57741875202422,
+          26.214103261379023,
+          18.069584299805914,
+          8.229823936178974
+        ],
+        "absolute_drift_fraction": [
+          0.001774622892635315,
+          0.00354924578527063,
+          0.00395703787450537,
+          0.0005868544600938967,
+          0.0,
+          0.04810810810810811,
+          0.01189703655634869,
+          0.004297378599054577,
+          0.0037564564094537487,
+          0.0015482272797646694
+        ]
+      },
+      "historically_selected_stable": {
+        "mode_channel_count": 5,
+        "pair_distances_hz": [
+          864.5808232895291,
+          1046.4224768228175,
+          396.8626966596886
+        ],
+        "drift_vector_norm_hz": 418.33001326703777,
+        "mean_separation_over_drift": 1.8389516439013156,
+        "minimum_separation_over_drift": 0.9486832980505138,
+        "minimum_separation_over_two_drift_radii": 0.4743416490252569,
+        "absolute_drift_in_linewidths": [
+          0.9999870158489712,
+          3.1562176010356,
+          5.654984071742701,
+          1.2467180572586178,
+          0.0
+        ],
+        "absolute_drift_fraction": [
+          0.001774622892635315,
+          0.00354924578527063,
+          0.00395703787450537,
+          0.0005868544600938967,
+          0.0
+        ]
+      },
+      "limitation": "One sequential A/B/C loading series and two bare baselines on one plate. Observed drift is not a noise standard deviation or a confidence interval. The stable subset was selected historically, not held out here."
+    },
+    "raw_null": [
+      {
+        "target": "58510",
+        "conditions": {
+          "S2": {
+            "captures": [
+              {
+                "index": 14,
+                "drive_rms_mV": 768.553410468233,
+                "post_rms_mV": 651.6572278311951
+              },
+              {
+                "index": 17,
+                "drive_rms_mV": 767.5040783370387,
+                "post_rms_mV": 651.3493783181688
+              },
+              {
+                "index": 23,
+                "drive_rms_mV": 754.6711489663122,
+                "post_rms_mV": 622.7256991260462
+              },
+              {
+                "index": 26,
+                "drive_rms_mV": 769.1537054035812,
+                "post_rms_mV": 628.8096525996486
+              },
+              {
+                "index": 30,
+                "drive_rms_mV": 766.6940187155992,
+                "post_rms_mV": 651.8847191241722
+              },
+              {
+                "index": 32,
+                "drive_rms_mV": 768.7183416485911,
+                "post_rms_mV": 651.36291604106
+              },
+              {
+                "index": 36,
+                "drive_rms_mV": 766.4473386340353,
+                "post_rms_mV": 651.7943148758751
+              },
+              {
+                "index": 37,
+                "drive_rms_mV": 768.1264134736402,
+                "post_rms_mV": 651.3462501958459
+              }
+            ],
+            "count": 8,
+            "drive_rms_mV": 767.8152459053395,
+            "post_rms_mV": 651.3561471796144
+          },
+          "N": {
+            "captures": [
+              {
+                "index": 13,
+                "drive_rms_mV": 7.357956877037527,
+                "post_rms_mV": 308.569282176374
+              },
+              {
+                "index": 16,
+                "drive_rms_mV": 4.866115204247692,
+                "post_rms_mV": 322.7818146975014
+              },
+              {
+                "index": 20,
+                "drive_rms_mV": 2.825762744202781,
+                "post_rms_mV": 309.28716355603905
+              },
+              {
+                "index": 27,
+                "drive_rms_mV": 4.231436618211267,
+                "post_rms_mV": 308.9470718058188
+              },
+              {
+                "index": 28,
+                "drive_rms_mV": 5.27402069916596,
+                "post_rms_mV": 318.51481128826464
+              },
+              {
+                "index": 33,
+                "drive_rms_mV": 3.758800311756603,
+                "post_rms_mV": 310.17273003331036
+              },
+              {
+                "index": 35,
+                "drive_rms_mV": 5.022978620632257,
+                "post_rms_mV": 309.5696016067
+              },
+              {
+                "index": 39,
+                "drive_rms_mV": 5.278059493901671,
+                "post_rms_mV": 323.5916673629434
+              }
+            ],
+            "count": 8,
+            "drive_rms_mV": 4.944546912439975,
+            "post_rms_mV": 309.8711658200052
+          }
+        },
+        "drive_amplitude_ratio": 0.006439761308216542,
+        "drive_null_db": -43.82260459207565,
+        "post_stop_amplitude_ratio": 0.4757323119797883
+      },
+      {
+        "target": "90615",
+        "conditions": {
+          "S2": {
+            "captures": [
+              {
+                "index": 44,
+                "drive_rms_mV": 1036.7165139803099,
+                "post_rms_mV": 649.2001362109581
+              },
+              {
+                "index": 47,
+                "drive_rms_mV": 1034.1395334698677,
+                "post_rms_mV": 647.9198563716593
+              },
+              {
+                "index": 49,
+                "drive_rms_mV": 1034.2368459229106,
+                "post_rms_mV": 648.5531757311859
+              },
+              {
+                "index": 54,
+                "drive_rms_mV": 1033.9172976799878,
+                "post_rms_mV": 648.0050633674192
+              },
+              {
+                "index": 55,
+                "drive_rms_mV": 1033.8829778974946,
+                "post_rms_mV": 648.3681532744916
+              },
+              {
+                "index": 59,
+                "drive_rms_mV": 1032.486229673093,
+                "post_rms_mV": 647.5771927313419
+              },
+              {
+                "index": 63,
+                "drive_rms_mV": 1033.5169497255988,
+                "post_rms_mV": 647.5833252676006
+              },
+              {
+                "index": 64,
+                "drive_rms_mV": 1034.7454186338446,
+                "post_rms_mV": 647.380991347784
+              },
+              {
+                "index": 69,
+                "drive_rms_mV": 1034.2141462793415,
+                "post_rms_mV": 647.5978833386472
+              }
+            ],
+            "count": 9,
+            "drive_rms_mV": 1034.1395334698677,
+            "post_rms_mV": 647.9198563716593
+          },
+          "N": {
+            "captures": [
+              {
+                "index": 45,
+                "drive_rms_mV": 1.0058533119992255,
+                "post_rms_mV": 160.16314393476503
+              },
+              {
+                "index": 46,
+                "drive_rms_mV": 1.3472789303005697,
+                "post_rms_mV": 160.06470208180087
+              },
+              {
+                "index": 50,
+                "drive_rms_mV": 0.884748960494968,
+                "post_rms_mV": 159.4849979443646
+              },
+              {
+                "index": 53,
+                "drive_rms_mV": 1.367154330723307,
+                "post_rms_mV": 160.37434392082878
+              },
+              {
+                "index": 57,
+                "drive_rms_mV": 1.629629701716967,
+                "post_rms_mV": 186.8734108698208
+              },
+              {
+                "index": 58,
+                "drive_rms_mV": 0.6008440478131777,
+                "post_rms_mV": 159.60535842773345
+              },
+              {
+                "index": 62,
+                "drive_rms_mV": 0.8076522440532276,
+                "post_rms_mV": 159.58054967564735
+              },
+              {
+                "index": 66,
+                "drive_rms_mV": 0.8717628193001073,
+                "post_rms_mV": 158.97449951108084
+              },
+              {
+                "index": 68,
+                "drive_rms_mV": 0.992933421282175,
+                "post_rms_mV": 159.5679471210164
+              }
+            ],
+            "count": 9,
+            "drive_rms_mV": 0.992933421282175,
+            "post_rms_mV": 159.60535842773345
+          }
+        },
+        "drive_amplitude_ratio": 0.0009601542046754241,
+        "drive_null_db": -60.35318023792768,
+        "post_stop_amplitude_ratio": 0.2463350318070523
+      }
+    ]
+  },
+  "raw_score_replay": {
+    "ringdown_windows": 12,
+    "ringdown_max_tau_difference_ms": 0.0,
+    "termination_windows_including_exclusions": 6,
+    "termination_max_ratio_difference": 0.0,
+    "termination_max_shift_difference_hz": 0.0,
+    "termination_verdict": "small",
+    "hardware_opened": false
+  },
+  "electronic_comparison": {
+    "steps": 12,
+    "interval_s": 0.00025337690694854413,
+    "max_relative_state_error": 4.501601845319373e-09,
+    "interpretation": "Same linear operator by construction, checked with an independent ODE solver; no hardware cost comparison."
+  },
+  "measured_gate_sweep": {
+    "cases": 512,
+    "fixed_band_or_phase_screen_count": 0,
+    "screen_and_assumed_1pct_noise_count": 0,
+    "max_abs_fixed_band_change_db": 1.1406874032286727,
+    "max_abs_carrier_phase_change_deg": 20.32967097017277,
+    "diagnostic_frequency_search_max_db": 1.8848048550902359,
+    "diagnostic_frequency_search_max_phase_deg": 20.77662463324046,
+    "max_reciprocity_error": 8.744565988334221e-16,
+    "max_orientation_sign_singular_error": 0.0
+  },
+  "hypothetical_gate_sweep": {
+    "cases": 576,
+    "fixed_band_or_phase_screen_count": 301
+  },
+  "memory": {
+    "historically_passing_windows": 9,
+    "tau_ms_min_median_max": [
+      0.9368471637369075,
+      1.3565073424980154,
+      1.7208324276733622
+    ],
+    "amplitude_retention_at_100ms_max": 5.788086127559498e-26,
+    "amplitude_retention_at_0_5ms_range": [
+      0.5864282328948781,
+      0.747846860706313
+    ],
+    "times_for_4bit_half_lsb_settling_ms_range": [
+      3.2468648507990943,
+      5.9639507272895855
+    ],
+    "pulse_interval_over_tau": [
+      0.2,
+      1,
+      5
+    ],
+    "free_amplitude_retention": [
+      0.8187307530779818,
+      0.36787944117144233,
+      0.006737946999085467
+    ]
+  },
+  "scaling_sensitivity_only": {
+    "assumed_Q": 2300,
+    "four_bit_half_lsb_settling_cycles": 2537.3094017554936,
+    "slowdown_from_ten_cycle_independent_settling": 253.73094017554936,
+    "raw_weight_capacity_bytes": 33554432.0,
+    "seven_billion_weight_capacity_ratio": 104.3081283569336,
+    "note": "Not a throughput prediction; continuous-state protocols need separate task validation."
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "protocol": "# Two maintained chambers and a revolving boundary | 2026-12-12\n\nOffline continuation of [R8](CASSETTE_RELATIONAL_RESULTS_20261212.md). The electrical path is a common clock and a readout of what was driven. The question is whether opening a boundary moves an already excited field, and whether that helps change two independently sustained levels. Freeze these comparisons before the new runs. This is exploratory simulation, not a registered physical trial.\n\nKeep the three complex narrowband modes: left chamber L, boundary B and right chamber R. Give L and R separate coherent drives. One effective mode represents each region, not a full spatial cavity. Keep the four accepted [October anchors](lab_diary_20261029.md#L430), existing coupling, mismatch and loss scales. A change to the electrical termination of B is the old control. Independently shutting either mechanical link is a **new, unmeasured actuator**. Both conservative coupling and dissipative link loss scale with the link opening. Include an imperfect closure. 100% means a calibrated squared envelope, not a nonlinear ceiling. Report B separately. Use continuous state and check the field balance against forcing, decay and link loss. No drive work or internal field ground truth may be fed to a controller.\n\n## R9. Exchange with both sources off\n\nPrepare unit activity at one end, zero elsewhere. Mute both drives. Compare closed, permanently open, historical termination, open both links then close, and admit to B then release to the receiving side without overlapping openings. Reverse the experiment. Select a duration on the nominal model for each design and freeze it on shifted trials. Include a nonzero closure floor, uncertain links and timing penalties. Score the receiver **relative to the initial total**, not only to what little remains. Record activity left in B and the donor, dissipated fraction and integrated flow. A disconnected ideal control must transmit zero; a passive coast must not gain total activity.\n\nRequire at least 10% of initial activity at the receiving end 0.2 amplitude lifetimes after the scheduled transfer, in both directions. Require a gain of at least 5 percentage points over leaving both links open at that same observation time for credit to closure. Compare also with the best calibrated always-open observation time. A useful staged shuttle must beat simultaneous opening by 5 points under matched conditions. A transient difference on schedule reversal is not passive nonreciprocity.\n\n## R10. Fill, maintain and reverse a differential\n\nFill both ends to calibrated full, then back off independently to 75% and 25%. Request the reverse while retaining the same phase relationship. Compare holding the old source commands and moving only the boundary against swapping the drive levels with a closed boundary, and against the same drive swap assisted by a temporary opening. Use the same time and command limits. Keep a zero-change control. Test four relative phases including both signs of quadrature. Score both end levels, not a single change at a quiet pickup. Keep source command effort and actual modeled forcing contributions separate.\n\nReport preparation before the request. Require both ends within five percentage points of target on at least 90% of the final five lifetimes of a ten-lifetime hold. Also score the mean absolute error across both ends in the first two lifetimes. Require a median paired error reduction of at least 20% over independent drive alone, no increase in median command effort and no reduction in successful holds before crediting the boundary. Report unsuccessful preparations and no-op behavior; do not select cases by their test outcomes.\n\n## R11. Does seeing the state help?\n\nGive an observer a noisy, electrically referenced sample of the existing fields, not the unknown disturbance. Compare using this sample to decide whether to open with a command-only decision, the same choices replayed on different trials, and never opening. Freeze the model used for decisions before evaluation. Apply the same perturbations and delays to matched comparisons. Require at least 10% median paired reduction of two-lifetime error over the strongest of those controls without extra drive or worse hold performance. Test whether an observation shared by all trials (no disturbance) leaves any benefit. A numerical model of a valve is not proof of a realizable switch or a cheaper controller.\n\nThese are engineering screens on scenario grids, not probabilities of hardware success. Preserve negative results. Record any result-driven follow-up separately. No new bench operation, purchasing or fabrication.",
+  "hashes": {
+    "docs/CASSETTE_EXCHANGE_PROTOCOL.md": "3f04ee081003cff2bf3b423d75609a5d6b31b20d480d126517289b2743e08d38",
+    "analysis/cassette_exchange_study.py": "be78ece106f1ee7c949f53c12b2bda257f4ea39178cb9742f73a1fcf4cd4acaf",
+    "analysis/cassette_relational_study.py": "9483fabf04b77a5700e5c5cc3a5edf32341b75733c829facb40ccd00b6dcd347",
+    "data/results/k_eff/termination_20261029/term_result.json": "305fb2cf3631f3718dc6b0e3e97f7b8b0471e3d7681d67e6d9c3283456cf12d7",
+    "data/results/k_eff/termination_20261029/confirm_result.json": "33e4e6526e9c5db2a4f5c38877c58ba59f6e761051d70649ff6c1133f6b66d0b",
+    "simulations/coupled_cassette.py": "4a6e38b7cfd705544654220c0854e9d85bc2fd1349b7e70d5f83aa42001449a2",
+    "simulations/cassette_preflight.py": "d91bc1dc594f88192eabdbcb25554439aff43a041dc6f289152437e1630bc090",
+    "simulations/cassette_relational.py": "8a71819158048c6ea0780cafbf28253035612e772ca9a28959398c5f1dae2ff4",
+    "simulations/cassette_exchange.py": "6203ca12252e629d9a255e02d44b6ff7b6640689af758074ebec3b6f47b9a591"
+  },
+  "python": "3.9.6",
+  "scipy": "1.13.1",
+  "numpy": "2.0.2",
+  "seed": 20261212,
+  "anchors": [
+    {
+      "window": "F2:73500",
+      "frequency_hz": 73737.0683675743,
+      "tau_s": 0.0012668845347427206,
+      "quality": 293.4761237613851,
+      "paired_tau_ratio": 1.0618079136784457,
+      "frequency_shift_hz": 20.894739834868233,
+      "shift_linewidths": 0.0831617989363449,
+      "between_run_shift_difference_hz": -0.0829060379328439,
+      "between_run_tau_ratio_difference": -0.001372501172138385,
+      "between_run_frequency_displacement_hz": 0.33541964687174186
+    },
+    {
+      "window": "F2:90500",
+      "frequency_hz": 90594.31912474976,
+      "tau_s": 0.0014091797543252498,
+      "quality": 401.0672803727049,
+      "paired_tau_ratio": 1.0689254095629879,
+      "frequency_shift_hz": 39.735334884840995,
+      "shift_linewidths": 0.17591105988684544,
+      "between_run_shift_difference_hz": -0.954228782444261,
+      "between_run_tau_ratio_difference": 0.0037318828059638154,
+      "between_run_frequency_displacement_hz": 0.5941552097501699
+    },
+    {
+      "window": "F2:105000",
+      "frequency_hz": 105091.00769191585,
+      "tau_s": 0.0010618017017159998,
+      "quality": 350.5571634614463,
+      "paired_tau_ratio": 1.1506160563820425,
+      "frequency_shift_hz": 22.94651001979946,
+      "shift_linewidths": 0.07654378467339928,
+      "between_run_shift_difference_hz": -0.34671341293142177,
+      "between_run_tau_ratio_difference": -3.4220559870457024e-05,
+      "between_run_frequency_displacement_hz": 0.6759650821913965
+    },
+    {
+      "window": "F2:116500",
+      "frequency_hz": 116404.52128767227,
+      "tau_s": 0.0014053605976446905,
+      "quality": 513.934171403432,
+      "paired_tau_ratio": 0.99028737135999,
+      "frequency_shift_hz": 28.962793680242612,
+      "shift_linewidths": 0.12787277682108747,
+      "between_run_shift_difference_hz": 0.9203745061822701,
+      "between_run_tau_ratio_difference": -0.009924219779534171,
+      "between_run_frequency_displacement_hz": 1.1882736558181932
+    }
+  ],
+  "couplings": [
+    0.3,
+    1.0,
+    3.0,
+    10.0
+  ],
+  "mismatch": [
+    0.0,
+    1.0,
+    3.0
+  ],
+  "gains": [
+    [
+      1.0,
+      1.0
+    ],
+    [
+      0.8,
+      1.2
+    ],
+    [
+      1.2,
+      0.8
+    ]
+  ],
+  "delay_us": [
+    0,
+    140,
+    200,
+    330
+  ],
+  "times": [
+    0.05,
+    0.1,
+    0.15000000000000002,
+    0.2,
+    0.25,
+    0.30000000000000004,
+    0.35000000000000003,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6000000000000001,
+    0.65,
+    0.7000000000000001,
+    0.75,
+    0.8,
+    0.8500000000000001,
+    0.9,
+    0.9500000000000001,
+    1.0,
+    1.05,
+    1.1,
+    1.1500000000000001,
+    1.2000000000000002,
+    1.25,
+    1.3,
+    1.35,
+    1.4000000000000001,
+    1.4500000000000002,
+    1.5,
+    1.55,
+    1.6,
+    1.6500000000000001,
+    1.7000000000000002,
+    1.75,
+    1.8,
+    1.85,
+    1.9000000000000001,
+    1.9500000000000002,
+    2.0
+  ],
+  "coast": 0.2,
+  "phases": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "step": 0.025,
+  "observer_repeats": 16
+}

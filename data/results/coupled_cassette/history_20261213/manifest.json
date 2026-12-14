@@ -1,0 +1,86 @@
+{
+  "protocol": "# Clocked lag comparator and order sensor | 2026-12-13\n\nOffline exploratory continuation of the [deadline study](CASSETTE_DEADLINE_RESULTS_20261213.md), frozen before new scoring. This is a transient front-end workload, **not** a revival of the [archived memory claim](CLOSEOUT_202611.md) or a substitute for the [November feasibility contract](WAVE_LOOKUP_DECISION_20261122.md). No bench access or purchasing. Keep any outcome-driven extensions separate.\n\n## R15. Can a reference predict a later cancellation?\n\nUse the [October 29 null run](lab_diary_20261029.md#L149) at both targets. The two changing responses suggest a communications zero-forcing experiment: a combination that suppresses one packet at one clock tick need not suppress it at another. Check capture hashes, overflow, clipping and the historical TX2 stop rules. Split acquisition cycles chronologically into halves before computing templates. Use TX2-only (S2) and combined (N) at their archived settings, with each trace phase-referenced to TX2 **before** stop. TX1 contribution is inferred as N minus S2 under linear superposition, not a new measurement. Do not assign TX1-alone the TX2 trigger. Preserve trial counts and exclusions. Require >=3 valid captures per condition per half to use an anchor; even then this is a within-mount replay, not an independent build.\n\nEstimate complex quiet noise in the same envelope units; do not substitute ADC resolution or a cassette voltage gain. Verify the archived null/recovery signature on pooled data as a pipeline check only. Report time-dependent response and test-clock cancellation depth on the second half. Distinguish synthetic contrast, real measurement, real noise and unknown leakage. A quiet pickup does not mean erased mechanical energy.\n\n## R16. Finite-history comparator\n\nThe wire supplies clock and known probe weights. Each incoming unknown binary phase sign multiplies the probe **after** the reference tap, before splitting to its two paths. If the source controller already has the bits, use one electronic sign register or a short shift register; there is no reason to encode them again. Candidate use: detect a relative reversal across a prescribed span of an analog phase-coded burst stream, before exporting raw samples. One scalar intensity per comparison, fixed threshold and polarity learned on calibration only. Include a predeclared frame/clock schedule; no knowledge of the actual bits, retrospective changes to a launch or resampling of historical states.\n\n- Probe current vs lag 1, 2, 3, 4, 7 and 8 (frames of 2, 3, 4, 5, 8 and 9 symbols) on both archived carriers. Start with clocks 250 and 400 us, width 200 us, final observation 350 us after burst end. Report only ages with complete common measured support including the Hann window. No exponential extrapolation to fill missing tails. Infer a finite burst by differencing two time-shifted responses to a long drive under LTI, with an explicit direct-through caveat. Unknown states are synthetic, never call these measured classifications.\n- Compare unshaped single-path and both-path probes, a **single common** TX mix nulling an intervening age, a fixed age-coded two-path schedule steering recent/old weights and cancelling intervening ages, and simply blanking those intervening launches. Constrain relative drive vector norm to at most one per symbol in archived-drive units. Charge all launches. Silence is cheaper. The coded schedule receives credit only for a task that requires admitting intervening packets. Compare also with a matched linear filter plus square-law readout, two stored sign estimates, and an ideal observer already given the input symbols.\n- Establish the isolated-frame upper bound by exhaustive equiprobable signs; then stream back-to-back frames **without clearing the field**. Quantify old contributions and distinguish a frame with a measured finite response window from an unlimited history. Use fresh balanced sign sequences with independent amplitude (+/-10%) and differential phase (0.5 us RMS) perturbations, additive receiver noise at the quiet scale, and also unperturbed inputs as a diagnostic. Keep causal calibration frozen on the held block. Include a zero-previous-packet and an incoherent-power null. Show the effect of +3% relative TX amplitude and +5 degree differential phase errors separately. Do not fit an unmeasured electrical feedthrough; stress a synthetic matched electrical-only path separately.\n\n## R17. What operation, not just how many peaks?\n\nUse a full sign table to decompose the **analog intensity before threshold** into constant, pairwise and higher-order Walsh terms. Test the predicted quadratic limit, global sign blindness, whether recent history dominates and whether selecting a desired lag suppresses other pairs. Multiple carrier projections of the same symbols are a hypothetical bank, not simultaneous archive data. Charge the extra readouts. Compare a fixed combination against the best carrier selected on training data only; do not pick the best test carrier. Do not equate a threshold's nonlinear decision with mechanical nonlinearity.\n\nFor lengths >=3, test two opposite oldest symbols in swapped order with identical suffix and total counts. Ask which of the two matches the newest sign. Counterbalance global sign, suffix and order. Include a count-only control. Also check whether one scalar can identify *all* relative signs of a word up to global inversion, as distinct from one selected relationship.\n\n## R18. Screens and limits\n\nFor a candidate relationship require >=95% held balanced accuracy in each of three fresh synthetic streams, both signal-free controls within five percentage points of chance, and at least five points over the best fixed unshaped approach for a shaping benefit. Require >=95% under the differential TX stress to call the setting tolerant. Report per-class counts. For order require >=95% on the balanced swap task, and for whole words >=95% exact held reconstruction. Report results against the cheaper blanked probe and digital sign comparator, whether favorable or not. Require a separate gain of five points over those controls before claiming accuracy advantage. Cross-terms or filter equivalence are not evidence of a hardware cost advantage. Kill the specific claim, not all wave sensing, on failure. Record uncertainties and any unresolved measurements needed to upgrade the decision.",
+  "input_hashes": {
+    "docs/CASSETTE_HISTORY_PROTOCOL.md": "92ada17630dabb16ddf2c5b50bb348e3f0fe6472e1003fc687af0dc350fc8a48",
+    "analysis/cassette_history_study.py": "408868d2a33d06b7cbd34e7c7eac4c3844618c2fe22ded90e9522a7ae623ab19",
+    "analysis/cassette_history_archive.py": "df7b4a3307be89b667911d820e2a392d42f8990fee618f7940d6be788f4f4a6c",
+    "data/raw/k_eff/nullring_20261029/null_20261029_141642.npz": "422263646883fcc7691c3f19b37a2b4565c82c419b6333be2ddd3373d88074eb",
+    "data/results/k_eff/nullring_20261029/null_20261029_141642.npz": "d528604178d917ec74a49fb42c070a4daa1316d8e783960935c01a7b10e32faa",
+    "data/results/k_eff/nullring_20261029/null_result.json": "2cfb92591fad872d798ed6abf14b2f12b9abc0ccfef2a89685025e62ac381453",
+    "data/results/k_eff/nullring_20261029/log.jsonl": "91aa2f98fff2b66eb39544aca32ab66af07e15f67d00214424524ea333ad1dff",
+    "data/results/k_eff/nullring_20261029/score_null.py": "749b4a3670598c9b9f6f9699822a8a696cdb8412e65e5ddd06acb9af0658132d",
+    "data/results/k_eff/nullring_20261029/null_capture.py": "e0ae45639a40addddb3ce9f7f3590c59a63f5edb79996899789b9b602fc762e4",
+    "data/results/k_eff/ringdown_20261029/score_ring.py": "65e260cd6c671f9e76672928380b8c8a0b548c304e7c12a6757bfb068123fac3",
+    "data/results/k_eff/ringdown_20261029/ring_capture.py": "386ee6bf78088cd2590b011c8e987706a9ec8b05d1123debe0e6b382d014fde9",
+    "simulations/cassette_history.py": "9094269a7ed67ddc3c5349f66f7cddc1a5fa567898b926acf8328d94d98af7c0",
+    "simulations/coupled_cassette.py": "4a6e38b7cfd705544654220c0854e9d85bc2fd1349b7e70d5f83aa42001449a2",
+    "simulations/cassette_deadline.py": "0a7baa956f1f1991bc4063976b1a8aa8a850347756c4de2c31cbde1465af4b50",
+    "simulations/cassette_relational.py": "8a71819158048c6ea0780cafbf28253035612e772ca9a28959398c5f1dae2ff4"
+  },
+  "audit": {
+    "58510": {
+      "frequency_hz": 58522.99117510451,
+      "kept": [
+        {
+          "S2": 2,
+          "N": 3
+        },
+        {
+          "S2": 5,
+          "N": 5
+        }
+      ],
+      "excluded": 5,
+      "quiet_rms_mv": 0.7103558563869538,
+      "quiet_captures": 10,
+      "drive_ratio": 0.0065712021368154105,
+      "free_ratio": 0.4729797419701483,
+      "history_begin_us": 300,
+      "history_end_us": 2500,
+      "tx2_free_rms_mv": 652.2101012575955,
+      "eligible": false
+    },
+    "90615": {
+      "frequency_hz": 90647.48201438849,
+      "kept": [
+        {
+          "S2": 4,
+          "N": 4
+        },
+        {
+          "S2": 5,
+          "N": 5
+        }
+      ],
+      "excluded": 2,
+      "quiet_rms_mv": 0.8068603878389492,
+      "quiet_captures": 10,
+      "drive_ratio": 0.00048666500710378165,
+      "free_ratio": 0.24910108799174385,
+      "history_begin_us": 300,
+      "history_end_us": 2500,
+      "tx2_free_rms_mv": 648.3376377046092,
+      "eligible": true
+    }
+  },
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "seed": 20261214,
+  "trials_per_repeat": 4096,
+  "repeats": 3,
+  "lags": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8
+  ],
+  "periods_us": [
+    250,
+    400
+  ],
+  "width_us": 200,
+  "read_us": 350
+}

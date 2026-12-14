@@ -1,0 +1,113 @@
+@import '@fontsource-variable/manrope/index.css';
+@import '@fontsource/ibm-plex-mono/latin-500.css';
+
+:root {
+  --ink: #182829;
+  --muted: #576b70;
+  --line: #dce2e2;
+  --accent: #e65120;
+  --wash: #eef3f2;
+  --mono: 'IBM Plex Mono', monospace;
+  font: 14px 'Manrope Variable', sans-serif;
+  color: var(--ink);
+  background: #fcfdfc;
+  letter-spacing: 0;
+}
+* { box-sizing: border-box }
+body, h1, h2, p { margin: 0 }
+button, input { font: inherit; color: inherit; cursor: pointer; accent-color: var(--accent) }
+button { background: transparent; border: 0; padding: 0; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; gap: 9px; border-radius: 5px; min-height: 36px }
+button:hover, button[aria-pressed=true] { color: #b43d14; background: #f9ede7 }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--accent) }
+svg { width: 18px; height: 18px; stroke-width: 1.8; flex-shrink: 0 }
+small, h2, output { font: 500 11px var(--mono); text-transform: uppercase; color: var(--muted) }
+header, nav, .brand, .tools, .switch, .dialog-top, .sources { display: flex; align-items: center }
+header { height: 72px; padding: 0 30px; border-bottom: 1px solid var(--line); justify-content: space-between; gap: 24px }
+.brand { font-size: 21px; font-weight: 850; gap: 8px }
+.brand svg { width: 32px; height: 32px; color: var(--accent); stroke-width: 2.6 }
+.brand span { border-left: 1px solid #bdc8c6; padding-left: 14px; margin-left: 6px; font-size: 14px; font-weight: 600; color: var(--muted) }
+nav { height: 100%; gap: 28px }
+nav button { border-radius: 0; color: var(--muted); height: 100%; border-bottom: 3px solid transparent; padding: 3px 2px 0 }
+nav button:hover, nav button[aria-pressed=true] { border-color: var(--accent); color: var(--ink); background: none }
+.primary { background: var(--ink); color: white; padding: 0 16px; min-height: 39px }
+.primary:hover { background: #315152; color: white }
+main { display: grid; grid-template-columns: minmax(0,1fr) 320px; height: calc(100dvh - 72px); min-height: 550px }
+#stage { position: relative; isolation: isolate; background: radial-gradient(#9eafae48 .7px, transparent .9px) 0 0 / 20px 20px, radial-gradient(ellipse at 45% 32%, #fafcfb 8%, #e4ebeb 112%); overflow: hidden }
+.heading { position: absolute; top: 30px; left: 36px; pointer-events: none }
+#scale { color: #b73d12 }
+h1 { font-size: 31px; font-weight: 750; margin-top: 4px; line-height: 1.2 }
+#viewport { position: absolute; inset: 90px 0 92px; z-index: -1 }
+canvas { display: block; width: 100%; height: 100%; cursor: grab }
+canvas:active { cursor: grabbing }
+.tools { position: absolute; left: 50%; bottom: 44px; transform: translateX(-50%); padding: 7px; background: #ffffffef; border: 1px solid #d7dede; box-shadow: 0 5px 16px #1837380d; border-radius: 8px }
+.tools button, #close { width: 36px }
+#explode { margin-left: 12px; position: relative }
+#explode:before { content: ''; position: absolute; left: -6px; height: 22px; border-left: 1px solid var(--line) }
+.tools label { font-size: 13px; font-weight: 700 }
+input { margin: 0 12px; width: 126px; height: 5px }
+output { width: 40px; font-size: 12px }
+.notice { position: absolute; bottom: 15px; width: 100%; text-align: center; font-size: 10px }
+aside { border-left: 1px solid var(--line); padding: 28px 22px 18px; overflow: auto; display: flex; flex-direction: column; gap: 26px }
+h2 { display: flex; justify-content: space-between; align-items: center; margin: 0 0 12px; font-size: 12px }
+.switch { background: var(--wash); padding: 3px; border-radius: 6px; margin-top: 7px }
+.switch button { flex: 1; font-size: 13px; min-height: 32px; color: var(--muted) }
+.switch button[aria-pressed=true] { background: white; color: var(--ink); box-shadow: 0 1px 3px #17292922 }
+.row { display: flex; align-items: center; padding: 2px 4px 2px 10px; border-radius: 5px }
+.row.selected { background: #e6f0ef }
+.row button:first-child { flex: 1; justify-content: flex-start; text-align: left; font-size: 13px; gap: 11px }
+.row button:hover { background: none }
+.row button:last-child { width: 34px; color: var(--muted) }
+.row svg { width: 16px }
+.row i { width: 12px; height: 12px; border: 1px solid #22343425; border-radius: 3px; background: var(--swatch) }
+.row.off { opacity: .54 }
+#details { border-top: 1px solid var(--line); margin-top: 18px; padding: 18px 4px 0 }
+#details strong { font-size: 15px; font-weight: 800 }
+p { font-size: 13px; color: var(--muted); line-height: 1.65; margin-top: 7px }
+footer { margin-top: auto }
+#export { width: 100%; min-height: 43px; border: 1px solid #ced7d6; padding: 0 13px; font-size: 13px }
+#export small { margin-left: auto }
+.sources { color: var(--muted); justify-content: center; font-size: 12px; gap: 8px; margin-top: 14px }
+a { color: var(--ink); text-underline-offset: 3px }
+dialog { width: min(1060px, 95%); max-height: 88dvh; border: none; border-radius: 8px; padding: 0; color: var(--ink) }
+dialog[open] { display: flex; flex-direction: column }
+dialog::backdrop { background: #0a23247a }
+.dialog-top { padding: 15px 22px; gap: 18px; border-bottom: 1px solid var(--line) }
+.dialog-top h2 { font: 780 20px 'Manrope Variable', sans-serif; color: var(--ink); margin: 0 auto 0 0; text-transform: none }
+.scroll { padding: 8px 22px 22px; overflow: auto }
+table { border-collapse: collapse; text-align: left; font-size: 13px; line-height: 1.5; margin-top: 18px }
+th, td { padding: 10px; border-bottom: 1px solid var(--line); vertical-align: top }
+th { background: var(--wash); position: sticky; top: -8px }
+td:first-child { font-weight: 750 }
+td:nth-child(5) { width: 42% }
+@media (max-width: 960px) {
+  .brand span { display: none }
+  main { grid-template-columns: minmax(0,1fr) 276px }
+  aside { padding: 20px 14px }
+  .heading { left: 20px }
+  h1 { font-size: 26px }
+  input { width: 80px }
+}
+@media (max-width: 750px) {
+  header { height: 100px; flex-wrap: wrap; gap: 0; padding: 8px 16px 0 }
+  .brand span { display: block; font-size: 12px; padding-left: 8px; margin-left: 0 }
+  .brand { font-size: 17px; gap: 5px }
+  .brand svg { width: 26px }
+  .primary { min-height: 34px; padding: 0 10px; font-size: 12px }
+  nav { order: 3; height: 46px; width: 100%; justify-content: space-between; gap: 4px; font-size: 13px }
+  main { display: block; height: auto }
+  #stage { height: clamp(415px, 62dvh, 620px) }
+  .heading { top: 16px; left: 16px }
+  h1 { font-size: 23px }
+  #viewport { inset: 65px 0 76px }
+  .tools { bottom: 31px; padding: 4px }
+  .tools button { width: 32px }
+  .tools label { display: none }
+  .notice { bottom: 8px }
+  input { width: clamp(60px, 22vw, 140px); margin: 0 6px }
+  aside { border: 0; border-top: 1px solid var(--line); overflow: visible; padding: 20px; gap: 20px }
+  .dialog-top { padding: 10px; gap: 6px }
+  .dialog-top h2 { font-size: 16px }
+  .scroll { padding: 8px 12px }
+  table { min-width: 680px }
+  .scroll p { position: sticky; left: 0 }
+}
