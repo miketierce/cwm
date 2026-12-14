@@ -1,0 +1,13 @@
+archive,policy,physical_joins,models,physical_passed,preserves_logic,index,read,previous,code,minimum_mv
+earlier,plain,40,60,57,True,41,1,0,2,-1.5052949104128712
+later,plain,40,60,55,True,21,1,0,2,-3.1699008754891778
+capped,plain,40,1,1,True,0,1,0,2,2.113502426045124
+earlier,order,36,60,60,False,39,1,0,3,2.672184930671963
+later,order,36,60,60,False,53,1,1,1,1.4127417233783897
+capped,order,36,1,1,False,0,1,1,2,2.193295234815408
+earlier,address,40,60,57,False,41,1,0,2,-1.5052949104128712
+later,address,40,60,55,False,21,1,0,2,-3.1699008754891778
+capped,address,40,1,1,False,0,1,0,2,2.113502426045124
+earlier,paired,36,60,60,True,39,1,0,3,2.672184930671963
+later,paired,36,60,60,True,53,1,1,1,1.4127417233783897
+capped,paired,36,1,1,True,0,1,1,2,2.193295234815408
