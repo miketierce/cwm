@@ -1,0 +1,5 @@
+method,policy,tokens,singles,attempts,accepted,rejected,rounds,windows,recoveries,after_miss,missed_again,prefetched,active,used,wasted,pair_cost_limit
+difference,continuous,8192,99,4509,3584,925,4608,9117,0,914,46,8962,35405,20340,15065,1.7948547349744954
+difference,recover,8192,1014,4032,3146,886,5046,9078,886,0,0,4891,18498,16355,2143,1.7802579365079365
+sparse,continuous,8192,104,4475,3613,862,4579,9054,0,851,6,0,0,0,0,1.8073743016759776
+sparse,recover,8192,579,4032,3581,451,4611,8643,451,0,0,0,0,0,0,1.8881448412698412

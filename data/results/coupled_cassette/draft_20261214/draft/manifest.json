@@ -1,0 +1,36 @@
+{
+  "inputs": {
+    "analysis/cassette_draft_study.py": "1637c5812e018bdb715a0c57d8df5c723250efa231e6350b940379f8af03f53e",
+    "analysis/cassette_draft_decode.py": "6e1250f492eac4010cebf8e705e70017b367e6c682f185c57ab1bd4cf8726e6b",
+    "tests/test_cassette_draft.py": "9730410f61c3437058ecf26b7bcc778fd1c836fc3bdee4972f8bbbe7ae0696ba",
+    "docs/CASSETTE_DRAFT_RULE_PROTOCOL.md": "a77f6f2431afa42e39771537120f27421ee776f817a51e2c179959585dc7c415",
+    "docs/CASSETTE_DRAFT_FOLLOWUP_PROTOCOL.md": "76a467d7826edcf01a3a1f58c9f056a92f8759373cda034c549da6a45828cb46",
+    "simulations/cassette_join.py": "bc222f916a5d7436ac05b8345c1e46b5c3a1b77058731bc5243aa46b6ba0b708",
+    "analysis/cassette_history_study.py": "408868d2a33d06b7cbd34e7c7eac4c3844618c2fe22ded90e9522a7ae623ab19",
+    "analysis/cassette_execution_report.py": "cdcc1bc2d77962a31a5ad58a8548c4ff5ba2444ffe91e74c794f990c04423f1f",
+    "analysis/cassette_mixer_challenge.py": "84733b58a2f2d63442b35e89af1d4bd56dba7b11d27a954284f14e60685bbce7",
+    "data/results/coupled_cassette/return_stress_20261214/inventory.json": "aff678fcac4ca24a9731a368a72a5cd4ada664efeef151c4d0b3832410404951",
+    "data/results/coupled_cassette/return_stress_20261214/joins/bounds.csv": "93f45350fa1d2ffe881d65cb4cf8381eb994aa7148fa9ebfad6f7c05b387d231"
+  },
+  "target": {
+    "weights.npz": "ec90088cb51c1c71ea25752e3b0294c3124ab5878ae522d6f9d0514765915ca5",
+    "answers.npz": "ad1c6a6b806c4d921fc4bd23fd6f924ee7ea1521883b488b0c5e20613ac371bc",
+    "manifest.json": "672c639dc76aafec0c4ae222615395589b419b3b7b7523de0b6810c5e4d6fc06"
+  },
+  "outputs": {
+    "quality.csv": "a8ea9c7a116603378b677708c57f6b9f42131edb4144c6a18a8a8f01217f5ed0",
+    "routing.csv": "a61d464508421bf0fa08794e8fbdfe3ede1c494c2fc23e2b268ac30734000203",
+    "storage.csv": "b8180bb37d7c725884d93c4ab38204d3c014df5ae67046555c9094a47d8fcb46",
+    "prompts.csv": "216807f26caa8f85b7f5e08aea7928431c43a5813f8e680c9139a2cff4d91525",
+    "decode.csv": "9eb5791c08149153cba5c7ff4c7f62806c35386f3563989f0f0a1fd2c2c03af0",
+    "rom.npz": "65ba00d79edc9e97eeb3919ce5a52bf88dd9d6fd002af85ebb696a70a8b2d9e8"
+  },
+  "counts": {
+    "quality.csv": 33,
+    "routing.csv": 12,
+    "storage.csv": 10,
+    "prompts.csv": 512,
+    "decode.csv": 8
+  },
+  "shuffle_seed": 20270514
+}

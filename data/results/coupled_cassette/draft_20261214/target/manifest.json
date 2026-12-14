@@ -1,0 +1,25 @@
+{
+  "seed": 20270414,
+  "steps": 2048,
+  "torch": "2.8.0",
+  "numpy": "2.0.2",
+  "parameters": 77505,
+  "context": 32,
+  "compile_ppl": 5.955245085583979,
+  "held_ppl": 6.942105971388615,
+  "requests": [
+    111508,
+    111509,
+    4096
+  ],
+  "inputs": {
+    "analysis/cassette_draft_target.py": "84aab7fd36b0ec0a2ae3c44dce203e9f2542f7cf9dcdf7e125a37c733504cb98",
+    "data/tinyshakespeare.txt": "86c4e6aa9db7c042ec79f339dcb96d42b0075e16b8fc2e86bf0ca57e2dc565ed",
+    "docs/CASSETTE_DRAFT_PROTOCOL.md": "47a686d0778392de49fe7d898ad76ca3a99a76042920c6395bee91708bf9764d",
+    "analysis/cassette_draft.py": "8a5c7e4c991c1a080a2e478f03f1a5d5efa5b420f3f33300d458f84158428032"
+  },
+  "outputs": {
+    "weights.npz": "ec90088cb51c1c71ea25752e3b0294c3124ab5878ae522d6f9d0514765915ca5",
+    "answers.npz": "ad1c6a6b806c4d921fc4bd23fd6f924ee7ea1521883b488b0c5e20613ac371bc"
+  }
+}

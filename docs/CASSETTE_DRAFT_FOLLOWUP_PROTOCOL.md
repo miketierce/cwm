@@ -1,0 +1,15 @@
+# R114-R115 | Keep the misses, change the rule | 2026-12-14
+
+Exploratory follow-up after [R112-R113](CASSETTE_DRAFT_RULE_PROTOCOL.md). The seven global masks lost about 5.83 percentage points on text versus the full trigger rule. They were within one point on repetitive greedy prompts. Do not select on the latter. The same evaluation streams are now known, not new validation data. Freeze the following before further scoring.
+
+## R114 | Is the exception relative to what we would have emitted?
+
+Keep the table compiler, target and fallback. For each normal byte ID separately keep its seven highest compilation-gain XOR masks, index zero means no change. This costs 65 banks of 49 bits plus 17 bits per suffix. Keep the original one-point diagnostic against the full rule on both streams. Charge all banks even if empty. No tuning, training or updating on the evaluation traces.
+
+Give a digital lookup the same payload budget: store direct `(v,y)` predictions in seven bits per row; spend the remainder on sorted `(u,v,y) -> z` overrides by descending gain over the `(v,y)` prediction on compilation data, ties smaller flattened key. Use 19 key bits and seven value bits. No per-query wave simulation. A binary search is not a free constant-time comparison. Logical bits exclude peripheral/layout costs for both. Compare with the exact digital copy of every draft as well.
+
+## R115 | Rejection can be a valid step
+
+Post-hoc service test on the same 64 prompts, first 128 generated characters each. Compare against ordinary serial greedy decoding. Test the original late rule, its exact digital equivalent, normal-relative masks, equal-payload direct, `(v,y)` and `(u,v,y)` lookup. One bootstrap call emits the first y. With y confirmed, require the target on the actual context ending in y to check the draft z. In the same batch **also** ask for the successor after the guessed z. On agreement commit z and that successor; on disagreement commit only the true next token returned by the first window. Discard the speculative state and recover the table key from the actual stream. At the last single remaining position use one ordinary call. Keep context length and position convention unchanged. Charge two target windows per full attempt, including failures; no free verifier. Compare every emitted ID with the serial stream. Plant a forced wrong proposal and check that the speculative successor never leaks across rejection.
+
+Record logical target rounds and total windows, and solve the per-round cost crossover against one serial call in **energy and time**. Do not equate fewer rounds with cheaper inference. A physically early lookup in steady speculative service needs both possible next suffix rows in advance (the just-confirmed y versus the guessed z as the final visible byte). Account for duplication or waiting. If the address does not exist by the deadline, fail the overlap assumption. The direct contender can wait and read only the required row. No production LLM, KV-cache latency, physical model-specific ROM, simultaneous packet array or measured energy claim.
