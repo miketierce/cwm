@@ -1,0 +1,25 @@
+# R110 | Paid parity | 2026-12-14
+
+Energy was selected in [R109](CASSETTE_COMPLEMENT_PROTOCOL.md) before the parity results. These circuit assumptions are fixed **after** the logic replay and before calculating energies. They are sensitivity cases, not part ratings or measurements. No hardware or external data collection.
+
+## Same service
+
+Supply valid `flip`, optional preset and slot timing over the wire. Publish a valid bit by the end of the same 480 cycles and retain it until the next result. Count every slot at continuous throughput; use the actual balanced R109 streams and also replace their commands by all holds or all flips. Include preset activity every eight commands. Test both starting states. Charge the source, command and slot interface, reset, retained output and load on both sides. Only the packet needs fine phase generation and a delayed projection. A miss or an extra slot fails the service; do not improve the quotient by omitting an incorrect prefix. Passing simulation does not qualify physical timing, noise or energy.
+
+The direct implementation is a clock-enabled register with inverted feedback (`D = !Q`, `enable = flip`), or `D = Q XOR flip` before the same register. Price the cheaper applicable alternative. No processor wake, TX, ADC, inverse problem or digital wave simulation. For address control, tapping the existing address XOR is also a bypass. For order control, the two launch labels are `!flip, flip`; one digital selector under Q is sufficient. The capped R105 circuit is a physics control, not the service competitor.
+
+## Primary inequality
+
+Compare *input* joules over the entire busy plus quiet interval. Write `D` for all direct-only costs, `H` for all hybrid-only costs other than terminal drive, and `X` for terminal drive. Include differing loads, idle, calibration and conversion losses in the appropriate cost. Identical circuitry at identical activity cancels only in the difference. A strict win requires `D - H > X`. Solve this first with no arbitrary common budget. Also report the equivalent rail current avoided. Zero extra support is a limiting test only, never a complete bill.
+
+For `X` model **only** the historical-scale TX2 branch: unipolar 3.3 V source, 220 ohm, 4.12 nF including cable, grounded between HIGH intervals, no energy recovery. See [October sections 9-11](lab_diary_20261029.md) and [preflight](CASSETTE_PREFLIGHT_RESULTS_20261212.md). Integrate supply charge on each actual HIGH of both centered C bursts, accounting for incomplete charge, residual voltage through every LOW and final discharge. Check source energy against resistor heat plus stored energy. Test both commands and all four turns. Use nominal voltages; the modeled gain and jitter variables are not supply measurements. Ignore neither the duty factor nor the quiet part of the slot. This simple capacitive branch is not a bound on a coupled piezo, a new design, or an estimate of total October rail energy.
+
+## Explicit whole-module sensitivity case
+
+For a reproducible **illustration**, use 3.3 V and 90% conversion efficiency, plus 1 uA input-equivalent converter idle. Each block below pays 1 uA average over the entire interval plus 10 pF equivalent switched capacitance per listed event unless specified. These are accounting allowances, not inferred silicon specifications. Count supply energy `C * V^2` per charge event. Startup is amortized before steady service, not inserted into a deadline.
+
+* Common: wire and slot source (one strobe and each rising command); input/preset capture (one per slot plus each word); result register (one clock per slot plus preset); load (20 pF per rising output, including preset changes). Allow 1 uJ per 1,024 requests for common startup.
+* Direct-only: enable and feedback (per flip), or XOR (once per slot). Test an integrated enable with 0.1 uA and 1 pF per flip as well. Separately sweep **all** avoidable direct costs, with no claim that they are this high: 1, 10, 100, 200 uA plus 1 nF charged per request. Do not use a costly case as the benchmark if a cheaper valid one is available.
+* Hybrid-only: fine reference (1 fF per 126 MHz tick); phase, gate and routing (one per carrier cycle plus two launches and a read); order logic or address XOR (per slot); driver overhead (per HIGH); analog receiver and conversion (per sample in one four-cycle read, rounded up); projection and threshold (per sample plus one decision); 1 uJ of extra setup per 1,024 requests. Add the terminal branch once, not again as dissipation. Include no extra guard slots; this is parity-only service from rest, not safe entry after arbitrary commands.
+
+Report both absolute scenario totals and the budget-independent crossover. Do not declare a hardware winner from a scenario. A real claim needs matched rail integrals, service errors and deadlines for both complete implementations, including any start, conditioning and calibration time at the actual duty factor.
