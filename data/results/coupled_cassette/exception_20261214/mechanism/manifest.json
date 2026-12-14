@@ -1,0 +1,30 @@
+{
+  "inputs": {
+    "data/results/coupled_cassette/draft_20261214/inventory.json": "d47d9de08d4c8b533e774c4ee9aed4ee6b44403efb498a8baf375e60ddb85950",
+    "data/results/coupled_cassette/draft_20261214/rebound/manifest.json": "40646d33c275d31dde8ce22e21ee9bab88a93e4e28d9643ff6d57944fe11cfdf",
+    "paper/v19r.md": "fa3f37dfc267479d0f3767c2685cffa16e8efdbbe49e4837b4e5caeea3c92551",
+    "docs/CASSETTE_EXCEPTION_PROTOCOL.md": "d0d87f821969102e86e5e2505fbd2651275924b8e92862d0a4eab63ba3684755",
+    "analysis/cassette_exception.py": "892b4815b017e9ebf41252acaa6db89a64ae8134f6ceabbb411d03e0fab946dc",
+    "tests/test_cassette_exception.py": "128e03f11750edb2ac56046e1f557ec7d29757d918f622ca287cc45d49ee4e97",
+    "tools/e3_perturbation.py": "716e6ca8336c5f8083f4193b27ec12c52e9b45a4dd8171b9637f6402e6773331",
+    "tools/template_bank_hypothesis_sim.py": "f54f9da8e7dc4c25e7f766c2277d1dc13af328b33fe7d69d308c384bb7464f4a",
+    "data/results/lab/25mm_plate/e3/e3_A_20260605_124549.json": "5788cb2db060b4856390f9f5458113e831fe971ad8741b2cf8b723b193af9815",
+    "data/results/lab/25mm_plate/e3/e3_B_20260605_125617.json": "8471e4384b7e7f6c4fbb9b1b80284ffdd09521baed5ba4ff4d4988613fd8c26b",
+    "data/results/lab/25mm_plate/e3/e3_C_20260605_130251.json": "f119b37ca6fd77828fe2b0a863828050fc8d87b069a32343f42a545f97f4df99",
+    "data/results/lab/25mm_plate/e3/e3_bare2_20260605_130705.json": "8b8f9c7d88e58649c07ba0f53feb2268f06089b55dc31044ef90f675b01ecf3c",
+    "data/results/lab/25mm_plate/e3/e3_bare_20260605_124005.json": "f9d12c62f738ffba1e6c42c93d777bc2fb3d7a2505914ff6ef463dba387a5fa7",
+    "data/results/lab/25mm_plate/e3/e3_comparison_analysis.json": "d78a55d14d5ce4adb5f389caedbf82be2b5ca6eca4496e9b512e6d7256bf17f5"
+  },
+  "outputs": {
+    "programs.csv": "2b02ac0dfe238b3f53bcc0ceec3599ee4ceb9bafe18ed12c21315999790705ca",
+    "settings.csv": "bdd9a4cf1d9f2611c7ffb9dd3509708ece1b787ff0788da58bc775d25d0e6a53",
+    "family.csv": "3e13f3fb2eb153bd6af9888b64a18f0d2b57cef71268ace5f29797cbfdfc0531",
+    "tones.csv": "1ce72397952d35bf040a41070675a5e55b760c56f44b4e3c31427b216dca18e2",
+    "truth.csv": "1cbb735b8d15eaa679418d639265f915a5a56dcc540015679c7b676947fef942",
+    "previous.csv": "e9175b1ea6f027df724131faa126ffd633245f577b44d3b192fa30ee1bbb0b62"
+  },
+  "addresses": 274625,
+  "candidates": 6840,
+  "acquisition_samples": 8064,
+  "sample_hz": 781250.0
+}
