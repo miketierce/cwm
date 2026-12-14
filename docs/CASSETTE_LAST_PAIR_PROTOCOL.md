@@ -1,0 +1,17 @@
+# R92-R94 | The information in the last two launches | 2026-12-14
+
+Post-hoc after [R90-R91](CASSETTE_STATE_PATH_PROTOCOL.md). At the last R89 command the penultimate KXY is either 110 or 100. Both A,B pairs are 10. The penultimate C is X, the final C depends on X and the low-bit reversal. For a correct program identical C signs mean a requested one; different signs mean zero. A single last launch is compatible with both requests. Check the identity for all eight starts, both requests and the actual R89 streams; do not pass X, P, Y, the earlier C, a phase, or the payload into the output decoder.
+
+## R92 | Original spacing
+
+First score a single late field magnitude at the unchanged final L. Use the sign-independent test abs(real L) > one calibrated level for agreement. The 480-cycle spacing is expensive; an old launch may contribute too little to resolve the relation. Also report whether *any* scalar threshold on that magnitude could separate the classes. A discrepancy for just one threshold does not prove impossibility. Include last-only and first-only controls, and compare the matched single pole. Keep this result separate from all changes to the drive sequence.
+
+## R93 | Two disjoint symbols, no digital first sign
+
+Try two separate short writes to the same path: launch the frozen upper-band C pulse (39 cycles) for the first symbol, wait the existing 22 cycles, then the same C pulse with the second symbol. No integration or decision on the first symbol. Read only the last four cycles of the second. The gap itself contains no launch, stored sample or digital operand. Retain the surrounding 480-cycle cadence and bound prior packets by the tail model. Refit the current and earlier C contributions directly from the later archived steps at the respective physical ages, including the independent -1/0/+1 sample displacement of the single projection. Keep the old axis, threshold and all turns. No inspection of an old C by the receiver. Count the shared-switch clearance and all low cycles. Test gain, phase, quiet, threshold offset and +/-5% level error against the R71 budget. Keep the filter. This is a separate symbol code, not confirmation that R89 stored a bit in its old waves.
+
+Require one threshold for both signs for every model, turn, read placement and predecessor plus older history; challenge the absolute bound with actual histories. Show whether identical present launches with different prior signs return opposite decisions. Remove either launch, reverse just the older one, disconnect both and check a split electronic or direct XOR latch. On a balanced test with the same noise and prior packets, destroying the first operand must make perfect performance impossible. Record startup, the original clock and adverse results. No claim for a passive long-lived bit, nonlinear interaction or an advantage over electronics.
+
+## R94 | Run the code
+
+Use fresh streams (20269514-516, drive/noise +10,000), paired and interleaved signs with no reset, both clipped and 0.25/0.5 us RMS. Keep one-level failures before any follow-up. A passing internal-use test needs more than matching digitally supplied labels: run a producer whose actual decisions drive the two operands, release its earlier result from the electronic path, then let only the measured-in-model answer choose a subsequent operation. Test all pair signs and actual prefix histories. Any new coding or timing choice after inspection must be identified separately.
