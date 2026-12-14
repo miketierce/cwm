@@ -1,0 +1,42 @@
+{
+  "inputs": {
+    "data/results/coupled_cassette/exception_20261214/inventory.json": "35f21ab8d7f52e8b027a2abadf2a23fd80aa70648ac06aa73bd281fc387e0cac",
+    "analysis/cassette_fixed_rom.py": "a964dc01a37c9f3564ccb7bc557c2f12023799842409266b0146beb139078569",
+    "analysis/cassette_rom_service.py": "06705b8e59caac322060d2f45d56e69ab2465ca0c702961481ac7429a3440d57",
+    "simulations/cassette_fixed_rom.py": "ef235b0a5af5c63707ce78dfa003641338f6f5be97efb6231e28afa186337615",
+    "simulations/chladni_plates.py": "12173b5d3d77180127aed1c340945a7267a8f7cedea41b468d0107cced2c85d4",
+    "tests/test_cassette_fixed_rom.py": "86b93c100d9347730316456fd97d55487457573cbcfe5dfa4a8375fea1e39f71",
+    "docs/CASSETTE_FIXED_ROM_PROTOCOL.md": "1fde639df11bd58fafddeff2f4b7a77f6c1c95b2f6a901dc8bac55f7bee86128",
+    "docs/CASSETTE_FIXED_ROM_CHALLENGE.md": "2117e365e67e8b190bcde0a9214b1983ddd4b4da89a4c313da62d2c74bf583bd"
+  },
+  "outputs": {
+    "addresses.csv": "05a06b7e691c96c90ad5b450bd7328b9bd91ca3188a20e11194ee22656c40aaa",
+    "costs.csv": "7b8190012a60581319b28d1cd3179684207d4479c69d7ea6b244ad89290ac88a",
+    "full_layout.csv": "daf60d2f7e15ecafadc60803b7186580136d7a14549ed9148f0ece24ab4e3b84",
+    "grid.csv": "887ef2c5e8e6d3e47dbefc7d6c59429cb7ccc9e86e63ebbea8f1a1e3fa65b03a",
+    "guarded_layout.csv": "aba650549bc052662c44148a75752f106629df31629045d93cd03cb0d6b99af0",
+    "headroom.csv": "5a76e31c914ef43a52baf6ed508fdea7479aad88d30e76e312376f878c307e70",
+    "load.csv": "169ef99e16c19044c3692aea19f1456c5f784dcdc515d135303641784e96ef96",
+    "pair_layout.csv": "ff2f2556c02b38d62eed5fe0527bd2db9ec31b91cedeb5246685684b34d552d3",
+    "parts.csv": "e9d856c5ea9f38f9a630d3e0f11119859b95121df50c1a0d2362b3aba22b6d83",
+    "replay.csv": "ecaab092f845933ce95eedffa9bbad0b8d0e27c94cb90bc3512deb43cb162cdc",
+    "resources.csv": "b071234f8ed6e33248554b5ade891a7e69648c28e7ab41423052107a87616ccc",
+    "tolerance.csv": "e7dd37f26b47e295b9c7ea726765c0b904aba9341914c80570665a295d08d15d",
+    "verification.csv": "102a96299a12de4009a55f68e1fe0747d8545812f9517bc99ad4cb381feaef12"
+  },
+  "order_seed": 20270714,
+  "torch": "2.8.0",
+  "numpy": "2.0.2",
+  "counts": {
+    "parts": 65,
+    "grid": 12,
+    "tolerance": 102,
+    "resources": 5,
+    "addresses": 77,
+    "load": 40,
+    "replay": 10,
+    "verification": 10,
+    "costs": 24,
+    "headroom": 16
+  }
+}
