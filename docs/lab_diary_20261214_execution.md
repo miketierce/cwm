@@ -1,0 +1,15 @@
+# Lab diary | 2026-12-14 | One frame per bit
+
+Continuation of [the cancellation work](lab_diary_20261214_cassette.md), now preserved in local commit `ec4be05`. This entry covers the next offline studies, R36-R45. No bench operation, hardware order, firmware change or deployment. [Report, controls and commands](CASSETTE_EXECUTION_RESULTS_20261214.md) | [Decision figure](../data/results/coupled_cassette/execution_20261214/execution.png)
+
+## What changed
+
+1. The earlier gate used two signs and three possible outcomes. A byte sum needed 24 frames. I checked the integer timing and phase rules in the existing Pico source. The first high interval is special. The source restarts rather than providing an already demonstrated phase-timed sequence. The shared epoch, duty transitions and local feedback remain assumptions.
+2. A computed carry successfully selected a later addition or subtraction. The control without that decision fell to about half correct. Keep V=128 out of this branch test because both nine-bit encodings then coincide. Coefficients of the small fixed matrix live in the wiring schedule. They were never programmed into the material.
+3. Reusing both decisions from a gate cut the 400-frame two-row program to 58. The next step was to add a third pulse to the same field. Its four possible signed levels are the count of ones, encoded as -3, -1, +1 and +3. Three electronic comparisons yield sum and carry in one read. A known zero in a half-adder costs a real negative pulse. This reduces the same matrix to 24 frames and an eight-bit sum to eight. The clock, thresholds and latches remain electronic. Keep the previous two-slot implementation as a control.
+4. Sharing one complex path between two byte sums worked only with tight phase budgets. Independent virtual paths tolerated more uncertainty. Do not claim that the old plate supports two simultaneous independent paths or that simple phase packing provides additional mechanical rank.
+5. The clock convention matters more than a clean early score. First-cycle reweighting on fresh, later-record-derived response estimates left 120/120 lower-band matrix cases above the screen but 12 wrong vectors. It left 0/120 higher-band cases passing at 0.5 us RMS jitter. Fewer than half the lower-band estimates had a positive all-history guarantee in the harshest edge treatment at a hard +/-0.25 us. The single-cycle differences themselves are noisy.
+
+## Next
+
+Keep the **inside of the pack** and the arithmetic objective. Prefer the 73,727 Hz timing 91 drive cycles, 15 quiet, 43 drive, 15 quiet, 23 drive; the carry arrives last. Use 105,088 Hz as a falsifier. Compare a continual phase reference and bounded pulse selection to repeated restarts on unseen wave histories. Require all sign triples and timing corners, keep broken-path and electronic controls and charge electronics. No fabricated-cassette or efficiency claim: all results are simulations using archived long-drive records. The [November workload gate](WAVE_LOOKUP_DECISION_20261122.md) still applies. The [inventory](../data/results/coupled_cassette/execution_20261214/inventory.json) and report are the continuation record.
