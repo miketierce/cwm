@@ -1,0 +1,11 @@
+# R206 | Give a direct lookup the same 48 bytes | 2026-12-15
+
+After [R205](CASSETTE_EXPIRY_ALARM_PROTOCOL.md): the scheduled wake-up gain over sparse tags was only 65 target windows on the final Shakespeare sample. Test whether even that edge requires storing the age in every tag. Use the exact same precompiled edit family, not a post-hoc change of test passages. No deployment or runtime efficiency claim from storage alone.
+
+For each age allocate two operation bits in a fixed 32-entry directory. Options: always evaluate, copy original unconditionally if safe, copy original guarded by a veto set of replacement ranks, or a guarded 7-bit alternative. For the last option use the most common new answer, breaking ties by smaller ID, when different from the original. The guard names **all** ranks that require target evaluation, not just a sample. An unguarded alternative pays for an empty guard. Compare three set formats:
+
+1. `bitmap`: 64 bits per stored guard.
+2. `list`: a 6-bit count and that many 6-bit replacement ranks (0-63).
+3. `ranked`: a 6-bit count k and the zero-based combinatorial index of the k-subset in ceil(log2 C(64,k)) bits. Include a control `ranked_copy` without alternative outputs.
+
+Never encode a guard that vetoes all ranks; use the first option. Maximize exact skipped model windows, independently per passage at fixed **384 bits**, with a 32-stage multiple-choice knapsack. Keep the least total bits at equal utility and the first program at equal bits and utility. Concatenate payloads in age order. No unstored offsets, protocol per-passage switching, or dependence on uncharged answer arrays when decoding. Verify the bytes by independent expansion against the actual target answers. Report full lookup once/batch, program sizes, hits on changed outputs, distinct counts and head-to-head differences. These are digital controls, not analog implementations. Complex decoding is not assumed to consume zero energy. The controlled resource remains exact target evaluations under the stated persistent storage cap. Count initial compilation in the subsequent service study.
