@@ -1,0 +1,60 @@
+{
+  "inputs": {
+    "data/results/coupled_cassette/phrase_20261214/inventory.json": "42038b232305395ee0969cb324fdc9c8e3726dc99572dbdbb9b4249b23060524",
+    "data/results/coupled_cassette/phrase_20261214/image.npz": "9f3376302e08732b7ca4db1cfb5f0c8c3ddde8c643731e507c700bb8ebab4339",
+    "data/results/coupled_cassette/exception_20261214/service/greedy_pairs.npy": "5854ee445644f4f6a4f01af8d468455430f21950562a544f1b7777e76ab1a818",
+    "analysis/cassette_reuse_study.py": "1dde9d1b3f120845fc88d3d7ad1962f045aa540a666302df80d8e1aba9ce2b03",
+    "analysis/cassette_reuse.py": "554ece8fbbf4684b5262845bf528dad13d9977eed3952f2ad6ed1dfacdbb9a60",
+    "analysis/cassette_reuse_cost.py": "010a3fe4f3f9945dea4e2e8de19ece095ecffc876ba055e8b7b918b98a403166",
+    "analysis/cassette_reuse_host.py": "69132eae4893b9e356a5f8ae2d98ca169239e2960b7896b4958c07127c719c25",
+    "simulations/cassette_reuse.py": "f207e8869ba1e69f828c8357acfd226095fc1eae4a16f7ccdf4698ab5ee2bf40",
+    "tests/test_cassette_reuse.py": "28029408eb2edbcad3bd23881e3af00d155f8de764586fdd785c952e2ce6397d",
+    "docs/CASSETTE_REUSE_PROTOCOL.md": "b86fe35ade57343eab324537e8b853bbd478bfa173cbc1e95aad6a1db4ddb4be",
+    "docs/CASSETTE_REUSE_TIMING_PROTOCOL.md": "5a31af3be921238c825dd8b828ea200470b45cff223468206a0f80af6d1da011",
+    "docs/CASSETTE_REUSE_HOST_PROTOCOL.md": "53f23e280b7486e23bc5a89ed377461a603fe32d153c93accd4a26bbb2d8cb53"
+  },
+  "outputs": {
+    "aliases.csv": "6ad98ffc97c5db531c9dcd7fefe2975e5eecfa1a4803332917b387e9925de7b4",
+    "coast.csv": "e1d570c07725ac5cb524225ac3dfd3ac53b6e3884c92080257f76fe2c701481f",
+    "costs.csv": "f82793358adba1ff10f44243ecfeebe217903e917b7b0d4988af1595365544d9",
+    "cpu_lookup.csv": "5b4f774289fc886e50ba2d3e7acf92689bee9bada2fb431ca2b2244f670c1db3",
+    "cpu_prompts.csv": "0190a83338620d22003a408d41603d0eec9268f9daa6665f3fece6a193b609dd",
+    "cpu_summary.csv": "dfb19a3a9ed0e372d753b7cbf8d6f81a0ab7c04a07853a1f3c1f0610e0fa286d",
+    "hardware.csv": "c5cf92c4fd1074d089a2de12557f041bdd226a1a1b6e255326165a2d6b8e1b54",
+    "limits.csv": "13b23244e7ece2167bc83e9d15a828e44318698289c0fa63ea29155f3e68fa44",
+    "prompts.csv": "f41ba2d79add1a458e4cf7167832afd360e2e80c035dd693a41ec90e67524cd6",
+    "text.csv": "e4fbb9057251a30ca31cfe464843907b3746e48c497af20499a970b2c479d8f2",
+    "text_blocks.csv": "516c877376ab4d79b33ac84ed98acd3f66dcc51cfaee8d6c98673d821b9f0ab0",
+    "trips.png": "8c9bcc9b6aca8b7b6614146272ee2b5d06f58f09329daaf4110ea8b6d297c326",
+    "uncertainty.csv": "a535f6e4f5c8e9c9d7cfc11ec99a8dc9f6e79363ff3fd1c8281b4364fbfa06a6",
+    "verification.csv": "92bb88a4d3e88d2aacd129ec0040551b6a34baabd08a29eb187898d2705f0420"
+  },
+  "counts": {
+    "verification": 35,
+    "prompts": 2520,
+    "coast": 5,
+    "hardware": 4,
+    "text": 5,
+    "text_blocks": 360,
+    "aliases": 8,
+    "costs": 224,
+    "limits": 27,
+    "uncertainty": 89,
+    "cpu_lookup": 30,
+    "cpu_prompts": 1944,
+    "cpu_summary": 9
+  },
+  "addresses": 274625,
+  "numpy": "2.0.2",
+  "torch": "2.8.0",
+  "matplotlib": "3.9.4",
+  "python": "3.9.6",
+  "system": "Darwin",
+  "machine": "arm64",
+  "torch_threads": 1,
+  "measured_host_only": [
+    "cpu_lookup",
+    "cpu_prompts",
+    "cpu_summary"
+  ]
+}
