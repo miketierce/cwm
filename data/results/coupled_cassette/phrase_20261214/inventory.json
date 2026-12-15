@@ -1,0 +1,49 @@
+{
+  "inputs": {
+    "data/results/coupled_cassette/phase_plane_20261214/inventory.json": "f9e8beeba49dac787aa95de76dbad2cde1dd117fc81aabaaa54ed4925d653a1f",
+    "data/results/coupled_cassette/magnitude_20261214/hybrid_layout.csv": "0fe1d561e394360f206c127fefadae623e91dc01f150afa03733b98ddba79a49",
+    "data/results/coupled_cassette/draft_20261214/draft/rom.npz": "65ba00d79edc9e97eeb3919ce5a52bf88dd9d6fd002af85ebb696a70a8b2d9e8",
+    "data/results/coupled_cassette/draft_20261214/target/weights.npz": "ec90088cb51c1c71ea25752e3b0294c3124ab5878ae522d6f9d0514765915ca5",
+    "analysis/cassette_phrase_study.py": "1d5a738f5144c6c89c158fa378f890634374ab7ef2a47e49612832bdf1544f0b",
+    "analysis/cassette_phrase.py": "a81dab3e09870f7f3181d6f1c98fce9ee3d91547b61053f32d503ae56557b997",
+    "analysis/cassette_phrase_decode.py": "57a39e39faf41a43bcbec4d9a28911ede5ec5b9b8609b5af341e5734c20e4668",
+    "analysis/cassette_phrase_cost.py": "9c4b735f83ce87398ebdeb0b60cf02ab6451d0a17d20403ef9a49a08bbaed51f",
+    "tests/test_cassette_phrase.py": "a32d192b988f5217252948b06277fb892ba3dcd7b56839a614ccd67507197e47",
+    "docs/CASSETTE_PHRASE_PROTOCOL.md": "e3c68397aa393cba96adf5e030a6fde0f33201ab2ad3873672322611b45d7cbb",
+    "docs/CASSETTE_PHRASE_SERVICE_PROTOCOL.md": "ad64bd9e9b1eef4fb9069fc88ee1133d4a3b7043dfb379b23cfb4e75bde01e7f"
+  },
+  "outputs": {
+    "controls.csv": "a75b535b35383d5f281f3ba8b3308855083fdab7b26520eaf66d4533c6ce8720",
+    "costs.csv": "ecb58702becbc375d9c8596ec351be697b8a0db0714864814578afd1c390f9fe",
+    "cycles.csv": "3a8f54b39c4a2e6cae220f8f1e70120aeaeb5c79f1ab9a8fd25c3dc46f1a972d",
+    "examples.csv": "d524b2d813a7a0f1e366d37ce45c3feaa16d6383eeff68bc8d653deab9e78d88",
+    "hardware.csv": "c5cf92c4fd1074d089a2de12557f041bdd226a1a1b6e255326165a2d6b8e1b54",
+    "identity.csv": "c8fcc47c84655e2a18742ab892582a36da04dfc0ecb9e85164616789aab27fd7",
+    "image.npz": "9f3376302e08732b7ca4db1cfb5f0c8c3ddde8c643731e507c700bb8ebab4339",
+    "lanes.csv": "cda8ed1accdd27f31d6f4c6ed34b3fa3bd39531460142494891193ff9fe8bc11",
+    "limits.csv": "35c68c19b801f12c5facfee9fb8c0b0c96761465ca59c641087521b278e54400",
+    "phrases.png": "d981c39569cf5605eb836d36636ef31f878365971db87856194c315c17035c89",
+    "prompts.csv": "aca5e5357ef53ecb3fc43c2d0d88c5a177e3c11486606f1e903e527d01904f3b",
+    "uncertainty.csv": "40c8b6dba14b606d5030ca775f613169bcf65e4c249dfd803a9b6ec366d10d6e",
+    "verification.csv": "a5ef86851ba3425413b13a8efa37fe3defb6cce9f7b8f6d677f5d73d0f4e8b74",
+    "visits.csv": "bd31cf9a17c97ece11ead8a9126fca0e9ff120db55be5a98cac08d1d62b8942a"
+  },
+  "counts": {
+    "verification": 12,
+    "prompts": 864,
+    "lanes": 105,
+    "examples": 16,
+    "visits": 20,
+    "cycles": 72,
+    "controls": 56,
+    "hardware": 4,
+    "identity": 4,
+    "costs": 61,
+    "limits": 8,
+    "uncertainty": 28
+  },
+  "addresses": 274625,
+  "numpy": "2.0.2",
+  "torch": "2.8.0",
+  "matplotlib": "3.9.4"
+}
