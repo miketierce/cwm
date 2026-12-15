@@ -1,0 +1,47 @@
+{
+  "inputs": {
+    "data/results/coupled_cassette/nines_20261214/inventory.json": "3e498a83712aa2223005e6b5748fcc3910eb5c3e3551c9181aeb95d0cd108aa6",
+    "data/results/coupled_cassette/nines_20261214/work.csv": "a8b92b18857e6ea3c7ceb90feb599adcf406fb705625b0fe6f4f41d48fdd8ef8",
+    "data/results/coupled_cassette/phrase_20261214/cycles.csv": "3a8f54b39c4a2e6cae220f8f1e70120aeaeb5c79f1ab9a8fd25c3dc46f1a972d",
+    "data/results/coupled_cassette/phrase_20261214/image.npz": "9f3376302e08732b7ca4db1cfb5f0c8c3ddde8c643731e507c700bb8ebab4339",
+    "analysis/cassette_two_cursor_study.py": "93dd6e812c4b299a4980a2f0527bd5953f56fca9a820a56dda4052f67cbefafc",
+    "analysis/cassette_two_cursor.py": "a8f381eaca5effd3e742932483ce71b7290239b86ad0bb00d7753ddbe3576a1f",
+    "simulations/cassette_delay_compare.py": "86956463384700f410c1c5af65cd5eca4a8e4ce43874f2402c246a63f452d01f",
+    "tests/test_cassette_two_cursor.py": "671bae33ea86e21d83e016772910b803c5939623a07fc99f35594313058f30cb",
+    "tests/test_cassette_delay_compare.py": "b4d304d4c92f1fb85b2dc2bb31978499df5a40285388936e6db9e5582b62b1f5",
+    "docs/CASSETTE_TWO_CURSOR_PROTOCOL.md": "c82ffec747ea371659e95b71ebaf9aba1b331cf5085e39b643d2dd6f1fd73748",
+    "docs/CASSETTE_TWO_CURSOR_SERVICE_PROTOCOL.md": "e2f9f991b79df69dc89db2e7739523e430d4eda63d62a864457f2cf2d05c6186",
+    "docs/CASSETTE_DELAY_COMPARE_PROTOCOL.md": "d3d64aaa1d19469aeb3e1059fba27ffec473eb1533567249c0def251fcd42a87"
+  },
+  "outputs": {
+    "blocks.csv": "01ee98b3aab51a8892896b2eb6450bd8ab1c5468fa97425903a553a6fecec7bb",
+    "carry.csv": "1662dc28cf24f01da21d30cd4a0074b42a4528216652e5eceefb3bdf6f236b16",
+    "change.csv": "bc3a8d804af0c6fc2f89151981efd31b513f5674b88c52e544792f6a6285f1ca",
+    "change_costs.csv": "1fc9648076a944378e2c2877ec722b347636fe3fa46105c1b8bf333252f593ae",
+    "costs.csv": "0f1d8c2312cc032d494aa17c94fa4fd13b7e3a4ee391153ecbc1148ed2843e22",
+    "divergence.csv": "99e6b3ca00c3591be44a2caf526e45349ed77fd1607fb612ba5b4c89cc003a41",
+    "generation.csv": "c1a809e71c8db71776023f1e613d0fdc918b866d68e773cfc7350c5ffc623fff",
+    "meetings.png": "afe688cb128b31b5b8cc3b84578108f052162dd57ce2e0eabb0e721a56a5ec8f",
+    "prompts.csv": "2899bb7cec6943eaa006796662631cd27496eb91766fa9c3a11906841f0bc86b",
+    "uncertainty.csv": "a6d0641ce8ab031f7da27b230b8c6695a3d85680ab124766d762d5501cd19245",
+    "witnesses.csv": "f3b24d8d984e6eea119f582edd0892dad4b5c47ea4a08a10ee592a49066a9c20",
+    "writer.csv": "0f1012841cf071f3717318fe225c3532c711c5545ca0f196cbc021e8a1403eaf"
+  },
+  "counts": {
+    "generation": 53,
+    "prompts": 3816,
+    "writer": 9,
+    "blocks": 648,
+    "divergence": 79,
+    "costs": 148,
+    "uncertainty": 53,
+    "change": 17,
+    "witnesses": 4,
+    "change_costs": 4,
+    "carry": 288
+  },
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "torch": "2.8.0",
+  "matplotlib": "3.9.4"
+}
