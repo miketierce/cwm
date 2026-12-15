@@ -1,0 +1,17 @@
+# R128 | One crossing instead of two stored samples | 2026-12-14
+
+After [R124-R127](lab_diary_20261214_magnitude.md), local `2599e86`. Keep the existing target, exception drawings and language data frozen. Offline, no hardware, training, fabrication or new corpus. The primary metric remains complete input energy per correctly verified greedy ID at the same 4.568 ms candidate budget. A mechanism result is not an energy result.
+
+**First falsifier, before scoring.** Use the same five parts, orientations, common buses, real drive phase origin, amplitudes and 4 ms excitation as [R126](CASSETTE_TWO_TAP_PROTOCOL.md). One comparator observes the signed velocity of the common junction continuously during the final 9 us. One resettable flag records any positive threshold crossing (including high at enable). No absolute value, window averages, intermediate digitization, squared samples, symbol equality test or separate prefix gate. Keep the R126 numeric threshold `sqrt(5.5)/5` as the first test. Also bound whether *any* common threshold could work. The comparator and flag are electronic, not evidence of nonlinear glass. A short duty cycle is not a free readout.
+
+Require `LF,e,r` and `LF,k,e` to fire, `LF,e,e` and `LF,k,r` to reject, and all other triples to reject for this row. Include `LF,l,e` and `space,e,r` explicitly. Check the full domain before any bank claim. Maxima must cover the continuous interval, including both endpoints. Retain the failed cases, an actual worst rival, and the cost of the receiver bandwidth. Compare the same sum without mechanical back-action and a direct digital predicate. No optimization using language labels.
+
+## R129 | Turn the phase into an event time
+
+Exploratory after seeing the weak positive and strong negative peak of `LF,e,r`. Test a single phase convention: move all three phase origins back a quarter turn (multiply the R126 phasors by `-i`). The first, slower bus now crests at the center while the opposed faster endings should have positive peaks on different sides. No change of frequency, geometry, force amplitudes, 9 us gate, threshold or polarity with query. No peak-time data reaches the decoder. Compare spring 0.10 with an ideal independent-filter sum (spring zero) and reversed orientation on one ending. Preserve misses and false triggers even when the base lookup would be correct.
+
+Use a grid including endpoints and a bound `max |velocity''| * step^2 / 8` for linear interpolation. Include the driven and decaying responses in that derivative. For a failed threshold, check the interval for any other positive common cutoff. The device does not receive a peak magnitude; only the simulation finds maxima to test a one-bit event.
+
+### R129 diagnostic and stress
+
+After seeing the two cold hits at approximately 0.574 and 0.646 and the largest rival at 0.495, try **0.535** once, explicitly post-hoc. Check the exact time interval above this level for both keys and whether an aperture of 0.25 us can fit inside it. A one-sided threshold used at only one instant must still fail the original exchange test. Reuse the R126 six-command histories, gain and phase corners, with and without the mean source reference. Use one constant receiver offset per observation (not two independently biased taps). Keep the worst cold and warm examples, and whether *any* one fixed cutoff could separate over the tested range of actual inputs. Include all R123 mechanical shifts. These are targeted replays, not yield or probabilities. A narrow, unresolved crossing is not a pass.
