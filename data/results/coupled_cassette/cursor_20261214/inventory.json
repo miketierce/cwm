@@ -1,0 +1,53 @@
+{
+  "inputs": {
+    "data/results/coupled_cassette/reuse_20261214/inventory.json": "6ae23800688db1b5586a04eb278213a46325a2367ae2f42e6dabd5fcd02da86f",
+    "data/results/coupled_cassette/exception_20261214/service/greedy_pairs.npy": "5854ee445644f4f6a4f01af8d468455430f21950562a544f1b7777e76ab1a818",
+    "data/results/coupled_cassette/draft_20261214/target/weights.npz": "ec90088cb51c1c71ea25752e3b0294c3124ab5878ae522d6f9d0514765915ca5",
+    "analysis/cassette_cursor_study.py": "7a6a3123a108a6ffef3c35c87cef2588400dcc750758ba2428f0e8085f354649",
+    "analysis/cassette_cursor.py": "3b1f1e58953c752aba0582419b8da30642b67fc14689d15836de07bd15e3c942",
+    "analysis/cassette_cursor_cost.py": "5bbc4bee1c8ff9298c1e2d8cad21be185e64a2392f7877bed5bc024b3f9e8a59",
+    "analysis/cassette_cursor_host.py": "f8223545f9797496d30e30887a075142006980d22df54b386b033907d9c6425b",
+    "tests/test_cassette_cursor.py": "7064d456e84984b8bf183eed38c6b86ce8f939b688a9268556225377a3660359",
+    "docs/CASSETTE_CURSOR_PROTOCOL.md": "ff43ae80441efe42c7a2d7e5cbcea9f9094c1039c1693bdf5cce376be873825f",
+    "docs/CASSETTE_CURSOR_SERVICE_PROTOCOL.md": "9d3057b7d2162b5111f656e3b7bf7befc905ab0cf433e297eea0434c9ddb978c",
+    "docs/CASSETTE_CURSOR_HOST_PROTOCOL.md": "8bdb379ff880fc8d549612b9038ddaf04bf6592b90adb1270be1622b38890a6b"
+  },
+  "outputs": {
+    "agreement.csv": "f9fa7282438be3e23ec8706b2fdb5ba921ee590697ea16fc0e337ad7eb35c005",
+    "blocks.csv": "fd43abcd4263ee3d7ed782a47254d31d64ab032c9d760e57cd6b202f3472df69",
+    "comparisons.csv": "928890d45c39292b41294522f596c8996bbc1a8ed664c253015f863ec9dee489",
+    "costs.csv": "ff6ef60130f73ce6749298980883519d23d4110f373abcace880023ee3844784",
+    "cpu_summary.csv": "03e9285c36268a1108e12f96aec5d58942ad3313e3d9d88d95d3aab9707b2678",
+    "cpu_trials.csv": "1f935332f0a530e387b8c97fb1e8145a18796735c4d088c10a8930436a27ac35",
+    "cursor.png": "c539e21f968b7a6866f1e5267158b2036eb836ed0534b18cf282892fd22b44e8",
+    "envelope.csv": "8186fbb0a0ebfddecf0019357bb05fe4f2894d8c80a6b096d4cb1fb20255af54",
+    "intervals.csv": "1ec6435b02da5102968bdc658f98b3817d044b5719a7f4d7cbec23599a614348",
+    "subsets.csv": "489eef2324898f7c314994ff78200f1af351fb1cbda09572de8cefc23427eb00",
+    "verification.csv": "f5b33b8ed2e48d66cf6def86d9475d198fd8fdb278d7877c0d21ee8fbce7a935",
+    "witnesses.csv": "9258d365a466caf0c7f893d5b9811abe482a0630facaeb842def48737c02bacb"
+  },
+  "counts": {
+    "agreement": 4,
+    "verification": 35,
+    "subsets": 140,
+    "blocks": 2520,
+    "witnesses": 42,
+    "costs": 107,
+    "intervals": 83,
+    "envelope": 6,
+    "comparisons": 8,
+    "cpu_trials": 288,
+    "cpu_summary": 8
+  },
+  "numpy": "2.0.2",
+  "torch": "2.8.0",
+  "matplotlib": "3.9.4",
+  "python": "3.9.6",
+  "system": "Darwin",
+  "machine": "arm64",
+  "torch_threads": 1,
+  "measured_host_only": [
+    "cpu_trials",
+    "cpu_summary"
+  ]
+}

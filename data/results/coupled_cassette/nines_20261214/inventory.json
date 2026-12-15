@@ -1,0 +1,38 @@
+{
+  "inputs": {
+    "data/results/coupled_cassette/cursor_20261214/inventory.json": "5dec2dcc6ccf10d8d1cc7c5127a1038bededfc8a670a5995fe24df0fdd39391d",
+    "data/results/coupled_cassette/reuse_20261214/verification.csv": "92bb88a4d3e88d2aacd129ec0040551b6a34baabd08a29eb187898d2705f0420",
+    "data/results/coupled_cassette/reuse_20261214/costs.csv": "f82793358adba1ff10f44243ecfeebe217903e917b7b0d4988af1595365544d9",
+    "data/results/coupled_cassette/phrase_20261214/cycles.csv": "3a8f54b39c4a2e6cae220f8f1e70120aeaeb5c79f1ab9a8fd25c3dc46f1a972d",
+    "analysis/cassette_nines.py": "c9deb19d9fced372e57c8c65f754d4539a008ed483975a3177ce2742f3a41f4f",
+    "tests/test_cassette_nines.py": "fb33e6d39f61d65f803deaecd9e3cc187cf998f4ca72371ff7a2ffdad405639a",
+    "docs/CASSETTE_NINES_PROTOCOL.md": "7143302e367bc191403ffe5206deb31092ca483b52c740a7091765e0a7556da5"
+  },
+  "outputs": {
+    "blocks.csv": "5abf9520490174a991e632d7308c186c86122fd232b7701fe0fb01b1424f0f64",
+    "costs.csv": "29c17c77de1258e8c26e96a2668e51d63b0e0aed1171f9570f5eb0b28aac482f",
+    "delays.csv": "38f8599acac206db93072371cfa6eeb1a7dbe6bee304c289dbb32268e0655670",
+    "phase.csv": "c9bb1374ea50a48a7e9e523cebe570d4db4453bdb25cb6bdc7a16f5af3aa86a3",
+    "work.csv": "a8b92b18857e6ea3c7ceb90feb599adcf406fb705625b0fe6f4f41d48fdd8ef8"
+  },
+  "counts": {
+    "phase": 5,
+    "delays": 16,
+    "work": 6,
+    "blocks": 432,
+    "costs": 4
+  },
+  "period": 9,
+  "rotation": [
+    1,
+    57,
+    53,
+    51,
+    43,
+    1,
+    58,
+    46,
+    43
+  ],
+  "numpy": "2.0.2"
+}
