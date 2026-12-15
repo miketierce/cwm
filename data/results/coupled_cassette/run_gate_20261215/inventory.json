@@ -1,0 +1,46 @@
+{
+  "inputs": {
+    "data/results/coupled_cassette/native_20261214/inventory.json": "355c5f5e71668ade48ed3e976eb7df86678f494b9cb88b66471b5e18c4c37245",
+    "data/results/coupled_cassette/native_20261214/service.csv": "5b0259b2cdae05c2bc297e98f09866ccf83ef85fe2adb799f980cdba0e73f837",
+    "data/results/coupled_cassette/native_20261214/blocks.csv": "651f316f0d304db4bf6e5dd1147c1e850e2a17e2465f5380246433b4a6b7dc1c",
+    "paper/v19r.md": "fa3f37dfc267479d0f3767c2685cffa16e8efdbbe49e4837b4e5caeea3c92551",
+    "data/results/coupled_cassette/draft_20261214/target/weights.npz": "ec90088cb51c1c71ea25752e3b0294c3124ab5878ae522d6f9d0514765915ca5",
+    "data/results/coupled_cassette/exception_20261214/service/greedy_pairs.npy": "5854ee445644f4f6a4f01af8d468455430f21950562a544f1b7777e76ab1a818",
+    "analysis/cassette_draft_target.py": "84aab7fd36b0ec0a2ae3c44dce203e9f2542f7cf9dcdf7e125a37c733504cb98",
+    "analysis/cassette_run_study.py": "005455aacf5cde4f2bbd4a14cdd628dd2f6fc0881ea1df0771842ea940fadb7d",
+    "analysis/cassette_run_gate.py": "ba1e85f2c9390b81fe953ad4bf4ad54728263632af005711b74c2aebb66e17ee",
+    "analysis/cassette_run_service.py": "8f0a0ebe6b2d9f8cdee5ce682884738199e93ad80e73d7ba0a0268a2a71a186b",
+    "tests/test_cassette_run_gate.py": "07d9a39458e918fd84c9c27dd9ae642803e237756334b7effaa818163174e214",
+    "docs/CASSETTE_RUN_GATE_PROTOCOL.md": "f44d7480142344ebb0cc3230ca15a82abb9f384bc9c90dcd7dc0d014570d6e19",
+    "docs/CASSETTE_RUN_ROM_PROTOCOL.md": "ab38c957d3ab0c7da8a33cc2bc9f458f34cb9776cc7ba6d9f8c613985167da3e",
+    "docs/CASSETTE_RUN_SERVICE_PROTOCOL.md": "a2c6d7fb76a2d1ce34c224ed071a4a1e361bd53fbcb21ed8f80a05e9fea7c7c8",
+    "docs/CASSETTE_RUN_BOUND_PROTOCOL.md": "1d26ad2326d5065607ab0458bec9ee7f508e0a897a1fd70f467004cd4add3fe0"
+  },
+  "outputs": {
+    "ages.csv": "d312f38a8cb0f2be214bcce30154aafd8e2690fdb23ff46b6341bb12db6d4f85",
+    "blocks.csv": "de192048128b3c5bd8556e0b1bb3d56e1e39569a49868ec61a6d1c2d847948d1",
+    "bounds.csv": "bb3bd2cbe25e7a279afdfddefc347a1ac9a254157c278ae7b78791809aad456e",
+    "guard.csv": "80902002fcce8a77cb2528d5332ed9a0822548115ddc5b2b4801a534d03dd42c",
+    "images.npz": "adb3822228342a71d5fce59d370f3680b55ca074149296ce38064fb90e93b537",
+    "layouts.csv": "d96d4392a5f83ddea1896eee2247a0f457542499db3fcd43b0a514607dd95a3e",
+    "opportunities.csv": "04a3d9fa68f352523a1683e89df281552439be71f3449deba8c91998546478d5",
+    "run_gate.png": "b611680b5a519a690826f11a1e14c2a4e246facefe2f822c0e60862667035922",
+    "service.csv": "3f0c404e24b3a0e458ef93530aef370355802c3ca7bf01defb616cbce8a89732"
+  },
+  "counts": {
+    "layouts": 5,
+    "ages": 31,
+    "guard": 1,
+    "bounds": 2,
+    "service": 66,
+    "blocks": 1728,
+    "opportunities": 452
+  },
+  "seed": 20261215,
+  "bootstrap_seed": 20270614,
+  "bootstraps": 2000,
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "matplotlib": "3.9.4",
+  "torch": "2.8.0"
+}
