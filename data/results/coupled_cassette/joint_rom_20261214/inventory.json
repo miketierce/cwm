@@ -1,0 +1,49 @@
+{
+  "inputs": {
+    "data/results/coupled_cassette/fixed_rom_20261214/inventory.json": "e00429a1e77df21c21c02d3fc77d3f75dd671a5717b5dce66f5c581fe22f1733",
+    "analysis/cassette_joint_rom.py": "f6437dac90e6bebeac552ec7c82db5a683499c489edc2faba1f1e5d1096dea40",
+    "analysis/cassette_joint_service.py": "70eee13de2027da9186fc0020bb257917c67d9deefb1a30f8f3a7654209957e4",
+    "simulations/cassette_joint_rom.py": "ce594a445d16e44d2ab0368e6ed1d31bebb134a930b451b9aad22b3b80a76446",
+    "simulations/cassette_adder.py": "5f3f7212f1288b39fd38aa95135b7a0e9d4c766764679d802749ddd2d9008270",
+    "tests/test_cassette_joint_rom.py": "500eb6cf7e4b37437b15c4d25a901c907945073246b0998bf9de7566daa3d767",
+    "docs/CASSETTE_JOINT_ROM_PROTOCOL.md": "5a738a4b73ddf66867341fd2c425fb0436a7d4fc3aa1b6e42fc2e5ef62b7bb45",
+    "docs/CASSETTE_JOINT_POOL_PROTOCOL.md": "cf3800a4fb766a449cfb69d8b648a91ed36c0064b5f383e28927f4bd7c5594e3",
+    "docs/CASSETTE_JOINT_REFERENCE_PROTOCOL.md": "6eaa5e040659bc19670d00f7962753218b9efe15d4cd1d03a21eea85f2b4fd3b"
+  },
+  "outputs": {
+    "addresses.csv": "638a5f1927071c47b9cded5048cfe78793732afcc59abb4526070884607c6b05",
+    "adverse.csv": "16a0f13799f8266393c99c3fce625c43181636a1e56d27483c7fb87747287d0f",
+    "controls.csv": "e0dd374c956acf3ffc0c1ea6381b12f2ceb02e4be1b4e0404c5c1a6dec869558",
+    "costs.csv": "e0a93af5c4e54ac413892645364a05aeef9db45c6422a26586710c4181807381",
+    "direct.csv": "c8b4ebffb22f5062eb0cf31bbf29b2a7d45179d45c3e0d44599eca59a3756c2e",
+    "headroom.csv": "7654fc85a76202d7912c0a002850b1c846cbfef5f4075dac06d3fb6431b3c9f1",
+    "margins.csv": "e9623f6950fe3040cabb9ef8a2041113ab2d1fd94cf6491772e4d41a16d1e27d",
+    "pair.csv": "0ee9e212d9aeb3833ab39c435f5044091ece38eb706a8e914d615a732d8da065",
+    "pooling.csv": "18ab8dbcfac3bf0467ede0747763ba9aab1203f33c41d4bf5b7e23e691f2f531",
+    "reference.csv": "ecffd6464fdb9b0f2b0d697eb7751ff9eb3c96f21902feed3d0a06d49364d216",
+    "reference_adverse.csv": "81c690d9f23c355a7a989e61caf207694022a0fc079fdc6ed5b6ad5052dddc8f",
+    "replay.csv": "94025b93125193f9d68833f4e052e62185623d2d2bc676b15cb56104e22a6ef6",
+    "resources.csv": "0f46b4b4dd7d85afd59108eb94e3f9648aac83a91b40b0f8f93fc522c3816b5f",
+    "split_layout.csv": "ce560ec77013f604cbf477c5d4e95717fc288fee0371728b3023078c5a2a63c9",
+    "verification.csv": "78e178f6a9614c7506d54950f6bc9c087b7805d1c1d977b0164a669a5f6b32de"
+  },
+  "numpy": "2.0.2",
+  "torch": "2.8.0",
+  "addresses": 274625,
+  "counts": {
+    "pooling": 44,
+    "controls": 8,
+    "pair": 6,
+    "resources": 6,
+    "addresses": 38,
+    "margins": 59,
+    "adverse": 32,
+    "reference": 105,
+    "reference_adverse": 20,
+    "replay": 10,
+    "verification": 10,
+    "direct": 5,
+    "costs": 34,
+    "headroom": 14
+  }
+}
