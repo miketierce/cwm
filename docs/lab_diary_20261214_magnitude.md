@@ -1,0 +1,15 @@
+# Lab diary | 2026-12-14 | Opposite signs, one pickup
+
+R124-R127 after [R123](lab_diary_20261214_joint_rom.md), local `56a92a3`. [Report](CASSETTE_MAGNITUDE_RESULTS_20261214.md) | [Reproduction](CASSETTE_MAGNITUDE_RESULTS_20261214.md#reproduction) | [Inventory](../data/results/coupled_cassette/magnitude_20261214/inventory.json)
+
+Mike asked to continue the exception-cartridge inquiry. Offline, same model and 892 keys. No acquisition, fabrication or training. Separate a time-averaged electrical square or magnitude decision from actual mechanical energy. No demonstrated material nonlinearity.
+
+**R124.** The four R123 probes work with opposing orientations and one absolute mean: +0.318, -0.320, -0.00021, -0.00198 for LF/er, LF/ke, LF/ee, LF/kr. But both LF parts cancel. 130 hits, including 128 extras. Even an arbitrary scalar additive score with two tails must wrongly trigger on at least 61 other prefixes: shifting both opposite hits by the same amount cannot fit both inside the rejection interval. A separate LF gate works but owns that predicate electronically.
+
+**R125-R126.** Five parts with one quadrature prefix. 5 us RMS lost to LF/le, 0.28802 vs 0.28513. Two 1 us readings 8 us apart, square before averaging: exactly the two wanted hits out of 274,625 from rest. The electronic sum also succeeded. Monitored gain-only corners passed, but 32/384 cold phase corners failed. Both keys absent from the known language replay. [Probe table](../data/results/coupled_cassette/magnitude_20261214/probes.csv).
+
+**R127.** Apply magnitude only to same-correction keys differing at every position. 18,995 possible pairs, 1,500 eligible at R123's 1% reference and 2% hidden loss bounds. Pairing from scratch needs 680 pickups. Keeping 278 R123 groups and pairing remaining singles saved 47, yielding [567 pickups](../data/results/coupled_cassette/magnitude_20261214/hybrid_layout.csv), 614 comparisons, 2,120 plates. Row 520 fires on `'me` and `alo` for `n`, rejects `ame` and `'lo`. All nominal addresses right, but -1 um cost 723 errors; 5% hidden error makes `rut` lose its correction. The smallest nominal guard remains 0.00001559.
+
+**Decision:** keep the disjoint pairing rule, no build. At the cheaper paired price 853.38 nJ per verified ID optimistic hybrid, 852.88 earlier split, 837.63 dense. Saving a pickup becomes worthwhile vs R123 only above 20.70 pJ for the pickup alone in this scenario. No measured advantage. A new direction must reduce the number or cost of electrical decisions, not only the number of pickups. For a shared prefix retain LF/le and space/er as hard controls. R118 remains a known replay, not fresh testing.
+
+Run into a new directory. NetworkX 3.2.1, NumPy 2.0.2, SciPy 1.13.1, CPU PyTorch 2.8.0. 374 related tests passed, 30 bills and 9/14 hashes checked. Preserve dated diary and local commit each work turn, no push.

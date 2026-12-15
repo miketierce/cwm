@@ -1,0 +1,48 @@
+{
+  "inputs": {
+    "data/results/coupled_cassette/joint_rom_20261214/inventory.json": "ccaf38222414794cf132eba9f099aa89c836cc496f709efe2a66b54ecba32503",
+    "analysis/cassette_magnitude.py": "f45da859cfcc4d013620486c8d44d8aab45fe9f2c12a348b4f8b70ecbc5ddc07",
+    "analysis/cassette_opposed.py": "1f7b3233d4590fe1fc88e6ba806b43ae2de7d4572e662f8222265e308ab5a274",
+    "simulations/cassette_magnitude.py": "455693657be4f592593b26662e64b5b2e1b6d739baccf64d0948c7eeda4086a5",
+    "tests/test_cassette_magnitude.py": "1ac1cd45f4091e3ec34b6c48d8eb1197fb654282b01553cb5263800a528edbd7",
+    "docs/CASSETTE_MAGNITUDE_PROTOCOL.md": "3ddb926714bfec1929cb131aff3b361fe56418081767471caa6b0bd6b9491bec",
+    "docs/CASSETTE_SQUARE_PROTOCOL.md": "7b14efbdfbe35b2f230f74b499e3a1f376100aee5afa6523d34abca6d04da7ce",
+    "docs/CASSETTE_TWO_TAP_PROTOCOL.md": "200c64ae1282b491f5239bce6f1b246f8d682af138457a6a7a7dc4e5ae823a43",
+    "docs/CASSETTE_OPPOSED_PROTOCOL.md": "da6070d31b251c1f26df74067374b8fc18c02e1e755f88987f091714a1d43979"
+  },
+  "outputs": {
+    "cold_layout.csv": "7bf04662251fc269638f1a8403b8ef22b6169acceb9852d5d9850e879928cc37",
+    "corners.csv": "e0952a296990fa8755a1a2b50bcd2ad165f2217826afd4ce3d214c4bd4655c4d",
+    "costs.csv": "0bd38f273d2c4a7b4465acef38c1f1c4f015137c08ef29d4ad66ac8c8392344c",
+    "direct.csv": "cc85c7d49cc110fcddf204262cd8618170e3caa006808f5b2cf6acc13a7fa196",
+    "guarantees.csv": "10379f7a1f654dd0aa1c0a68589c395d29ca2907e32b3bd61895df36e8ed5fc7",
+    "guarded_layout.csv": "dfadb56f55653d83854bb9d8049cc4fadc8339a763fa085d4342d710cfaf9fca",
+    "hybrid_layout.csv": "0fe1d561e394360f206c127fefadae623e91dc01f150afa03733b98ddba79a49",
+    "matching.csv": "febb313b5fb2af5e7960f0d49001cc5586a81607e24e3a66df22963c2a45138c",
+    "probes.csv": "45ed8ce4db191ddc8c299aa1dd6038152bd4ef071b0b4ab88e215cc51c8bbcfb",
+    "replay.csv": "b1578642a24220d713078db89841db7eb52e473a187717aba538caec03b2e9b9",
+    "resources.csv": "f44169c875e7a1473fe163e902b1cc7560fd9c5b76b948a56b92f231d044b502",
+    "stresses.csv": "ce8daddb822d204bde057db0be514bf9f9fd71bec7f87de68f4873341e48e680",
+    "verification.csv": "5b9d5bd8236190de1661e644afaa3a8cd6eb905d0e7114bf946033f2be7fcc3c",
+    "witnesses.csv": "1760a6165c2585b7c7eec951318469dd47cce0881c185b82d90062bdc5a5fe46"
+  },
+  "counts": {
+    "probes": 28,
+    "corners": 336,
+    "resources": 3,
+    "stresses": 45,
+    "guarantees": 12,
+    "witnesses": 24,
+    "matching": 4,
+    "replay": 9,
+    "verification": 9,
+    "direct": 5,
+    "costs": 25
+  },
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "torch": "2.8.0",
+  "networkx": "3.2.1",
+  "incompatible_prefixes": 61,
+  "addresses": 274625
+}
