@@ -1,0 +1,52 @@
+{
+  "inputs": {
+    "data/results/coupled_cassette/two_cursor_20261214/inventory.json": "e47affaf12eeea46c7019dabf461cc5cec3dd181da28039a3069101700a852f6",
+    "data/results/coupled_cassette/two_cursor_20261214/change_costs.csv": "1fc9648076a944378e2c2877ec722b347636fe3fa46105c1b8bf333252f593ae",
+    "data/results/coupled_cassette/two_cursor_20261214/costs.csv": "0f1d8c2312cc032d494aa17c94fa4fd13b7e3a4ee391153ecbc1148ed2843e22",
+    "simulations/cassette_delay_compare.py": "86956463384700f410c1c5af65cd5eca4a8e4ce43874f2402c246a63f452d01f",
+    "analysis/cassette_lifetimes.py": "683523ebab2d84963d3bd15d4e653c5dbefada3ee3de917cd3971db5696d64f4",
+    "analysis/cassette_lifetime_phase.py": "0b5a8431dd139c7c2762eb522cec23aa36f757d50869f1ee716b34837232ecb9",
+    "simulations/cassette_lifetimes.py": "19102340cf929ac67624f002dda1ebb5d753245d11f4e8f0e1afa19b7b04ecdf",
+    "tests/test_cassette_lifetimes.py": "4fc36d175ab59e2daad69641f4e582c8d584f45b40f9bb3d86657ce2d71c468f",
+    "docs/CASSETTE_LIFETIMES_PROTOCOL.md": "042da19ff5ee9db580ae22a74bc058fa84c0e091b2aa407d98f6dcb7992de8bc",
+    "docs/CASSETTE_LIFETIME_STREAM_PROTOCOL.md": "03dbdaba43aa87a9dca81473b414abd26abc70051f37317b7f75575139c14271",
+    "docs/CASSETTE_LIFETIME_PHASE_PROTOCOL.md": "d5a5b6a46d4d81e3e2884c5621d9adfb964ee78dd5e43d50187a5ceb309c4cf9",
+    "docs/CASSETTE_LIFETIME_GUARD_PROTOCOL.md": "e2ab2972f501fe8c534f60834c98b73975e53c83bf923c19bb58f4333e2dfb35"
+  },
+  "outputs": {
+    "ambiguity.csv": "82e07013f732a673cc7feb0db1f834df9d4485ffcaa15277a3f203f0a9bee775",
+    "collisions.csv": "22ac4e94663edc423b8180431a7fcb195340ee6faf7d5813002f22f92274a7c5",
+    "costs.csv": "b696f734aed290be13042843ef005ccdc0bb976d82b91a3b46b2ab4c5066ff18",
+    "coverage.csv": "d0c83a21545e5ad7fa1d3a9a41d30b17b35ced99ec3b558b88448128ec0f00c4",
+    "decay.csv": "642e707bb115e2ef0daddbe6aee673bc3f1005469586a4ee074fc75ceefb2bff",
+    "guards.csv": "f8de5f567858eeb815874f7ee1d17bc9cca70223aa715ee67aa0524c2dda6ebe",
+    "isolated.csv": "e595245391420e9be755cd771bb940241d0071b0388ec6e419ef615a9d96b8c3",
+    "lifetimes.png": "dee209c330a5c0a516391967b7800fc4ef684e33ea55d8503113a295b1effd61",
+    "phase.csv": "d5731d64276c8402ca9470b3e2e58541781ba764dfc4a99985a9cdadb1862c29",
+    "streaming.csv": "be35c7a966327675e8a34065e0dadc1e08008dcc25c16e0ad3843e57ddd38c06",
+    "swaps.csv": "a8631b8d85ca8c778b59d821aabeea083381a778c62e9e236975453d55bee444",
+    "thresholds.csv": "d5942c3b04a98b02fcc75d104ce54d9720d1c835edf2087823bb8bf7a869e015",
+    "trials.csv": "0077fb42802cd99ec8dca390165565dbc2d4f69af7bc5e70e1c3ee7ab32a3da5",
+    "writer.csv": "1889c0a4a5fa5854e6619c249b29fb29c8e7b4884a5d38f0c664c34ed632072c",
+    "writer_costs.csv": "57cd4497b4a0b5ef2298ef7544d29171a983bb76d692d14851893e2519a05c5f"
+  },
+  "counts": {
+    "isolated": 32,
+    "swaps": 8,
+    "collisions": 2,
+    "decay": 9,
+    "trials": 864,
+    "streaming": 12,
+    "ambiguity": 64,
+    "costs": 4,
+    "phase": 16,
+    "guards": 8,
+    "writer": 576,
+    "thresholds": 4,
+    "coverage": 130,
+    "writer_costs": 5
+  },
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "matplotlib": "3.9.4"
+}
