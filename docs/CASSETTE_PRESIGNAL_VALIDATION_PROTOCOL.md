@@ -1,0 +1,11 @@
+# R299 | Unseen plates and clocks | 2026-12-16
+
+After [R298](CASSETTE_PRESIGNAL_DIRECT_PROTOCOL.md), freeze the comparison before scoring. Generate 192 independent R286 assemblies with the same strong R288 differential changes (default_rng seed 20261241), independent second pickups (20261242), and one delay per assembly from a third stream (20261243, uniform [-1,1] us). Calibration stays on the nominal clock. Evaluate on time and at that continuous offset shared by all live samples. Also mismatch the mirror pair: primary on time and secondary at the unknown offset, and vice versa. These are paired stress tests, not extra independent fixtures. Both 12-bit and floating for aligned cases, 12-bit for mismatch. Archive the draws and real sampled histories. The reader gets none of these true delays, loads, positions or offsets.
+
+Primary cases, signed 12-bit conversion with the random clock:
+
+- One pickup, 12 distributed pre-event samples, clock-aware 100 B^2 estimator, stride 2 (84 reads). Compare the 48-read estimator with stride 4, also 84, and stride 2 (120).
+- Two simultaneous pickups, phase-signed mirror, stride 4 (72 reads). Compare the ordinary two-site stack.
+- One pickup, after-input single cycle, nine readings, three-direction calibrated joint reader, stride 4 (36 reads). Include its split variant. For source-off single-site direct comparison use the pre-input timing joint, stride 2 (72).
+
+Retain the full R296 rate table and the R298 nine-cycle no-projection joint, timing joint and timing split options at all three strides on both placements, without picking a new primary on results. Mismatch includes both two-site readers at each rate. Count 960 alternative queries per condition, but only 192 independent assemblies. A window passes only if **all five** possibilities are correct without overload. Report how many also clear all fixed-calibration query margins. Preserve failure labels and all tested settings. This is a conditional validation of a defined simulator family, not a guarantee, a measured noise distribution or a field failure-rate estimate. No tuning on this group.
