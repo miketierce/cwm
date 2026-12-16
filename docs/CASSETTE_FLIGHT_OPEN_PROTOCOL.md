@@ -1,0 +1,11 @@
+# R315 | Remove the mirrors | 2026-12-16
+
+After [R314](CASSETTE_FLIGHT_WAKE_PROTOCOL.md), the 6 mm and 72 mm finite plate paths both passed. A sustained modal state could explain this. Test a different, unbounded, uniform, two-dimensional flexural medium with the same beta and constant modal Q. Use a point input and output here to isolate propagation; no boundary, echo, recurrent loop, tuned cavity or pre-wake filter. Normalize the continuum forcing to the inherited modal mass using area / 4. Point and finite-footprint absolute amplitudes are not a controlled geometry comparison. Compare distances 0, 6, 36 and 72 mm within the **same** open model. The coincident point is a mathematical limit only.
+
+Angular integration gives the causal displacement impulse response per unit area forcing, for t>0, c=1/(2Q), b=sqrt(1-c^2):
+
+$$G(r,t)=\frac{1}{2\pi\beta b}\int_0^\infty J_0(kr)e^{-c\beta k^2 t}\sin(b\beta k^2t)\frac{dk}{k}=-\frac{\operatorname{Im} E_1(r^2/[4(c-i b)\beta t])}{4\pi\beta b}.$$
+
+At r=0 the limiting numerator is atan2(b,c), independent of positive time: after release, all equal-area histories have the same local displacement. Infinite Q gives pi/2 - Si(r^2/(4 beta t)). This dispersive low-frequency approximation does not imply a physical infinite signal speed or a sharply delayed first arrival. It includes a near-field tail. Verify the closed form against direct radial integration with damping and an independent sine-integral limit. Convolve with the same four sin^2 lobes before wake, then filter **only** the interval after wake. Compare numerical quadrature orders. Share R314 coefficient units, absolute accuracy, noise, ADC times and deadline. No rank credit for roundoff in identical columns.
+
+Speed counterfactual: vary beta by factors 1/4, 1, 4 and 16 at 72 mm while holding normalized forcing, Q, time grid and distance fixed. This varies group speed by factors 1/2, 1, 2 and 4, not a proposed material substitution. Also compare the normalized column shapes, not just amplitude loss: scale each matrix by a single gain bringing worst-case peak over the whole coefficient cube to unity. Report both physical-model and unit-span bounds. Treat slower-is-always-better as falsifiable: a packet may also arrive too late for the deadline. Separate delay from electronics and storage in subsequent controls.
