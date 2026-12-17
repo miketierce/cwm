@@ -7,6 +7,20 @@
 studies, unresolved gates and next decision. This does not reinstate the archived
 hardware claims. The earlier index text below is retained as historical context.
 
+## December 2026 discussion archive
+
+The following records preserve proposed directions; they do not supersede the
+[November closeout](docs/CLOSEOUT_202611.md) or the
+[workload/device feasibility decision](docs/WAVE_LOOKUP_DECISION_20261122.md).
+No new vacuum, cryogenic or MEMS hardware result is reported.
+
+- [Coherent control, path information and the quantum boundary](docs/CASSETTE_COHERENT_CONTROL_FRONTIER.md): corrected evidence, three classical hypotheses, conditional experiments and falsifiers.
+- [Vacuum and cryogenic MEMS cartridge](docs/VACUUM_CRYOGENIC_MEMS_CARTRIDGE.md): engineered MEMS architectures, electrical/thermal docking, derived occupation examples, source-backed limits and decision gates.
+- [December 12 discussion diary](docs/lab_diary_20261212_coherent_control_and_cold_cartridge.md): reasoning, explicit MEMS clarification and correction of the earlier E9 attribution.
+- [Coupled cassette build outline](docs/COUPLED_CASSETTE_ACOUSTIC_GATEWAY_BUILD.md): original December 11 proposal with a December 12 evidence advisory.
+
+### Historical index text
+
 This repository is the public research apparatus for Coherent Wave Memory (CWM): papers, lab records, bench tools, simulations, data products, hardware notes, and replication material.
 
 The shortest honest summary is this: the current bench proves a strong acoustic spectral-fingerprinting primitive in fused silica. The full processor architecture is a staged research program whose next gates are perturbation writing, cross-session stability, higher-rank readout, and MEMS-scale timing.
@@ -76,3 +90,4 @@ When updating public material, prefer this hierarchy:
 3. Use [docs/PUBLIC_ARCHITECTURE_PACKAGE.md](docs/PUBLIC_ARCHITECTURE_PACKAGE.md) for roadmap and public narrative.
 4. Keep [paper/v18.md](paper/v18.md) frozen as the patent anchor.
 5. Treat older paper versions in [archive/paper_versions/](archive/paper_versions/) as provenance, not current claims.
+

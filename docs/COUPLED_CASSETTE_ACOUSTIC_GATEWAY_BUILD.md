@@ -2,6 +2,34 @@
 
 **Prepared:** 2026-12-11. **Status:** PROPOSED, no bonded alternating single-PZT cassette measurements yet. **Priority:** controlled macro-scale demonstration first; MEMS and LLM cartridge claims are conditional research targets. **Companion diary:** [lab_diary_20261211_coupled_cassette.md](lab_diary_20261211_coupled_cassette.md).
 
+## Evidence update — 2026-12-12
+
+Read the [November closeout](CLOSEOUT_202611.md) and
+[November 22 workload/device decision](WAVE_LOOKUP_DECISION_20261122.md) before
+using the historical evidence pointers below. This build remains a conditional
+proposal, not a reversal of those conclusions or a commitment to new apparatus.
+
+The corrected [October 29 diary](lab_diary_20261029.md), sections 3, 7 and 14,
+reports ring-down around 0.9–1.7 ms, Q roughly 136–635, median decay change of
++6.5% when both TX terminals were opened, and terminal capacitance of at least
+about 4.1 nF. Deep driven receiver nulls left post-stop envelope ratios of 0.47
+and 0.25; those are receiver statistics, not whole-plate energy fractions.
+June 3's E9 98.9% cancellation was electrical summation of two generator pins
+into one transducer, not an acoustic two-path erase or stored-memory write.
+Older summaries and simulation priors do not override these corrections.
+
+The June 30 RX board fault is historical. October records describe a working,
+characterized receiver chain; establish the present hardware condition rather
+than assuming that the old fault remains.
+
+The [coherent-control frontier](CASSETTE_COHERENT_CONTROL_FRONTIER.md) and
+[vacuum/cryogenic MEMS cartridge](VACUUM_CRYOGENIC_MEMS_CARTRIDGE.md) extend the
+discussion with distinct classical and quantum claims, conditional tests and
+full-system accounting. The [December 12 diary](lab_diary_20261212_coherent_control_and_cold_cartridge.md)
+archives the owner's clarification that the cold-cartridge question includes
+a purpose-built MEMS device, not just the slide prototype. No new bench result
+is claimed. The original build outline follows as a dated proposal.
+
 ## Mission and claim boundary
 
 Make a removable, repeatable, mechanically coupled "gum pack" of glass microscope slides. Each slide has **one** PZT and serves as a bidirectional acoustic port via electronically controlled TX, RX, electrical termination or isolation. Compare **aligned** and **alternating** PZT arrangements, including the rail and bonding geometry. Maintain a stable electrical reference, independently acquire the acoustic receiver outputs and boundary response, and test whether physical relations among them yield usable computations, stable patterns, or a controllable gateway. Preserve the original separately characterized hardware as controls.
@@ -89,3 +117,4 @@ Suggested data layout: `data/results/coupled_cassette/<cassette_id>/<session_dat
 7. Calibrate small coupled model and decide on etched bridges/films/shape parameters. Pass measurement and system gates before MEMS fabrication pitches.
 
 See [2026-12-11 lab diary](lab_diary_20261211_coupled_cassette.md) for exact analogy chain and why each hypothesis was proposed.
+
