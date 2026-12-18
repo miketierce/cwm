@@ -1,0 +1,71 @@
+{
+  "inputs": {
+    "analysis/cassette_history_study.py": "408868d2a33d06b7cbd34e7c7eac4c3844618c2fe22ded90e9522a7ae623ab19",
+    "analysis/cassette_innovation_study.py": "fd894be28b05f20b13ba7192ebab60875e673498b36d713804983c7950a0a6a3",
+    "analysis/cassette_learning_capacity.py": "9b1029177bfd9608ea4c6b6b48ef23e9766e144ae8bd8c16338aa8f291081951",
+    "analysis/cassette_learning_neuron.py": "225177d8518c6ab426d741a71b7f87d7a6cf4fd572516a8563eef9918552cb01",
+    "analysis/cassette_learning_run.py": "0484d512daadeb441df5765a92e7694de1bef86ca8f80a315eb34846a7f39939",
+    "analysis/cassette_learning_shared.py": "cf42c63f07d5136e12f9f826b8ac9ded4ffce076c1e9ef5ef85230ac8c538d01",
+    "analysis/cassette_mixer_challenge.py": "84733b58a2f2d63442b35e89af1d4bd56dba7b11d27a954284f14e60685bbce7",
+    "data/results/coupled_cassette/learning_neuron_20261217/inventory.json": "916d70d81e3bea9c910c663bf3bb4ed53cf31e67b9af869e1ba30fd925bd7e71",
+    "data/results/coupled_cassette/learning_neuron_20261217/records.npz": "066a7cc98304d75c78d6f3cf71834b5fd89a875eced5231656c51d0d27377ba4",
+    "data/results/k_eff/ringdown_20261029/ring_result.json": "4ad83c0c9ab8f13ce0436bf2d045b677eaef6109be3d4d6ce18617ca63ae18fe",
+    "data/results/k_eff/termination_20261029/confirm_result.json": "33e4e6526e9c5db2a4f5c38877c58ba59f6e761051d70649ff6c1133f6b66d0b",
+    "data/results/k_eff/termination_20261029/term_result.json": "305fb2cf3631f3718dc6b0e3e97f7b8b0471e3d7681d67e6d9c3283456cf12d7",
+    "data/results/lab/100mm_plates/q_factor_plate_H_20260605_120816.json": "ec08c62c6cf6bc163309062504a9c57ddd69bc39ef29cfb3d1df5a2bffa2c41d",
+    "data/results/lab/100mm_plates/q_factor_plate_I_20260605_114525.json": "8cc2b16ff982f6a5e39b9c34ca89d9bcc768c161cf0188f10923674946264907",
+    "data/results/lab/25mm_plate/e3/e3_comparison_analysis.json": "d78a55d14d5ce4adb5f389caedbf82be2b5ca6eca4496e9b512e6d7256bf17f5",
+    "data/results/lab/25mm_plate/q_factor_20260605_121617.json": "0144728cf3db934c98a824dce014abf6c5e84fd41d39547c0927900caa5e1514",
+    "docs/CWM_PHYSICAL_LEARNING_ARCHITECTURE.md": "e0f5dd67b845a780c04eae66bc2e50c6b0f4ad8ee8fd405344a221f6b93d404e",
+    "docs/CWM_PHYSICAL_LEARNING_CASCADE_PROTOCOL.md": "ca772c2e32bd303a73aaa8fe7d77402eac1a8bb2a2da214ec5ea91b9e51a5c22",
+    "docs/CWM_PHYSICAL_LEARNING_NEURON_PROTOCOL.md": "1e1189ecced1866528a5a86bda0dc188bf9e6e7368008b9afa16672d6b6edd19",
+    "docs/CWM_PHYSICAL_LEARNING_SHARED_PROTOCOL.md": "c5001adc7e00021de268f579d79c94bda6194f498fa09084979b6420afebc561",
+    "simulations/cassette_learning.py": "da0b90e840e250de5770725e06c4b5f536e5ccffe28a8f055beb8bf56bf8f149",
+    "simulations/coupled_cassette.py": "4a6e38b7cfd705544654220c0854e9d85bc2fd1349b7e70d5f83aa42001449a2",
+    "tests/test_cassette_learning.py": "c897b9ea6db8221715b21bd7ee9cafc7fc2ad9e7260e5ecee8dcf91a1e0bed79"
+  },
+  "outputs": {
+    "plans.csv": "2c454a3e81aa77b42c1f138f24b82038d2c96d563e01e29a47794d4caaad1e84",
+    "records.npz": "d6957ac26d2b8598b199a692753d88532cb60df02e88df803801ff62b4e66888",
+    "scores.csv": "873e5fca71c113977e718209d79a8affafbfc1097cd67896a179e7f7e59c3699",
+    "stages.csv": "a0c411b90b87320595922550a621ec57db1876cc65c61e29f236cda248996afb"
+  },
+  "counts": {
+    "plans": 40,
+    "scores": 1280,
+    "stages": 928
+  },
+  "simulated_only": true,
+  "anchor": {
+    "window": "F2:73500",
+    "frequency_hz": 73737.0683675743,
+    "tau_s": 0.0012668845347427206,
+    "quality": 293.4761237613851,
+    "paired_tau_ratio": 1.0618079136784457,
+    "frequency_shift_hz": 20.894739834868233,
+    "shift_linewidths": 0.0831617989363449,
+    "between_run_shift_difference_hz": -0.0829060379328439,
+    "between_run_tau_ratio_difference": -0.001372501172138385,
+    "between_run_frequency_displacement_hz": 0.33541964687174186
+  },
+  "seeds": [
+    20261388,
+    20261389,
+    20261390,
+    20261391,
+    20261392,
+    20261393,
+    20261394
+  ],
+  "details": {
+    "shared": "one 936 cycle preparation except designated carrier or termination changes",
+    "classification": "fixed nominal training readout",
+    "switches": "assumed proxy only",
+    "cascade": "separate from-rest regions, 1872 active cycles plus settle and reset"
+  },
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "machine": "arm64",
+  "system": "Darwin"
+}
