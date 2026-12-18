@@ -1,6 +1,6 @@
 # Can We Train the Glass? Investigating Physically Embodied Machine Learning in Coupled Acoustic Structures
 
-**17 December 2026 | R417-R439 plus R440 | Offline computational branch**
+**17 December 2026 | R417-R443 | Offline computational branch**
 [Evidence ledger](CWM_PHYSICAL_LEARNING_EVIDENCE.md) | [Equations](CWM_PHYSICAL_LEARNING_ARCHITECTURE.md) | [Reproduce and audit](lab_diary_20261217_physical_learning.md) | [Numerical inventory](../data/results/coupled_cassette/learning_report_20261217/inventory.json) | [Bench specification, on hold](CWM_PHYSICAL_LEARNING_BENCH_PROTOCOL.md)
 
 ## Abstract
@@ -8,6 +8,8 @@
 **Yes for a design in a model. Not established for manufactured glass.** We optimized where positive mechanical links contact bending regions. We then changed only those positions. The same three numerical input pins, phase, time and zero comparator implemented two different decisions. In a distributed loaded-plate calculation the intended decisions averaged 98.85% correct, and the other rule about 50%, on unseen inputs and tightly controlled simulated builds. **No loose pair passed** after the same training. A separate 15-input calculation classified handwritten 3s versus 8s with 93.84% mean balanced accuracy, against 49.93% median random geometry and 86.88% for one prescribed-weight fit. A digitally copied row worked too.
 
 We also trained a single four-region model to retain two supplied amplitudes, add an independent later input, make a late-selected nonlinear decision and use its actual output in the next operation. On uninterrupted streams it gave 93.99% correct under the primary assumptions, **31,500 wrong bits and no error-free stream**. A matched electrical realization reproduced every decision. An ordinary eight-bit implementation exceeded 99% against continuous requests. These are conditional results about where a rule and an operand can reside, not a demonstration of a new material effect, autonomous learning, hardware energy efficiency or a competitive accelerator.
+
+The final **steady**, strain-sensitive challenge adds a common moving support, patch stiffness and capacitive feedback. These invalidate the original calibration. With one new reference for both drawings, 64/64 tight but only 12/64 broad pairs passed after refitting. Neither a factory mass nor threshold selection rescued broad transfer. This last model has not passed a continuous-motion test.
 
 ## Executive decisions
 
@@ -222,6 +224,27 @@ For each actual cold row, finite differences on the three contacts gave rank thr
 
 New independent draws within each population, paired stress, constant parameters and no operating skew. Plate architectures share draws. Subtract a **bounded** three read RMS (.00671), not a bound on Gaussian noise. For moving systems subtract all older absolute taps through age 31 plus a tail. With $R=[B,FB,\ldots,F^{31}B]$, each remaining 32-frame input block has norm at most $\sqrt{96}$. Hence a sufficient tail is $\sqrt{96}\|CF^{32}\|_2\|R\|_F/(1-\|F^{32}\|_F)$ when the denominator is positive. Max trim older contribution .000681 reduced and .0007245 loaded. For a failed sample the saved older signs oppose the requested answer, with earlier ages zero and an adverse read error. Signed sources are independently bounded; even with feedback the arriving external amplitude can take either polarity. No unresolved cases. This is numerical enclosure under the declared model, not machine interval arithmetic. **One discriminable program bit on these trials**, not three independently writable analog weights, 1,152 bits, blind physical identity or a demonstrated persistent ROM. [Protocol](CWM_PHYSICAL_LEARNING_PROGRAM_PROTOCOL.md) | [Spectra](../data/results/coupled_cassette/learning_program_20261217/spectra.csv) | [Directions](../data/results/coupled_cassette/learning_program_20261217/directions.csv) | [Adverse probes](../data/results/coupled_cassette/learning_program_20261217/probes.csv)
 
+### R441-R443: test the transducer assumption
+
+The [strain challenge](CWM_PHYSICAL_LEARNING_SADDLE_PROTOCOL.md) addresses two places where the distributed displacement model was favorable. Real piezos impose a bending moment and respond to strain. Multiple bridges need a physical common junction. We did **not** measure either; the [new solver](../simulations/cassette_learning_saddle.py) introduces reciprocal uniform moment and area-averaged curvature plus a loaded saddle, all at steady state. Do not combine its receiver with the R439 dynamics to claim a single demonstration.
+
+For patch-averaged displacement mode vector d, let $b_j=d_j k_j^2/k_{21}^2$, the curvature projection relative to the nominal (2,1) mode. A reciprocal source and sensor use b. With $v=i\omega R C$, eliminating the electrode voltage multiplies the drive by $1/(1+v)$ and adds a dynamic stiffness proportional to $v/(1+v)\,bb^T$, plus positive structural stiffness and loss. The receiver also has an inverse capacitance factor. Mass still acts on d. This is a reduced single-electrode model, not a circular brass-backed laminate FEM. The slow strain self-response tail uses sine completeness: subtract the retained squared patch averages from $LW/(4 A_{patch})$ and scale by inverse squared detuning factor. High-frequency material physics is not supplied by that numerical convergence trick.
+
+Let each isolated, loaded plate have contact compliance $H_i$, free driven contact displacement $a_i$ and link impedance $k_i$. Condensation gives $w_i=(1/k_i+H_i)^{-1}$ and joint displacement $s=\sum_i w_i a_i/(Z_s+\sum_i w_i)$, where $Z_s$ contains saddle inertia, support stiffness and loss. The downstream contact force is $w_h s$. A finite-matrix explicit solve checks the reduction. The first rigid, no-load limit matched R429. At fixed 5,442.31 Hz and 135 degrees on the known inputs, strain alone still gave 99.61/99.85%. Adding the specified patch stiffness, lead damping and electrical terms together reduced it to **13.33/19.24%** before any finite saddle. The row-0 angle moved from 0.56 to 155.65 degrees and norm from .181 to .00108. Do not assign the failure to a single member of that joint intervention. A 5 mg supported saddle gave 92.26/90.70%, while 25 mg gave 99.37/99.46% **noiseless**. Magnitude and direction both change, not monotonically. All 22 ladder rows converged to within .006% from 48 to 96 orders. [Ladder](../data/results/coupled_cassette/learning_saddle_20261217/ladder.csv)
+
+[R442](CWM_PHYSICAL_LEARNING_SADDLE_FIT_PROTOCOL.md) retained the registered 5 mg case. From 241 carriers and 16 common phases on the nominal model, select the same 5,464.49187 Hz / 157.5 degrees for both rules by maximizing their weaker signed target projection. This is **task-aware common development calibration**. It costs a search, but it never selects which rule the operator applies. No device-specific setting in the primary. Refit 24 orders, test 48, 96-order nominal change <=.023%. Independent test triples and 64 new physical-error draws; correlated common and local resonance, adhesive, PZT, support, capacitance, loading and loss spreads. See the [coefficients](../data/results/coupled_cassette/learning_saddle_20261217/designs.csv) and [all controls](../data/results/coupled_cassette/learning_saddle_20261217/summary.csv).
+
+| Same new reference | Trim mean / paired passes | Broad mean / paired passes |
+| --- | ---: | ---: |
+| Original R429 drawing | 98.63% / 64 | 75.77% / 13 |
+| Three contacts re-trained | 98.69% / 64 | 75.74% / 12 |
+| Cyclic permutation | 58.42% / 0 | 57.37% / 0 |
+| Random drawing | 42.61% / 0 | 44.19% / 0 |
+| One factory trim | 98.69% / 64 | 79.11% / 12 |
+| One calibrated threshold | 98.51% / 64 | 78.67% / 8 |
+
+Re-trained nominal training/test 99.41/99.51% and 99.61/99.54%. Crossed trimmed 49.14%, disconnected 51.17%, exact electronic 100%. **The important adjustment was the common reference, not further training.** [R443](CWM_PHYSICAL_LEARNING_FACTORY_PROTOCOL.md) tested an optimistic noiseless factory pilot, 33 complex readings per drawing to maximize row magnitude over 0..10 mg extra hub load. It lifts mean broad accuracy 3.38 points but does not lift paired passes. Maximizing amplitude is not enough to preserve direction. A threshold trained on 32 noisy examples also missed. Neither qualifies as an economical rescue. The improvement over the original fixed clock is not permission to select the loudest frequency on a held-out device.
+
 ### Memory accounting
 
 | Kind | Write, read, retention and erasure | What survived |
@@ -304,4 +327,4 @@ Evidence scale: **0** no positive CWM support for the claim; **1** mechanism or 
 | Specialized commercial accelerator | **STOP** | Require an independently measured advantage at comparable accuracy over the simplest direct implementation. |
 | Mechanical sensing branch | **GO** | Separate R416 question, no new hardware permission; require a genuine native signal and matched direct acquisition costs. |
 
-**Next experiment:** make the three links share a finite-mass, lossy saddle, replace idealized displacement transducers with signed strain averages and measure the failure boundary under correlated fabrication and calibration. A contact crossing a node is the smallest decisive bench question, not a ten-class chip. Keep the [hardware hold](CWM_PHYSICAL_LEARNING_BENCH_PROTOCOL.md) and the original closeout intact. The model learned a physical relationship. Whether glass will hold it is still an experimental question.
+**Next discriminator:** identify and validate the complex signed port response and shared-junction impedance independently. R441-R443 show why choosing a physical drawing without this information is premature. An actual contact crossing a node is the smallest decisive bench question, not a ten-class chip. Keep the [hardware hold](CWM_PHYSICAL_LEARNING_BENCH_PROTOCOL.md) and the original closeout intact. The model learned a physical relationship. Whether glass will hold it is still an experimental question.

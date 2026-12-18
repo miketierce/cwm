@@ -4,6 +4,8 @@
 
 ## Smallest discriminating experiment
 
+**R441-R443 addendum, still HOLD.** The [strain and joint challenge](CWM_PHYSICAL_LEARNING_SADDLE_PROTOCOL.md) broke the original reference with a plausible joint load. The **full** R429 drawing and carrier below are now explicitly a conditional falsification target, not an instruction to fabricate. Only the stage-0 sign check remains the first proposed physical question, after separate release. The simulated 5,464.49 Hz / 157.5 degree alternative is NOT a bench calibration. Before any four-leaf run require one-hot complex frequency responses of independent development material, output impedance, capacitance, known electrical dummy, measured port polarity and bandwidth, joint transfer versus mass, and reciprocal cross checks. Hold out a second support/plate pair for prediction of absolute signed transfer, no realignment. Require <=10% complex row error and all signs right for a successor model on the development holdout; otherwise stop. Re-register the mapping, reference and timing before the test set. Never change reference separately for the two drawings.
+
 The missing fact is not whether a microphone hears a tone. It is whether moving **one compliant contact** across a measured node reverses a repeatable signed coefficient at fixed wiring and clock. Stage 0 needs one drive plate and one receive plate. The smallest **tested full drawing** uses four regions: three independent inputs and one receiver. Gate the four-region exchange on the two-region result. Do not start with digits, a MEMS run, active feedback or a switched gateway. No load identity, device ID or motion sensor is a task label. No new experimental number until a release and separate preregistration.
 
 ### Hardware and mechanical contract
