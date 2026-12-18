@@ -1,0 +1,76 @@
+{
+  "inputs": {
+    "analysis/cassette_history_study.py": "408868d2a33d06b7cbd34e7c7eac4c3844618c2fe22ded90e9522a7ae623ab19",
+    "analysis/cassette_innovation_study.py": "fd894be28b05f20b13ba7192ebab60875e673498b36d713804983c7950a0a6a3",
+    "analysis/cassette_learning_motion.py": "4dd75a6f06b794423209869636cf408cd09b9b03506ff8a6dfac30d0f7660fee",
+    "analysis/cassette_learning_resolution.py": "561e844583575978430993300d03554904952e48deb6e04dc57f0a9579579236",
+    "analysis/cassette_learning_run.py": "0484d512daadeb441df5765a92e7694de1bef86ca8f80a315eb34846a7f39939",
+    "analysis/cassette_learning_stream.py": "5792876415b308b7a25a1cd2b9bedea7bf15734b2b1ce31170b6df937fab0c16",
+    "analysis/cassette_mixer_challenge.py": "84733b58a2f2d63442b35e89af1d4bd56dba7b11d27a954284f14e60685bbce7",
+    "data/results/coupled_cassette/learning_motion_20261217/inventory.json": "631c8c743555f1ffeccf24e566da364ec06a4d26e70fcc5fafd522d6b7c50e49",
+    "data/results/coupled_cassette/learning_motion_20261217/records.npz": "1075eb2e60b4e1646f1c6be243eaa3ac133d694f947d2e7c7d726aa16eaf5d75",
+    "data/results/k_eff/ringdown_20261029/ring_result.json": "4ad83c0c9ab8f13ce0436bf2d045b677eaef6109be3d4d6ce18617ca63ae18fe",
+    "data/results/k_eff/termination_20261029/confirm_result.json": "33e4e6526e9c5db2a4f5c38877c58ba59f6e761051d70649ff6c1133f6b66d0b",
+    "data/results/k_eff/termination_20261029/term_result.json": "305fb2cf3631f3718dc6b0e3e97f7b8b0471e3d7681d67e6d9c3283456cf12d7",
+    "data/results/lab/100mm_plates/q_factor_plate_H_20260605_120816.json": "ec08c62c6cf6bc163309062504a9c57ddd69bc39ef29cfb3d1df5a2bffa2c41d",
+    "data/results/lab/100mm_plates/q_factor_plate_I_20260605_114525.json": "8cc2b16ff982f6a5e39b9c34ca89d9bcc768c161cf0188f10923674946264907",
+    "data/results/lab/25mm_plate/e3/e3_comparison_analysis.json": "d78a55d14d5ce4adb5f389caedbf82be2b5ca6eca4496e9b512e6d7256bf17f5",
+    "data/results/lab/25mm_plate/q_factor_20260605_121617.json": "0144728cf3db934c98a824dce014abf6c5e84fd41d39547c0927900caa5e1514",
+    "docs/CWM_PHYSICAL_LEARNING_ARCHITECTURE.md": "e0f5dd67b845a780c04eae66bc2e50c6b0f4ad8ee8fd405344a221f6b93d404e",
+    "docs/CWM_PHYSICAL_LEARNING_MOTION_PROTOCOL.md": "361da0ae040b8d5d2ac4cd07aa604599fe025e66c93b9b59281fc8a3448dc002",
+    "docs/CWM_PHYSICAL_LEARNING_RESOLUTION_PROTOCOL.md": "9a30a34e788610037c1dc726561528382e4d1b223e6f439c5ef21b915537bf33",
+    "docs/CWM_PHYSICAL_LEARNING_STREAM_PROTOCOL.md": "17c82e62b97c56874c1f92f0a80ff7cea232140906d9d00fe5c3b120472f1e80",
+    "simulations/cassette_learning.py": "da0b90e840e250de5770725e06c4b5f536e5ccffe28a8f055beb8bf56bf8f149",
+    "simulations/cassette_learning_motion.py": "28d07f6e3035a87b3bc81dace3f512ec2fa93997ed61f3367ad5d75c2977690a",
+    "simulations/cassette_learning_pack.py": "49865f94c384cc36ee39584ae505b6b577592e27f6f6caf21ad673d33cfce545",
+    "simulations/chladni_plates.py": "12173b5d3d77180127aed1c340945a7267a8f7cedea41b468d0107cced2c85d4",
+    "simulations/coupled_cassette.py": "4a6e38b7cfd705544654220c0854e9d85bc2fd1349b7e70d5f83aa42001449a2",
+    "tests/test_cassette_learning.py": "c897b9ea6db8221715b21bd7ee9cafc7fc2ad9e7260e5ecee8dcf91a1e0bed79",
+    "tests/test_cassette_learning_motion.py": "99843ea12dc8104cc4a7ee09af3c553e80a7cde0ec9a1c5c001cb2950f1d925c"
+  },
+  "outputs": {
+    "comparison.csv": "96a26122b5ecb09e4669fec6c52c0ac687174ffdec5d935b4a56b32eedb374e2",
+    "records.npz": "ac725afd42cd403f847e31270f34e0e8ac8f77d2ea7d0d7cfcf1fa5e18520712",
+    "scores.csv": "b9a014a7abf468cc7923dfff5a38b237d0f7bbab8e5036b763bdfc572dbc1c70"
+  },
+  "counts": {
+    "scores": 48,
+    "comparison": 48
+  },
+  "simulated_only": true,
+  "anchor": {
+    "window": "F2:73500",
+    "frequency_hz": 73737.0683675743,
+    "tau_s": 0.0012668845347427206,
+    "quality": 293.4761237613851,
+    "paired_tau_ratio": 1.0618079136784457,
+    "frequency_shift_hz": 20.894739834868233,
+    "shift_linewidths": 0.0831617989363449,
+    "between_run_shift_difference_hz": -0.0829060379328439,
+    "between_run_tau_ratio_difference": -0.001372501172138385,
+    "between_run_frequency_displacement_hz": 0.33541964687174186
+  },
+  "seeds": [
+    20261412,
+    20261413,
+    20261414,
+    20261415
+  ],
+  "details": {
+    "orders": [
+      6,
+      9,
+      12
+    ],
+    "frames": 2048,
+    "launches": 8,
+    "decision_limit": 0.01,
+    "matched_draws": true,
+    "repeats_are_not_new_devices": true
+  },
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "machine": "arm64",
+  "system": "Darwin"
+}
