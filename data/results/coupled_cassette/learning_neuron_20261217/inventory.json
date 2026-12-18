@@ -1,0 +1,99 @@
+{
+  "inputs": {
+    "analysis/cassette_history_study.py": "408868d2a33d06b7cbd34e7c7eac4c3844618c2fe22ded90e9522a7ae623ab19",
+    "analysis/cassette_innovation_study.py": "fd894be28b05f20b13ba7192ebab60875e673498b36d713804983c7950a0a6a3",
+    "analysis/cassette_learning_neuron.py": "225177d8518c6ab426d741a71b7f87d7a6cf4fd572516a8563eef9918552cb01",
+    "analysis/cassette_learning_run.py": "0484d512daadeb441df5765a92e7694de1bef86ca8f80a315eb34846a7f39939",
+    "analysis/cassette_mixer_challenge.py": "84733b58a2f2d63442b35e89af1d4bd56dba7b11d27a954284f14e60685bbce7",
+    "data/results/k_eff/ringdown_20261029/ring_result.json": "4ad83c0c9ab8f13ce0436bf2d045b677eaef6109be3d4d6ce18617ca63ae18fe",
+    "data/results/k_eff/termination_20261029/confirm_result.json": "33e4e6526e9c5db2a4f5c38877c58ba59f6e761051d70649ff6c1133f6b66d0b",
+    "data/results/k_eff/termination_20261029/term_result.json": "305fb2cf3631f3718dc6b0e3e97f7b8b0471e3d7681d67e6d9c3283456cf12d7",
+    "data/results/lab/100mm_plates/q_factor_plate_H_20260605_120816.json": "ec08c62c6cf6bc163309062504a9c57ddd69bc39ef29cfb3d1df5a2bffa2c41d",
+    "data/results/lab/100mm_plates/q_factor_plate_I_20260605_114525.json": "8cc2b16ff982f6a5e39b9c34ca89d9bcc768c161cf0188f10923674946264907",
+    "data/results/lab/25mm_plate/e3/e3_comparison_analysis.json": "d78a55d14d5ce4adb5f389caedbf82be2b5ca6eca4496e9b512e6d7256bf17f5",
+    "data/results/lab/25mm_plate/q_factor_20260605_121617.json": "0144728cf3db934c98a824dce014abf6c5e84fd41d39547c0927900caa5e1514",
+    "docs/CWM_PHYSICAL_LEARNING_ARCHITECTURE.md": "e0f5dd67b845a780c04eae66bc2e50c6b0f4ad8ee8fd405344a221f6b93d404e",
+    "docs/CWM_PHYSICAL_LEARNING_DELAY_PROTOCOL.md": "98f25fe63ec539152e077e505f8effb96ae93c3bfbd6d447f8088ae039d20925",
+    "docs/CWM_PHYSICAL_LEARNING_NEURON_PROTOCOL.md": "1e1189ecced1866528a5a86bda0dc188bf9e6e7368008b9afa16672d6b6edd19",
+    "docs/CWM_PHYSICAL_LEARNING_NONLINEAR_PROTOCOL.md": "b1419bf3a815f2b38441df771545d88458d865e4b726236958e4e4f08681b437",
+    "simulations/cassette_learning.py": "da0b90e840e250de5770725e06c4b5f536e5ccffe28a8f055beb8bf56bf8f149",
+    "simulations/coupled_cassette.py": "4a6e38b7cfd705544654220c0854e9d85bc2fd1349b7e70d5f83aa42001449a2",
+    "tests/test_cassette_learning.py": "c897b9ea6db8221715b21bd7ee9cafc7fc2ad9e7260e5ecee8dcf91a1e0bed79"
+  },
+  "outputs": {
+    "designs.csv": "88b188380e7ff1f36794f1c32bb5704a0430e0349526143e06deca47af33509a",
+    "records.npz": "066a7cc98304d75c78d6f3cf71834b5fd89a875eced5231656c51d0d27377ba4",
+    "scores.csv": "12767dab0a5cf747dfbfa3f5c9cd04be0e0e4792353318e6aa4c6def42dfbeab",
+    "stress.csv": "3facd3dbe5d3d8c04e07e7938c9efc0f87ef435f6328fb7b1cb99dcd2285cb8e",
+    "training.csv": "6fbb00c99e7352613790886f276ec8c9e5376c896d960913c06be3c2986187eb"
+  },
+  "counts": {
+    "designs": 8,
+    "training": 4056,
+    "scores": 2197,
+    "stress": 120
+  },
+  "simulated_only": true,
+  "anchor": {
+    "window": "F2:73500",
+    "frequency_hz": 73737.0683675743,
+    "tau_s": 0.0012668845347427206,
+    "quality": 293.4761237613851,
+    "paired_tau_ratio": 1.0618079136784457,
+    "frequency_shift_hz": 20.894739834868233,
+    "shift_linewidths": 0.0831617989363449,
+    "between_run_shift_difference_hz": -0.0829060379328439,
+    "between_run_tau_ratio_difference": -0.001372501172138385,
+    "between_run_frequency_displacement_hz": 0.33541964687174186
+  },
+  "seeds": [
+    20261343,
+    20261344,
+    20261345,
+    20261346,
+    20261347,
+    20261348,
+    20261349,
+    20261350
+  ],
+  "details": {
+    "limits": {
+      "sum0": 0.1,
+      "sum1": 0.1,
+      "sum2": 0.1,
+      "line0": 0.93,
+      "line1": 0.93,
+      "xor": 0.99,
+      "slab": 0.9,
+      "delay": 0.99
+    },
+    "targets": [
+      [
+        1.0,
+        -0.65,
+        0.3
+      ],
+      [
+        0.5,
+        1.0,
+        0.5
+      ],
+      [
+        0.0,
+        -1.0,
+        0.4
+      ]
+    ],
+    "scale": 0.16,
+    "sklearn": "1.6.1",
+    "phase_rad": 2.356194490192345,
+    "stiffness": 0.3,
+    "loss": 0.012,
+    "delay_gap": 9
+  },
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "machine": "arm64",
+  "system": "Darwin"
+}
