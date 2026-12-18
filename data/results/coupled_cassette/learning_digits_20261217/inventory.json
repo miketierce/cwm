@@ -1,0 +1,80 @@
+{
+  "inputs": {
+    "analysis/cassette_history_study.py": "408868d2a33d06b7cbd34e7c7eac4c3844618c2fe22ded90e9522a7ae623ab19",
+    "analysis/cassette_innovation_study.py": "fd894be28b05f20b13ba7192ebab60875e673498b36d713804983c7950a0a6a3",
+    "analysis/cassette_learning_digits.py": "67d2c0622889ab2139247569cbb5aa7e6c8261929e8a2ef20cfb7457497b5000",
+    "analysis/cassette_learning_fit.py": "cc4ec1739251aa76971ea83a98ce1875640300142cea7411e52a72638ade6c6e",
+    "analysis/cassette_learning_run.py": "0484d512daadeb441df5765a92e7694de1bef86ca8f80a315eb34846a7f39939",
+    "analysis/cassette_mixer_challenge.py": "84733b58a2f2d63442b35e89af1d4bd56dba7b11d27a954284f14e60685bbce7",
+    "data/results/coupled_cassette/learning_class_20261217/inventory.json": "bbb7086c079b7149fe4ebc5374c28fa4844ee86454eaa5cfffa0f3d97a3df627",
+    "data/results/coupled_cassette/learning_class_20261217/records.npz": "757a64a0ba88f67a2534ef3f4211ded13136ffe710ba74d57de07e9eee3e147a",
+    "data/results/k_eff/ringdown_20261029/ring_result.json": "4ad83c0c9ab8f13ce0436bf2d045b677eaef6109be3d4d6ce18617ca63ae18fe",
+    "data/results/k_eff/termination_20261029/confirm_result.json": "33e4e6526e9c5db2a4f5c38877c58ba59f6e761051d70649ff6c1133f6b66d0b",
+    "data/results/k_eff/termination_20261029/term_result.json": "305fb2cf3631f3718dc6b0e3e97f7b8b0471e3d7681d67e6d9c3283456cf12d7",
+    "data/results/lab/100mm_plates/q_factor_plate_H_20260605_120816.json": "ec08c62c6cf6bc163309062504a9c57ddd69bc39ef29cfb3d1df5a2bffa2c41d",
+    "data/results/lab/100mm_plates/q_factor_plate_I_20260605_114525.json": "8cc2b16ff982f6a5e39b9c34ca89d9bcc768c161cf0188f10923674946264907",
+    "data/results/lab/25mm_plate/e3/e3_comparison_analysis.json": "d78a55d14d5ce4adb5f389caedbf82be2b5ca6eca4496e9b512e6d7256bf17f5",
+    "data/results/lab/25mm_plate/q_factor_20260605_121617.json": "0144728cf3db934c98a824dce014abf6c5e84fd41d39547c0927900caa5e1514",
+    "docs/CWM_PHYSICAL_LEARNING_ARCHITECTURE.md": "e0f5dd67b845a780c04eae66bc2e50c6b0f4ad8ee8fd405344a221f6b93d404e",
+    "docs/CWM_PHYSICAL_LEARNING_DIGITS_PROTOCOL.md": "d369ca38f750732d5972d801a855f6bccecd7ec58a1c7293e336a9080113cde2",
+    "docs/CWM_PHYSICAL_LEARNING_NEURON_PROTOCOL.md": "1e1189ecced1866528a5a86bda0dc188bf9e6e7368008b9afa16672d6b6edd19",
+    "docs/CWM_PHYSICAL_LEARNING_ROBUST_PROTOCOL.md": "a72145a0f35a2d7e7cd74f7b74e23ffa51c3d5a95375e63e602f0884d14bec35",
+    "simulations/cassette_learning.py": "da0b90e840e250de5770725e06c4b5f536e5ccffe28a8f055beb8bf56bf8f149",
+    "simulations/coupled_cassette.py": "4a6e38b7cfd705544654220c0854e9d85bc2fd1349b7e70d5f83aa42001449a2",
+    "tests/test_cassette_learning.py": "c897b9ea6db8221715b21bd7ee9cafc7fc2ad9e7260e5ecee8dcf91a1e0bed79",
+    "tests/test_cassette_learning_fit.py": "1ca36c9b38fa8a1cabe4a9af5afefb68e57fa284e801d7bb718638e3ef242d92"
+  },
+  "outputs": {
+    "extra.csv": "891b903dd3b2b1c555fc5f384e4f2a71b58a3503aec83cdb0020cfb69ee1f773",
+    "fits.csv": "a20e1da7c51428b93737a9e7864c5bcf76e5933b064c06d0dc750b3b9a0d6aab",
+    "masks.csv": "ca01cc5b170521a227542adb82b8f3292490ff4ed0d833d7c6241624f498c60e",
+    "records.npz": "8c810db61af76707d6e609cce4a6e01011749557dcbd0c137fe2cd47b8fd8439",
+    "scores.csv": "8af392a8f5dd4b8845c5e185bf76ac9932ef50b99dd18c838ec7e007a15fc162",
+    "summary.csv": "b7615de57725436e514f97d89421d7f1fa8c1e0e8da224ccaddcf5d5939bd589",
+    "training.csv": "7adfd6ecb9a3f5dd32c9c7320384c15d22b91b99ba300e009a20ca01849a5579"
+  },
+  "counts": {
+    "training": 480,
+    "fits": 9,
+    "scores": 4288,
+    "summary": 105,
+    "masks": 1728,
+    "extra": 256
+  },
+  "simulated_only": true,
+  "anchor": {
+    "window": "F2:73500",
+    "frequency_hz": 73737.0683675743,
+    "tau_s": 0.0012668845347427206,
+    "quality": 293.4761237613851,
+    "paired_tau_ratio": 1.0618079136784457,
+    "frequency_shift_hz": 20.894739834868233,
+    "shift_linewidths": 0.0831617989363449,
+    "between_run_shift_difference_hz": -0.0829060379328439,
+    "between_run_tau_ratio_difference": -0.001372501172138385,
+    "between_run_frequency_displacement_hz": 0.33541964687174186
+  },
+  "seeds": [
+    20261359,
+    20261360,
+    20261361,
+    20261362,
+    20261363,
+    20261364
+  ],
+  "details": {
+    "sklearn": "1.6.1",
+    "test": 144,
+    "train": 213,
+    "physical_input_count": 15,
+    "loss_temperature": 0.025,
+    "minimum_score": 0.8,
+    "calibration": 32,
+    "extra": "post-hoc R422 random control on known inputs; no change to decisions"
+  },
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "machine": "arm64",
+  "system": "Darwin"
+}
