@@ -1,6 +1,6 @@
 # Can We Train the Glass? Investigating Physically Embodied Machine Learning in Coupled Acoustic Structures
 
-**17 December 2026 | R417-R439 | Offline computational branch**  
+**17 December 2026 | R417-R439 plus R440 | Offline computational branch**
 [Evidence ledger](CWM_PHYSICAL_LEARNING_EVIDENCE.md) | [Equations](CWM_PHYSICAL_LEARNING_ARCHITECTURE.md) | [Reproduce and audit](lab_diary_20261217_physical_learning.md) | [Numerical inventory](../data/results/coupled_cassette/learning_report_20261217/inventory.json) | [Bench specification, on hold](CWM_PHYSICAL_LEARNING_BENCH_PROTOCOL.md)
 
 ## Abstract
@@ -208,7 +208,19 @@ On the actual trajectory, the wrong rule scored 46.32% locally. Counterfactual c
 
 With those positions unchanged on eight fresh trimmed installations, full 6/9/12 orders per axis: 92.29/92.12/92.05% mean stream. All eight passed at twelve orders (conditional 95% interval 63.1-100%). Local 95.73%, crossed 44.40%, erase 63.95%. Six versus twelve disagreed on up to 1.90% of decisions. Nine versus twelve at most .586% (12/2048), all 16 comparisons inside 1%. This is **numerical stability in that sampled model**, not a validation of simple supports, actuation or assembly spread. [Paired streams](../data/results/coupled_cassette/learning_resolution_20261217/scores.csv) | [Bit disagreements](../data/results/coupled_cassette/learning_resolution_20261217/comparison.csv)
 
-The 1,152 state coordinates are a numerical convergence choice. The deployed R439 observation is **one real scalar** with at most rank one per frame and at most three position derivatives for a cold input row. R425's Jacobian, code recovery and history spectra are for its own reduced families, not the effective modal rank of a manufactured plate. No independent count of reliable high-order plate program directions follows from the two trained rules.
+### R440: can a single probe identify the program?
+
+The 1,152 state coordinates are a numerical convergence choice. To measure the actual decision channel rather than borrow R425's capacity, freeze both learned rules from each of R429, R435 and R439. For the moving systems use open-loop signed inputs, pre-read-to-pre-read transition F including the paid idle, the timed three columns B and the hub observation C. The 32-by-96 matrix with blocks $C F^{i+j} B$, $i,j=0,\ldots,31$, had numerical rank three but **only one direction** above six RMS at unit input on both rules in both moving systems. The nominal 12-order reach/observe factors individually had numerical ranks 12 and 5. These are not twelve usable historical operands. Each frame ends in one real scalar, then a binary decision. The scheduled coast deliberately suppresses older frames; useful within-frame motion is compatible with very little across-frame storage.
+
+For each actual cold row, finite differences on the three contacts gave rank three; halving the step changed J by <8e-8 relative. Nonzero-spectrum condition about 3.30-3.52 steady, 1.51-1.52 reduced, 2.72-2.76 loaded. Yet **zero** two-sided .02 position steps along those singular directions passed the three-RMS manufacturing and read criterion, even trimmed. Some directions are on design bounds. One-sided trimmed passes per rule: 2/2 steady, 0/1 reduced, 0/0 loaded. This does not prove every other codebook fails. A .005 grid gives at most $3\log_2 89=19.43$ drawing bits. Test a much coarser code: just the two already learned programs, a fixed unit vector $(1,-1,0)/\sqrt{2}$ and the pre-existing sign gate. The later operand is silent, so there is no hidden latch command in the probe.
+
+| Unchanged pair | Trim certificates /16 | Worst trim spare | Broad certificates /16 | Individual adverse examples /32 broad |
+| --- | ---: | ---: | ---: | ---: |
+| R429 steady | 16 | .02948 | 6 | 12 |
+| R435 moving | 16 | .04147 | 11 | 10 |
+| R439 moving | 16 | .04654 | 7 | 16 |
+
+New independent draws within each population, paired stress, constant parameters and no operating skew. Plate architectures share draws. Subtract a **bounded** three read RMS (.00671), not a bound on Gaussian noise. For moving systems subtract all older absolute taps through age 31 plus a tail. With $R=[B,FB,\ldots,F^{31}B]$, each remaining 32-frame input block has norm at most $\sqrt{96}$. Hence a sufficient tail is $\sqrt{96}\|CF^{32}\|_2\|R\|_F/(1-\|F^{32}\|_F)$ when the denominator is positive. Max trim older contribution .000681 reduced and .0007245 loaded. For a failed sample the saved older signs oppose the requested answer, with earlier ages zero and an adverse read error. Signed sources are independently bounded; even with feedback the arriving external amplitude can take either polarity. No unresolved cases. This is numerical enclosure under the declared model, not machine interval arithmetic. **One discriminable program bit on these trials**, not three independently writable analog weights, 1,152 bits, blind physical identity or a demonstrated persistent ROM. [Protocol](CWM_PHYSICAL_LEARNING_PROGRAM_PROTOCOL.md) | [Spectra](../data/results/coupled_cassette/learning_program_20261217/spectra.csv) | [Directions](../data/results/coupled_cassette/learning_program_20261217/directions.csv) | [Adverse probes](../data/results/coupled_cassette/learning_program_20261217/probes.csv)
 
 ### Memory accounting
 
