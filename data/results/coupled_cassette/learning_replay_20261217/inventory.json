@@ -1,0 +1,73 @@
+{
+  "inputs": {
+    "analysis/cassette_history_study.py": "408868d2a33d06b7cbd34e7c7eac4c3844618c2fe22ded90e9522a7ae623ab19",
+    "analysis/cassette_innovation_study.py": "fd894be28b05f20b13ba7192ebab60875e673498b36d713804983c7950a0a6a3",
+    "analysis/cassette_learning_replay.py": "0096d233f4f3771c946eafe85f537567f40e6490ae79e66b828934d26736020a",
+    "analysis/cassette_learning_run.py": "0484d512daadeb441df5765a92e7694de1bef86ca8f80a315eb34846a7f39939",
+    "analysis/cassette_mixer_challenge.py": "84733b58a2f2d63442b35e89af1d4bd56dba7b11d27a954284f14e60685bbce7",
+    "analysis/cassette_tail_archive.py": "ec5350daf958f9ec219a3858f5277ef619f36a93289df58000ce991ddc9a4245",
+    "data/raw/k_eff/nullring_20261029/null_20261029_141642.npz": "422263646883fcc7691c3f19b37a2b4565c82c419b6333be2ddd3373d88074eb",
+    "data/raw/k_eff/termination_20261029/F2_20261029_215522.npz": "6f5bdba0b9e32d2ba17902eda2a4c4c3ddb146c50038a15b62d66df36032bafe",
+    "data/raw/k_eff/termination_20261029/F2_20261029_221306.npz": "b339728e93a9a5e103811c4116a5dd0668ee2ea9a64447bdcd54cc9569552bd9",
+    "data/results/coupled_cassette/mixer_20261214/archive/calibration.csv": "d611e4235ed8017c50e861e12cc5ac00c5700ce8a8d1c8a38d20591b8076049a",
+    "data/results/k_eff/nullring_20261029/log.jsonl": "91aa2f98fff2b66eb39544aca32ab66af07e15f67d00214424524ea333ad1dff",
+    "data/results/k_eff/nullring_20261029/null_20261029_141642.npz": "d528604178d917ec74a49fb42c070a4daa1316d8e783960935c01a7b10e32faa",
+    "data/results/k_eff/ringdown_20261029/ring_result.json": "4ad83c0c9ab8f13ce0436bf2d045b677eaef6109be3d4d6ce18617ca63ae18fe",
+    "data/results/k_eff/termination_20261029/F2_20261029_215522.npz": "fa46f1f57a3c9daeac894f8473f70b3960fe5853c4c0e0e7464444d4cf6d2dc1",
+    "data/results/k_eff/termination_20261029/F2_20261029_221306.npz": "95df6b95e4e1e5e988bd062d6ab03d29176921778960baee911b983e754241c5",
+    "data/results/k_eff/termination_20261029/confirm_result.json": "33e4e6526e9c5db2a4f5c38877c58ba59f6e761051d70649ff6c1133f6b66d0b",
+    "data/results/k_eff/termination_20261029/log.jsonl": "a7ae5d4ea073239ede2ae2f9d7af1121c3a32102602a349253857949cb2ff240",
+    "data/results/k_eff/termination_20261029/term_result.json": "305fb2cf3631f3718dc6b0e3e97f7b8b0471e3d7681d67e6d9c3283456cf12d7",
+    "data/results/lab/100mm_plates/q_factor_plate_H_20260605_120816.json": "ec08c62c6cf6bc163309062504a9c57ddd69bc39ef29cfb3d1df5a2bffa2c41d",
+    "data/results/lab/100mm_plates/q_factor_plate_I_20260605_114525.json": "8cc2b16ff982f6a5e39b9c34ca89d9bcc768c161cf0188f10923674946264907",
+    "data/results/lab/25mm_plate/e3/e3_comparison_analysis.json": "d78a55d14d5ce4adb5f389caedbf82be2b5ca6eca4496e9b512e6d7256bf17f5",
+    "data/results/lab/25mm_plate/q_factor_20260605_121617.json": "0144728cf3db934c98a824dce014abf6c5e84fd41d39547c0927900caa5e1514",
+    "docs/CWM_PHYSICAL_LEARNING_ARCHITECTURE.md": "e0f5dd67b845a780c04eae66bc2e50c6b0f4ad8ee8fd405344a221f6b93d404e",
+    "docs/CWM_PHYSICAL_LEARNING_REPLAY_PROTOCOL.md": "46a2ed2b2160aa24312ed34bd4d482e34d3491aca0bb481c7c569687080113df",
+    "simulations/cassette_learning.py": "da0b90e840e250de5770725e06c4b5f536e5ccffe28a8f055beb8bf56bf8f149",
+    "simulations/coupled_cassette.py": "4a6e38b7cfd705544654220c0854e9d85bc2fd1349b7e70d5f83aa42001449a2",
+    "tests/test_cassette_learning.py": "c897b9ea6db8221715b21bd7ee9cafc7fc2ad9e7260e5ecee8dcf91a1e0bed79"
+  },
+  "outputs": {
+    "nulls.csv": "d92ca42ca9cbd9e872c5ae5cc72679e71d4a00e61735761181b581d663d2704a",
+    "records.npz": "5169c8566f4c1641cc2af0c599058304ec3b55fa61dec832c17b64ad3e53bee8",
+    "scores.csv": "85d57c45e724896c6cbfd19d5d143be60c1f4bbd2d9116b33bdc61cc1ec9dc97"
+  },
+  "counts": {
+    "nulls": 2,
+    "scores": 224
+  },
+  "simulated_only": true,
+  "anchor": {
+    "window": "F2:73500",
+    "frequency_hz": 73737.0683675743,
+    "tau_s": 0.0012668845347427206,
+    "quality": 293.4761237613851,
+    "paired_tau_ratio": 1.0618079136784457,
+    "frequency_shift_hz": 20.894739834868233,
+    "shift_linewidths": 0.0831617989363449,
+    "between_run_shift_difference_hz": -0.0829060379328439,
+    "between_run_tau_ratio_difference": -0.001372501172138385,
+    "between_run_frequency_displacement_hz": 0.33541964687174186
+  },
+  "seeds": [
+    20261372,
+    20261373
+  ],
+  "details": {
+    "provenance": "Null amplitudes reanalyzed, long-drive response differences reconstructed, numerical trials simulated",
+    "timing": {
+      "frame": 195,
+      "probe": 93,
+      "wait": 9
+    },
+    "frequency": 73727.32592159158,
+    "quiet_mv": 4.456588567256688,
+    "level_mv": 818.2191667228968
+  },
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "machine": "arm64",
+  "system": "Darwin"
+}
